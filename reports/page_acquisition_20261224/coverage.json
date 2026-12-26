@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:48:07.314849+00:00",
+  "generated_at": "2026-12-26T13:00:37.054048+00:00",
   "total_products": 253059,
   "source_covered_products": {
     "sup_historical_record": 73817,
@@ -8,10 +8,12 @@
     "sup_review_parent_link": 7,
     "sup_page_product": 6833,
     "sup_snap_2014_product": 9676,
-    "sup_reader_product": 1520
+    "sup_reader_product": 1520,
+    "sup_kaggle_product": 206331,
+    "sup_ucsd_all_product": 126171
   },
-  "covered_union": 203888,
-  "uncovered_products": 49171,
+  "covered_union": 218158,
+  "uncovered_products": 34901,
   "product_status_counts": {
     "blocked": 227,
     "not_collected": 243422,
@@ -20,6 +22,6 @@
     "success": 8353
   },
   "page_products_with_title": 6833,
-  "residual_missing_products": 49171,
+  "residual_missing_products": 34901,
   "scope": "Coverage is a distinct product_id count across source evidence tables; a source record is not a confirmed work mapping."
 }

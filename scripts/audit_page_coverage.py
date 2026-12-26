@@ -18,6 +18,8 @@ SOURCE_TABLES = (
     'sup_page_product',
     'sup_snap_2014_product',
     'sup_reader_product',
+    'sup_kaggle_product',
+    'sup_ucsd_all_product',
 )
 
 

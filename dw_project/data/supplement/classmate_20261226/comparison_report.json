@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-26T21:05:00+08:00",
+  "source_bundle": "E:\\AmazonMovieETL_full_data_bundle_2026-12-26.zip",
+  "bundle": {"entries": 67, "uncompressed_bytes": 46327500930, "normalized_reviews": 7911684, "distinct_products": 253059, "distinct_users": 889176, "logical_deduplicated_reviews": 7906538, "amazon_official_pages_success": 0},
+  "our_state_before_supplement": {
+    "reviews": 7911684, "products": 253059, "movie": 8903, "person": 12647, "movie_person_rows": 19066, "movie_person_distinct": 18804,
+    "movie_genre": 19595, "movie_release": 0, "person_alias": 18805, "product_edition": 53550, "product_movie_rows": 18050, "product_movie_pairs": 8983,
+    "genre_distinct": 22, "covered_union": 203888, "missing": 49171,
+    "product_classification": {"uncertain": 237612, "movie": 10232, "series": 2858, "concert_other": 1450, "collection": 826, "non_movie": 81},
+    "page_snapshots": {"sup_page_product": 6833, "sup_reader_product": 1520}
+  },
+  "classmate_exports": {
+    "cm_movie": 18619, "cm_person": 103729, "cm_movie_person": 204233, "cm_movie_genre": 40090, "cm_movie_release": 18625,
+    "cm_person_alias": 103905, "cm_product_edition": 253059, "cm_product_movie": 19040, "cm_external_entity_id": 122348,
+    "cm_genre": 28, "cm_merge_decision": 19061, "cm_human_label": 220, "cm_evaluation_pair": 220,
+    "credit_roles": {"actor": 169529, "director": 24739, "other": 9965},
+    "product_movie_status": {"confirmed_single_film_edition": 18230, "confirmed_film_series_member": 808, "needs_review": 1, "rejected": 1},
+    "product_edition_classification": {"pending": 228284, "movie": 18536, "television_series": 3145, "non_movie": 2035, "compilation": 992, "concert_or_other": 67}
+  },
+  "overlap": {
+    "movies": {"ours": 8903, "theirs": 18619, "overlap_by_imdb": 8733, "theirs_only": 9886, "ours_only": 170},
+    "persons": {"ours_with_imdb_external_id": 12455, "theirs": 103729, "overlap_by_imdb": 12367, "theirs_only": 91362, "ours_only": 88},
+    "product_movie": {"ours_distinct_products": 8983, "theirs_distinct_products": 19040, "overlap": 8810, "theirs_only": 10230, "ours_only": 173},
+    "classification_differs": 244247
+  },
+  "new_sources_scanned": {
+    "kaggle": {
+      "files": {"Video": {"rows": 380525, "products": 77016}, "Video_DVD": {"rows": 5048879, "products": 297516}, "Digital_Video_Download": {"rows": 3998217, "products": 166033}},
+      "total_review_rows": 9427621, "distinct_products": 540227, "products_with_title": 540227,
+      "in_inventory": 206331, "in_inventory_already_covered": 192307, "in_inventory_missing_with_title": 14024, "not_in_inventory": 333896
+    },
+    "ucsd_all_metadata": {
+      "source_lines": 9430088, "matched_inventory": 126171, "with_title": 76543, "with_description": 109133, "with_brand": 27259,
+      "with_price": 102921, "with_categories": 119308, "in_missing": 2129, "in_missing_with_title": 1082,
+      "beyond_our_sup_historical_record": 60645, "new_beyond_kaggle_for_missing": 246
+    }
+  },
+  "supplement_result": {
+    "new_evidence_products_for_missing": 14270, "of_which_with_title": 14206,
+    "covered_union_after": 218158, "total_products": 253059, "coverage_percent": 86.21, "missing_after": 34901,
+    "new_ods_tables": {"sup_kaggle_product": 206331, "sup_ucsd_all_product": 126171},
+    "workspace_db": "dw_project/data/supplement/classmate_20261226/classmate_supplement_20261226.sqlite (440.7 MB)"
+  },
+  "our_unique_assets_not_in_classmate_bundle": [
+    "Amazon 商品页面实时采集快照 sup_page_product 6,833 条 + Jina Reader 快照 sup_reader_product 1,520 条（同学官方页面成功采集 0）",
+    "三存储模型数据仓库：SQLite 星型模型、Parquet/Spark、Neo4j 属性图与 22 条查询基准",
+    "页面快照证据支撑的 sup_page_field / sup_reader_field 标题与详情字段"
+  ],
+  "notes": [
+    "双方评论规模一致：7,911,684 条评论 / 253,059 商品 / 889,176 用户，均来自同一 SNAP movies.txt.gz。",
+    "分类词表不同：同学 pending≈我方 uncertain，television_series≈series，compilation≈collection，concert_or_other≈concert_other；同学把 movie 判为 18,536 个商品，我方为 10,232 个。",
+    "同学实体 ID 为 IMDb 锚定（imdb:tt… / imdb:nm…），我方为 mov_/per_ 内部 ID 并带 imdb_id/external_id 可映射。",
+    "同学 product_movie 19,040 个商品中 19,038 为 confirmed；其映射商品全部落在我方原已覆盖范围内（未新增覆盖）。",
+    "新覆盖来自目录/标题证据（Kaggle 三表 + UCSD/SNAP 全量元数据），属于目录级证据，非 Amazon 官方页面快照。"
+  ]
+}
