@@ -3,3 +3,5 @@
 {"at": "2026-12-26T21:51:21", "id": "Q01", "params": {"year": 2008}, "timings": {"sqlite": 1.31, "neo4j": 38.46, "spark": 3626.51}}
 {"at": "2026-12-26T21:51:29", "id": "Q07", "params": {}, "timings": {"sqlite": 690.22, "neo4j": 589.54, "spark": 5993.08}}
 {"at": "2026-12-26T21:51:43", "id": "Q11", "params": {}, "timings": {"sqlite": 8460.54, "neo4j": 1467.4, "spark": 4436.2}}
+{"at": "2026-12-26T23:10:23", "id": "Q02", "params": {"keyword": "Harry Potter", "pattern": "%Harry Potter%"}, "timings": {"sqlite": 6.43, "neo4j": 532.72}}
+{"at": "2026-12-27T00:26:42", "id": "Q01", "params": {"year": 2008}, "timings": {"sqlite": 1.33, "neo4j": 114.7}}

@@ -75,14 +75,14 @@ def api_overview():
                'bridge_product_movie', 'fact_review']}
     counts['fact_review_with_movie'] = con.execute('SELECT COUNT(*) FROM fact_review WHERE movie_id IS NOT NULL').fetchone()[0]
     sizes = {}
-    for key, path in [('relational_sqlite', ROOT / 'data' / 'relational' / 'dw_relational.sqlite'),
-                      ('file_parquet', ROOT / 'data' / 'file_dw' / 'warehouse')]:
+    for key, path in [('relational_sqlite', ROOT / 'data' / 'relational_v2' / 'dw_relational.sqlite'),
+                      ('file_parquet', ROOT / 'data' / 'file_dw_v2' / 'warehouse')]:
         if path.is_dir():
             sizes[key] = sum(p.stat().st_size for p in path.rglob('*') if p.is_file())
         elif path.exists():
             sizes[key] = path.stat().st_size
     graph = {}
-    lp = ROOT / 'data' / 'graph' / 'load_report.json'
+    lp = ROOT / 'data' / 'graph_v2' / 'load_report.json'
     if lp.exists():
         g = json.loads(lp.read_text(encoding='utf-8'))
         graph = {'node_counts': g.get('node_counts'), 'rel_counts': g.get('rel_counts')}
