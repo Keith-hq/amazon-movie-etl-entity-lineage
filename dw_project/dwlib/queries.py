@@ -25,18 +25,18 @@ QUERIES = [
         'id': 'Q02', 'title': '按片名关键字查电影及版本数', 'category': '名称',
         'description': '片名包含关键字的电影作品，以及各自在评论库存中确认映射的商品版本数。',
         'params': [{'name': 'keyword', 'label': '片名关键字', 'type': 'str', 'default': 'Harry Potter'}],
-        'sqlite': ("SELECT m.title AS title, m.release_year AS release_year, COUNT(DISTINCT b.product_id) AS versions "
+        'sqlite': ("SELECT m.movie_id AS movie_id, m.title AS title, m.release_year AS release_year, COUNT(DISTINCT b.product_id) AS versions "
                    "FROM dim_movie m LEFT JOIN bridge_product_movie b ON b.movie_id = m.movie_id "
                    "WHERE m.title LIKE :pattern GROUP BY m.movie_id, m.title, m.release_year "
-                   "ORDER BY m.release_year, m.title"),
-        'spark': ("SELECT m.title AS title, m.release_year AS release_year, COUNT(DISTINCT b.product_id) AS versions "
+                   "ORDER BY m.release_year, m.title, m.movie_id"),
+        'spark': ("SELECT m.movie_id AS movie_id, m.title AS title, m.release_year AS release_year, COUNT(DISTINCT b.product_id) AS versions "
                   "FROM dim_movie m LEFT JOIN bridge_product_movie b ON b.movie_id = m.movie_id "
                   "WHERE m.title LIKE {pattern} GROUP BY m.movie_id, m.title, m.release_year "
-                  "ORDER BY m.release_year, m.title"),
+                  "ORDER BY m.release_year, m.title, m.movie_id"),
         'cypher': ("MATCH (m:Movie) WHERE m.title CONTAINS $keyword "
                    "OPTIONAL MATCH (p:Product)-[:EDITION_OF]->(m) "
-                   "RETURN m.title AS title, m.release_year AS release_year, count(DISTINCT p) AS versions "
-                   "ORDER BY m.release_year, m.title"),
+                   "RETURN m.movie_id AS movie_id, m.title AS title, m.release_year AS release_year, count(DISTINCT p) AS versions "
+                   "ORDER BY m.release_year, m.title, m.movie_id"),
         'derived': {'pattern': "'%' + {keyword} + '%'"},
     },
     {
@@ -75,105 +75,105 @@ QUERIES = [
         'id': 'Q06', 'title': '执导电影最多的导演 Top 10', 'category': '导演',
         'description': '按执导的不同电影作品数降序排列。',
         'params': [],
-        'sqlite': ("SELECT p.canonical_name AS name, COUNT(DISTINCT bp.movie_id) AS movies "
+        'sqlite': ("SELECT p.person_id AS person_id, p.canonical_name AS name, COUNT(DISTINCT bp.movie_id) AS movies "
                    "FROM bridge_movie_person bp JOIN dim_person p ON p.person_id = bp.person_id "
                    "WHERE bp.role = 'director' GROUP BY p.person_id, p.canonical_name "
-                   "ORDER BY movies DESC, name ASC LIMIT 10"),
-        'spark': ("SELECT p.canonical_name AS name, COUNT(DISTINCT bp.movie_id) AS movies "
+                   "ORDER BY movies DESC, name ASC, person_id ASC LIMIT 10"),
+        'spark': ("SELECT p.person_id AS person_id, p.canonical_name AS name, COUNT(DISTINCT bp.movie_id) AS movies "
                   "FROM bridge_movie_person bp JOIN dim_person p ON p.person_id = bp.person_id "
                   "WHERE bp.role = 'director' GROUP BY p.person_id, p.canonical_name "
-                  "ORDER BY movies DESC, name ASC LIMIT 10"),
+                  "ORDER BY movies DESC, name ASC, person_id ASC LIMIT 10"),
         'cypher': ("MATCH (p:Person)-[:DIRECTED]->(m:Movie) "
-                   "RETURN p.name AS name, count(DISTINCT m) AS movies ORDER BY movies DESC, name ASC LIMIT 10"),
+                   "RETURN p.person_id AS person_id, p.name AS name, count(DISTINCT m) AS movies ORDER BY movies DESC, name ASC, person_id ASC LIMIT 10"),
     },
     {
         'id': 'Q07', 'title': '参演电影最多的演员 Top 10', 'category': '演员',
         'description': '按参演的不同电影作品数降序排列。',
         'params': [],
-        'sqlite': ("SELECT p.canonical_name AS name, COUNT(DISTINCT bp.movie_id) AS movies "
+        'sqlite': ("SELECT p.person_id AS person_id, p.canonical_name AS name, COUNT(DISTINCT bp.movie_id) AS movies "
                    "FROM bridge_movie_person bp JOIN dim_person p ON p.person_id = bp.person_id "
                    "WHERE bp.role = 'cast' GROUP BY p.person_id, p.canonical_name "
-                   "ORDER BY movies DESC, name ASC LIMIT 10"),
-        'spark': ("SELECT p.canonical_name AS name, COUNT(DISTINCT bp.movie_id) AS movies "
+                   "ORDER BY movies DESC, name ASC, person_id ASC LIMIT 10"),
+        'spark': ("SELECT p.person_id AS person_id, p.canonical_name AS name, COUNT(DISTINCT bp.movie_id) AS movies "
                   "FROM bridge_movie_person bp JOIN dim_person p ON p.person_id = bp.person_id "
                   "WHERE bp.role = 'cast' GROUP BY p.person_id, p.canonical_name "
-                  "ORDER BY movies DESC, name ASC LIMIT 10"),
+                  "ORDER BY movies DESC, name ASC, person_id ASC LIMIT 10"),
         'cypher': ("MATCH (p:Person)-[:ACTED_IN]->(m:Movie) "
-                   "RETURN p.name AS name, count(DISTINCT m) AS movies ORDER BY movies DESC, name ASC LIMIT 10"),
+                   "RETURN p.person_id AS person_id, p.name AS name, count(DISTINCT m) AS movies ORDER BY movies DESC, name ASC, person_id ASC LIMIT 10"),
     },
     {
         'id': 'Q08', 'title': '经常合作的导演-演员组合 Top 10', 'category': '合作关系',
         'description': '同一部电影中导演与演员的合作次数。',
         'params': [],
-        'sqlite': ("SELECT pd.canonical_name AS director, pa.canonical_name AS actor, COUNT(DISTINCT d.movie_id) AS movies "
+        'sqlite': ("SELECT pd.person_id AS director_id, pa.person_id AS actor_id, pd.canonical_name AS director, pa.canonical_name AS actor, COUNT(DISTINCT d.movie_id) AS movies "
                    "FROM bridge_movie_person d JOIN bridge_movie_person a ON a.movie_id = d.movie_id AND a.role = 'cast' "
                    "JOIN dim_person pd ON pd.person_id = d.person_id JOIN dim_person pa ON pa.person_id = a.person_id "
                    "WHERE d.role = 'director' AND d.person_id <> a.person_id "
                    "GROUP BY pd.person_id, pa.person_id, pd.canonical_name, pa.canonical_name "
-                   "ORDER BY movies DESC, director ASC, actor ASC LIMIT 10"),
-        'spark': ("SELECT pd.canonical_name AS director, pa.canonical_name AS actor, COUNT(DISTINCT d.movie_id) AS movies "
+                   "ORDER BY movies DESC, director ASC, actor ASC, director_id ASC, actor_id ASC LIMIT 10"),
+        'spark': ("SELECT pd.person_id AS director_id, pa.person_id AS actor_id, pd.canonical_name AS director, pa.canonical_name AS actor, COUNT(DISTINCT d.movie_id) AS movies "
                   "FROM bridge_movie_person d JOIN bridge_movie_person a ON a.movie_id = d.movie_id AND a.role = 'cast' "
                   "JOIN dim_person pd ON pd.person_id = d.person_id JOIN dim_person pa ON pa.person_id = a.person_id "
                   "WHERE d.role = 'director' AND d.person_id <> a.person_id "
                   "GROUP BY pd.person_id, pa.person_id, pd.canonical_name, pa.canonical_name "
-                  "ORDER BY movies DESC, director ASC, actor ASC LIMIT 10"),
+                  "ORDER BY movies DESC, director ASC, actor ASC, director_id ASC, actor_id ASC LIMIT 10"),
         'cypher': ("MATCH (d:Person)-[:DIRECTED]->(m:Movie)<-[:ACTED_IN]-(a:Person) WHERE d <> a "
                    "WITH d, a, count(DISTINCT m) AS movies "
-                   "RETURN d.name AS director, a.name AS actor, movies "
-                   "ORDER BY movies DESC, director ASC, actor ASC LIMIT 10"),
+                   "RETURN d.person_id AS director_id, a.person_id AS actor_id, d.name AS director, a.name AS actor, movies "
+                   "ORDER BY movies DESC, director ASC, actor ASC, director_id ASC, actor_id ASC LIMIT 10"),
     },
     {
         'id': 'Q09', 'title': '经常合作的演员组合 Top 10', 'category': '合作关系',
         'description': '同一部电影中同时参演的两位不同演员的合作次数（演员名单覆盖有限，结果条数受数据源限制）。',
         'params': [],
-        'sqlite': ("SELECT pa.canonical_name AS actor_a, pb.canonical_name AS actor_b, COUNT(DISTINCT x.movie_id) AS movies "
+        'sqlite': ("SELECT x.person_id AS actor_a_id, y.person_id AS actor_b_id, pa.canonical_name AS actor_a, pb.canonical_name AS actor_b, COUNT(DISTINCT x.movie_id) AS movies "
                    "FROM bridge_movie_person x JOIN bridge_movie_person y ON y.movie_id = x.movie_id AND y.role = 'cast' "
                    "AND x.person_id < y.person_id JOIN dim_person pa ON pa.person_id = x.person_id "
                    "JOIN dim_person pb ON pb.person_id = y.person_id WHERE x.role = 'cast' "
                    "GROUP BY x.person_id, y.person_id, pa.canonical_name, pb.canonical_name "
-                   "ORDER BY movies DESC, actor_a ASC, actor_b ASC LIMIT 10"),
-        'spark': ("SELECT pa.canonical_name AS actor_a, pb.canonical_name AS actor_b, COUNT(DISTINCT x.movie_id) AS movies "
+                   "ORDER BY movies DESC, actor_a ASC, actor_b ASC, actor_a_id ASC, actor_b_id ASC LIMIT 10"),
+        'spark': ("SELECT x.person_id AS actor_a_id, y.person_id AS actor_b_id, pa.canonical_name AS actor_a, pb.canonical_name AS actor_b, COUNT(DISTINCT x.movie_id) AS movies "
                   "FROM bridge_movie_person x JOIN bridge_movie_person y ON y.movie_id = x.movie_id AND y.role = 'cast' "
                   "AND x.person_id < y.person_id JOIN dim_person pa ON pa.person_id = x.person_id "
                   "JOIN dim_person pb ON pb.person_id = y.person_id WHERE x.role = 'cast' "
                   "GROUP BY x.person_id, y.person_id, pa.canonical_name, pb.canonical_name "
-                  "ORDER BY movies DESC, actor_a ASC, actor_b ASC LIMIT 10"),
+                  "ORDER BY movies DESC, actor_a ASC, actor_b ASC, actor_a_id ASC, actor_b_id ASC LIMIT 10"),
         'cypher': ("MATCH (a:Person)-[:ACTED_IN]->(m:Movie)<-[:ACTED_IN]-(b:Person) WHERE a.person_id < b.person_id "
                    "WITH a, b, count(DISTINCT m) AS movies "
-                   "RETURN a.name AS actor_a, b.name AS actor_b, movies "
-                   "ORDER BY movies DESC, actor_a ASC, actor_b ASC LIMIT 10"),
+                   "RETURN a.person_id AS actor_a_id, b.person_id AS actor_b_id, a.name AS actor_a, b.name AS actor_b, movies "
+                   "ORDER BY movies DESC, actor_a ASC, actor_b ASC, actor_a_id ASC, actor_b_id ASC LIMIT 10"),
     },
     {
         'id': 'Q10', 'title': '评分 3 分以上且评论数达标的电影 Top 10', 'category': '用户评价',
         'description': '按电影评论的平均分降序；仅统计评论数不少于 min_reviews 的电影。',
         'params': [{'name': 'min_avg', 'label': '最低平均分', 'type': 'float', 'default': 3},
                    {'name': 'min_reviews', 'label': '最少评论数', 'type': 'int', 'default': 5}],
-        'sqlite': ("SELECT m.title AS title, ROUND(AVG(f.score), 3) AS avg_score, COUNT(*) AS reviews "
+        'sqlite': ("SELECT f.movie_id AS movie_id, m.title AS title, ROUND(AVG(f.score), 3) AS avg_score, COUNT(*) AS reviews "
                    "FROM fact_review f JOIN dim_movie m ON m.movie_id = f.movie_id WHERE f.movie_id IS NOT NULL "
                    "GROUP BY f.movie_id, m.title HAVING COUNT(*) >= :min_reviews AND AVG(f.score) >= :min_avg "
-                   "ORDER BY avg_score DESC, reviews DESC, title ASC LIMIT 10"),
-        'spark': ("SELECT m.title AS title, ROUND(AVG(f.score), 3) AS avg_score, COUNT(*) AS reviews "
+                   "ORDER BY avg_score DESC, reviews DESC, title ASC, movie_id ASC LIMIT 10"),
+        'spark': ("SELECT f.movie_id AS movie_id, m.title AS title, ROUND(AVG(f.score), 3) AS avg_score, COUNT(*) AS reviews "
                   "FROM fact_review f JOIN dim_movie m ON m.movie_id = f.movie_id WHERE f.movie_id IS NOT NULL "
                   "GROUP BY f.movie_id, m.title HAVING COUNT(*) >= {min_reviews} AND AVG(f.score) >= {min_avg} "
-                  "ORDER BY avg_score DESC, reviews DESC, title ASC LIMIT 10"),
+                  "ORDER BY avg_score DESC, reviews DESC, title ASC, movie_id ASC LIMIT 10"),
         'cypher': ("MATCH (m:Movie)-[:HAS_REVIEW]->(r:Review) WITH m, avg(r.score) AS avg_score, count(r) AS reviews "
                    "WHERE reviews >= $min_reviews AND avg_score >= $min_avg "
-                   "RETURN m.title AS title, round(avg_score, 3) AS avg_score, reviews "
-                   "ORDER BY avg_score DESC, reviews DESC, title ASC LIMIT 10"),
+                   "RETURN m.movie_id AS movie_id, m.title AS title, round(avg_score, 3) AS avg_score, reviews "
+                   "ORDER BY avg_score DESC, reviews DESC, title ASC, movie_id ASC LIMIT 10"),
     },
     {
         'id': 'Q11', 'title': '评论最多的电影 Top 10', 'category': '用户评价',
         'description': '按电影关联评论数降序，并给出平均分。',
         'params': [],
-        'sqlite': ("SELECT m.title AS title, COUNT(*) AS reviews, ROUND(AVG(f.score), 3) AS avg_score "
+        'sqlite': ("SELECT f.movie_id AS movie_id, m.title AS title, COUNT(*) AS reviews, ROUND(AVG(f.score), 3) AS avg_score "
                    "FROM fact_review f JOIN dim_movie m ON m.movie_id = f.movie_id WHERE f.movie_id IS NOT NULL "
-                   "GROUP BY f.movie_id, m.title ORDER BY reviews DESC, title ASC LIMIT 10"),
-        'spark': ("SELECT m.title AS title, COUNT(*) AS reviews, ROUND(AVG(f.score), 3) AS avg_score "
+                   "GROUP BY f.movie_id, m.title ORDER BY reviews DESC, title ASC, movie_id ASC LIMIT 10"),
+        'spark': ("SELECT f.movie_id AS movie_id, m.title AS title, COUNT(*) AS reviews, ROUND(AVG(f.score), 3) AS avg_score "
                   "FROM fact_review f JOIN dim_movie m ON m.movie_id = f.movie_id WHERE f.movie_id IS NOT NULL "
-                  "GROUP BY f.movie_id, m.title ORDER BY reviews DESC, title ASC LIMIT 10"),
+                  "GROUP BY f.movie_id, m.title ORDER BY reviews DESC, title ASC, movie_id ASC LIMIT 10"),
         'cypher': ("MATCH (m:Movie)-[:HAS_REVIEW]->(r:Review) "
-                   "RETURN m.title AS title, count(r) AS reviews, round(avg(r.score), 3) AS avg_score "
-                   "ORDER BY reviews DESC, title ASC LIMIT 10"),
+                   "RETURN m.movie_id AS movie_id, m.title AS title, count(r) AS reviews, round(avg(r.score), 3) AS avg_score "
+                   "ORDER BY reviews DESC, title ASC, movie_id ASC LIMIT 10"),
     },
     {
         'id': 'Q12', 'title': '各年份电影评论数', 'category': '时间',
@@ -219,15 +219,15 @@ QUERIES = [
         'id': 'Q16', 'title': '正面评价最多的电影 Top 10', 'category': '用户评价',
         'description': '正面评价定义为评分 >= min_score（默认 4 分）；按正面评价条数降序。',
         'params': [{'name': 'min_score', 'label': '正面评价最低分', 'type': 'int', 'default': 4}],
-        'sqlite': ("SELECT m.title AS title, COUNT(*) AS positive_reviews FROM fact_review f "
+        'sqlite': ("SELECT f.movie_id AS movie_id, m.title AS title, COUNT(*) AS positive_reviews FROM fact_review f "
                    "JOIN dim_movie m ON m.movie_id = f.movie_id WHERE f.score >= :min_score "
-                   "GROUP BY f.movie_id, m.title ORDER BY positive_reviews DESC, title ASC LIMIT 10"),
-        'spark': ("SELECT m.title AS title, COUNT(*) AS positive_reviews FROM fact_review f "
+                   "GROUP BY f.movie_id, m.title ORDER BY positive_reviews DESC, title ASC, movie_id ASC LIMIT 10"),
+        'spark': ("SELECT f.movie_id AS movie_id, m.title AS title, COUNT(*) AS positive_reviews FROM fact_review f "
                   "JOIN dim_movie m ON m.movie_id = f.movie_id WHERE f.score >= {min_score} "
-                  "GROUP BY f.movie_id, m.title ORDER BY positive_reviews DESC, title ASC LIMIT 10"),
+                  "GROUP BY f.movie_id, m.title ORDER BY positive_reviews DESC, title ASC, movie_id ASC LIMIT 10"),
         'cypher': ("MATCH (m:Movie)-[:HAS_REVIEW]->(r:Review) WHERE r.score >= $min_score "
-                   "RETURN m.title AS title, count(r) AS positive_reviews "
-                   "ORDER BY positive_reviews DESC, title ASC LIMIT 10"),
+                   "RETURN m.movie_id AS movie_id, m.title AS title, count(r) AS positive_reviews "
+                   "ORDER BY positive_reviews DESC, title ASC, movie_id ASC LIMIT 10"),
     },
     {
         'id': 'Q17', 'title': '类型 + 年份区间组合统计', 'category': '组合查询',
@@ -271,18 +271,18 @@ QUERIES = [
         'id': 'Q20', 'title': '哈利波特系列电影及版本数（溯源）', 'category': '溯源',
         'description': '在已确认的电影实体中查找哈利波特系列，并统计每个作品在评论库存中确认映射的商品版本数。',
         'params': [],
-        'sqlite': ("SELECT m.title AS title, m.release_year AS release_year, COUNT(DISTINCT b.product_id) AS versions "
+        'sqlite': ("SELECT m.movie_id AS movie_id, m.title AS title, m.release_year AS release_year, COUNT(DISTINCT b.product_id) AS versions "
                    "FROM dim_movie m LEFT JOIN bridge_product_movie b ON b.movie_id = m.movie_id "
                    "WHERE m.title LIKE '%Harry Potter%' GROUP BY m.movie_id, m.title, m.release_year "
-                   "ORDER BY m.release_year"),
-        'spark': ("SELECT m.title AS title, m.release_year AS release_year, COUNT(DISTINCT b.product_id) AS versions "
+                   "ORDER BY m.release_year, m.movie_id"),
+        'spark': ("SELECT m.movie_id AS movie_id, m.title AS title, m.release_year AS release_year, COUNT(DISTINCT b.product_id) AS versions "
                   "FROM dim_movie m LEFT JOIN bridge_product_movie b ON b.movie_id = m.movie_id "
                   "WHERE m.title LIKE '%Harry Potter%' GROUP BY m.movie_id, m.title, m.release_year "
-                  "ORDER BY m.release_year"),
+                  "ORDER BY m.release_year, m.movie_id"),
         'cypher': ("MATCH (m:Movie) WHERE m.title CONTAINS 'Harry Potter' "
                    "OPTIONAL MATCH (p:Product)-[:EDITION_OF]->(m) "
-                   "RETURN m.title AS title, m.release_year AS release_year, count(DISTINCT p) AS versions "
-                   "ORDER BY m.release_year"),
+                   "RETURN m.movie_id AS movie_id, m.title AS title, m.release_year AS release_year, count(DISTINCT p) AS versions "
+                   "ORDER BY m.release_year, m.movie_id"),
     },
     {
         'id': 'Q21', 'title': '电影评论评分分布', 'category': '用户评价',

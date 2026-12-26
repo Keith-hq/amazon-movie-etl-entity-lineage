@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-26T21:31:28",
+  "source_db": "D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite",
+  "supplement_db": "D:\\数据存储与管理\\dw_project\\data\\supplement\\classmate_20261226\\classmate_supplement_20261226.sqlite",
+  "target_db": "D:\\数据存储与管理\\dw_project\\data\\relational_v2\\dw_relational.sqlite",
+  "db_bytes": 2200563712,
+  "counts": {
+    "dim_date": 6209,
+    "dim_movie": 18619,
+    "dim_person": 103729,
+    "dim_genre": 28,
+    "dim_product": 253059,
+    "bridge_movie_genre": 40076,
+    "bridge_movie_person": 198065,
+    "bridge_product_movie": 19038,
+    "fact_review": 7911684,
+    "fact_review_with_movie": 456129,
+    "distinct_reviewers": 889176,
+    "movies_with_title": 18619,
+    "movies_with_release_year": 18619,
+    "persons_named": 103729,
+    "classification": {
+      "collection": 992,
+      "concert_other": 67,
+      "movie": 18536,
+      "non_movie": 2035,
+      "series": 3145,
+      "uncertain": 228284
+    }
+  },
+  "timings_seconds": {
+    "load_fields": 21.8,
+    "dim_movie": 0.22,
+    "dim_person": 0.74,
+    "dims_and_bridges": 7.45,
+    "fact_review_insert": 192.1,
+    "indexes_and_analyze": 347.55
+  },
+  "total_seconds": 592.0
+}

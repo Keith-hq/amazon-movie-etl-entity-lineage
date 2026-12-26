@@ -1,69 +1,59 @@
 {
   "nodes": [
     {
-      "id": "ods.review",
+      "id": "snap.movies",
       "type": "ODS",
-      "desc": "SNAP movies.txt.gz 解析后的评论原表（7,911,684）"
+      "desc": "SNAP movies.txt.gz 评论 7,911,684 条 / 253,059 商品 / 889,176 用户"
     },
     {
-      "id": "ods.product",
+      "id": "ods.warehouse",
       "type": "ODS",
-      "desc": "评论商品清单（253,059）"
+      "desc": "既有 ODS 仓库（review/product 等）"
     },
     {
-      "id": "ods.movie",
-      "type": "ODS",
-      "desc": "实体消歧后的电影作品（8,903）"
+      "id": "classmate.exports",
+      "type": "EXT",
+      "desc": "同学补充导出：cm_movie 18,619、cm_person 103,729、cm_movie_person 204,233、cm_movie_release 18,625、cm_product_edition 253,059、cm_product_movie 19,040、cm_movie_genre 40,090、cm_genre 28"
     },
     {
-      "id": "ods.person",
-      "type": "ODS",
-      "desc": "人物实体（12,647）"
+      "id": "classmate.fields",
+      "type": "EXT",
+      "desc": "同学 field_assertion/field_selection 导出：电影标题/原名/类型、人物姓名"
     },
     {
-      "id": "ods.movie_person",
-      "type": "ODS",
-      "desc": "电影-人物关系（导演/演员）"
+      "id": "classmate.kaggle",
+      "type": "EXT",
+      "desc": "Kaggle 三表：540,227 ASIN 标题证据"
     },
     {
-      "id": "ods.movie_genre",
-      "type": "ODS",
-      "desc": "电影-类型关系"
-    },
-    {
-      "id": "ods.product_movie",
-      "type": "ODS",
-      "desc": "商品-作品确认映射（18,050 行 / 8,983 对）"
-    },
-    {
-      "id": "ods.sup_*",
-      "type": "ODS",
-      "desc": "第三方补充来源：UCSD 元数据、SNAP 2014/2006、IMDb、页面快照、Reader"
+      "id": "classmate.ucsd_all",
+      "type": "EXT",
+      "desc": "UCSD/SNAP 全量元数据：126,171 匹配"
     },
     {
       "id": "dw.dim_movie",
       "type": "DWD",
-      "desc": "电影维表"
+      "desc": "电影维表 18,619"
     },
     {
       "id": "dw.dim_person",
       "type": "DWD",
-      "desc": "人物维表"
+      "desc": "人物维表 103,729"
     },
     {
       "id": "dw.dim_genre",
       "type": "DWD",
-      "desc": "类型维表"
+      "desc": "类型维表 28"
     },
     {
       "id": "dw.dim_product",
       "type": "DWD",
-      "desc": "商品维表"
+      "desc": "商品维表 253,059"
     },
     {
       "id": "dw.dim_date",
       "type": "DWD",
-      "desc": "日期维表"
+      "desc": "日期维表 6,209"
     },
     {
       "id": "dw.bridge_movie_genre",
@@ -78,22 +68,22 @@
     {
       "id": "dw.bridge_product_movie",
       "type": "DWD",
-      "desc": "商品-电影桥"
+      "desc": "商品-电影桥 19,038"
     },
     {
       "id": "dw.fact_review",
       "type": "DWS",
-      "desc": "评论事实表（movie_id 由 product_movie 解析）"
+      "desc": "评论事实表（7.9M），movie_id 经新映射解析"
     },
     {
       "id": "file.parquet",
       "type": "DWD/DWS",
-      "desc": "Parquet 文件仓库（fact_review 按 review_year 分区）"
+      "desc": "Parquet 文件仓库 v2（fact_review 按 review_year 分区）"
     },
     {
       "id": "graph.neo4j",
       "type": "DWD/DWS",
-      "desc": "Neo4j 属性图（Movie/Person/Genre/Product/Review）"
+      "desc": "Neo4j 属性图 v2（Movie/Person/Genre/Product/Review）"
     },
     {
       "id": "app.queries",
@@ -108,64 +98,74 @@
   ],
   "edges": [
     [
-      "ods.review",
+      "snap.movies",
+      "ods.warehouse",
+      "评论解析入 ODS"
+    ],
+    [
+      "ods.warehouse",
       "dw.fact_review",
-      "清洗/抽取日期、评分、用户"
+      "评论 + 商品→作品 movie_id 解析"
     ],
     [
-      "ods.product",
+      "ods.warehouse",
       "dw.dim_product",
-      "直接装载"
+      "商品清单"
     ],
     [
-      "ods.movie",
+      "classmate.exports",
       "dw.dim_movie",
-      "直接装载"
+      "cm_movie + cm_movie_release"
     ],
     [
-      "ods.person",
+      "classmate.fields",
+      "dw.dim_movie",
+      "title / original_title / title_type"
+    ],
+    [
+      "classmate.fields",
       "dw.dim_person",
-      "姓名缺失以 person_id 兜底"
+      "name_raw"
     ],
     [
-      "ods.movie_person",
-      "dw.bridge_movie_person",
-      "去重 (movie,person,role)"
+      "classmate.exports",
+      "dw.dim_person",
+      "cm_person"
     ],
     [
-      "ods.movie_genre",
+      "classmate.exports",
+      "dw.dim_genre",
+      "cm_genre"
+    ],
+    [
+      "classmate.exports",
+      "dw.dim_product",
+      "cm_product_edition.classification（词表映射）"
+    ],
+    [
+      "classmate.exports",
       "dw.bridge_movie_genre",
-      "去重 (movie,genre)"
+      "cm_movie_genre + cm_genre"
     ],
     [
-      "ods.product_movie",
+      "classmate.exports",
+      "dw.bridge_movie_person",
+      "cm_movie_person（actor→cast）"
+    ],
+    [
+      "classmate.exports",
       "dw.bridge_product_movie",
-      "仅 confirmed，去重后 8,983 对"
+      "cm_product_movie confirmed"
     ],
     [
-      "ods.sup_*",
-      "dw.dim_movie",
-      "标题/年份/类型/演职员/IMDb ID 的补充证据"
+      "classmate.kaggle",
+      "ods.warehouse",
+      "sup_kaggle_product 证据表"
     ],
     [
-      "ods.sup_*",
-      "dw.dim_person",
-      "人物外部 ID 补充"
-    ],
-    [
-      "ods.sup_*",
-      "dw.dim_product",
-      "分类证据（movie/series/uncertain…）"
-    ],
-    [
-      "dw.dim_movie",
-      "dw.fact_review",
-      "movie_id 左连接解析"
-    ],
-    [
-      "dw.bridge_product_movie",
-      "dw.fact_review",
-      "movie_id 来源"
+      "classmate.ucsd_all",
+      "ods.warehouse",
+      "sup_ucsd_all_product 证据表"
     ],
     [
       "dw.fact_review",
@@ -215,7 +215,7 @@
     [
       "dw.dim_movie",
       "graph.neo4j",
-      "(:Movie) 节点（含 review_count/avg_score 聚合属性）"
+      "(:Movie) 节点（含 review_count/avg_score）"
     ],
     [
       "dw.dim_person",

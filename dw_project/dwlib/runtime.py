@@ -9,8 +9,8 @@ from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REL_DB = str(ROOT / 'data' / 'relational' / 'dw_relational.sqlite')
-PARQUET = os.environ.get('DW_PARQUET', r'D:\datasets\dw_parquet\warehouse')
+REL_DB = str(ROOT / 'data' / 'relational_v2' / 'dw_relational.sqlite')
+PARQUET = os.environ.get('DW_PARQUET', r'D:\datasets\dw_parquet_v2\warehouse')
 NEO4J_URI = os.environ.get('DW_NEO4J_URI', 'bolt://127.0.0.1:7687')
 SPARK_ENV = {
     'TEMP': r'D:\datasets\dw_tmp', 'TMP': r'D:\datasets\dw_tmp',

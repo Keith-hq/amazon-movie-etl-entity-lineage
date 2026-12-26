@@ -1,56 +1,71 @@
 {
-  "generated_at": "2026-12-26T17:13:41",
+  "generated_at": "2026-12-26T21:41:42",
   "non_movie": {
-    "explicit_non_movie_products": 5215,
-    "explicit_non_movie_reviews": 107986,
+    "explicit_non_movie_products": 6239,
+    "explicit_non_movie_reviews": 149267,
     "classification_counts": {
-      "uncertain": 237612,
-      "movie": 10232,
-      "series": 2858,
-      "concert_other": 1450,
-      "collection": 826,
-      "non_movie": 81
+      "uncertain": 228284,
+      "movie": 18536,
+      "series": 3145,
+      "non_movie": 2035,
+      "collection": 992,
+      "concert_other": 67
     },
-    "note": "series/concert_other/collection/non_movie 为非电影类；uncertain（237,612 个商品）证据不足，保留待确认，不计入电影。"
+    "classification_raw_counts": {
+      "pending": 228284,
+      "movie": 18536,
+      "television_series": 3145,
+      "non_movie": 2035,
+      "compilation": 992,
+      "concert_or_other": 67
+    },
+    "note": "classification 为统一词表（pending→uncertain, television_series→series, compilation→collection, concert_or_other→concert_other）；explicit non-movie = series/concert_other/collection/non_movie；uncertain 证据不足保留待确认，不计入电影。"
   },
   "harry_potter": {
     "movies": [
       {
-        "movie_id": "mov_3c33dda6efea845b39fd53f4",
+        "movie_id": "imdb:tt0304141",
         "title": "Harry Potter and the Prisoner of Azkaban",
         "release_year": 2004,
         "imdb_id": "tt0304141"
       },
       {
-        "movie_id": "mov_d632ab1903eab9a5f82cf18d",
+        "movie_id": "imdb:tt0330373",
+        "title": "Harry Potter and the Goblet of Fire",
+        "release_year": 2005,
+        "imdb_id": "tt0330373"
+      },
+      {
+        "movie_id": "imdb:tt0373889",
         "title": "Harry Potter and the Order of the Phoenix",
         "release_year": 2007,
         "imdb_id": "tt0373889"
       },
       {
-        "movie_id": "mov_5cbe41b6f574d6ecbe3770e9",
+        "movie_id": "imdb:tt0417741",
         "title": "Harry Potter and the Half-Blood Prince",
         "release_year": 2009,
         "imdb_id": "tt0417741"
       },
       {
-        "movie_id": "mov_d81d40f4997747a0cfb69606",
+        "movie_id": "imdb:tt0926084",
         "title": "Harry Potter and the Deathly Hallows: Part 1",
         "release_year": 2010,
         "imdb_id": "tt0926084"
       }
     ],
-    "movie_count": 4,
+    "movie_count": 5,
     "products": [
       "B00005JMAH",
+      "B000E6EK3S",
       "B00005JPI2",
       "B000ZECQ08",
-      "B001UV4XI8",
-      "B004P9FAK2"
+      "B004P9FAK2",
+      "B001UV4XI8"
     ],
-    "product_count": 5,
-    "reviews": 3152,
-    "metadata_product_rows": 7,
+    "product_count": 6,
+    "reviews": 3710,
+    "metadata_product_rows": 8,
     "page_snapshots_for_mapped_products": 0,
     "reader_snapshots_for_mapped_products": 0,
     "page_snapshots_with_hp_title": [
@@ -71,6 +86,6 @@
         "title": "Harry Potter and the Goblet of Fire"
       }
     ],
-    "note": "在已确认的电影实体中找到 4 部哈利波特电影、5 个确认映射的商品版本；这 5 个商品没有保存在本项目的实时页面快照（sup_page_product/sup_reader_product 均为 0），但有 7 条 UCSD 2018 元数据记录。页面快照中另有 4 个标题含 Harry Potter 的商品（第一部《魔法石》3 个不同网页：0790767325/079076735X/5550130718，以及《火焰杯》B0009PRU6S），它们没有被确认映射到电影实体，因此未参与作品合并。"
+    "note": "v2：电影实体来自同学 IMDb 锚定模型（title 来自 field_assertion），商品→作品映射来自 cm_product_movie（confirmed）。页面快照与 Reader 快照仍来自本项目采集。"
   }
 }

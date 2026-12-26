@@ -18,8 +18,8 @@ from pathlib import Path
 from neo4j import GraphDatabase
 
 ROOT = Path(__file__).resolve().parents[1]
-REL = ROOT / 'data' / 'relational' / 'dw_relational.sqlite'
-REPORT = ROOT / 'data' / 'graph' / 'load_report.json'
+REL = ROOT / 'data' / 'relational_v2' / 'dw_relational.sqlite'
+REPORT = ROOT / 'data' / 'graph_v2' / 'load_report.json'
 URI = 'bolt://127.0.0.1:7687'
 
 

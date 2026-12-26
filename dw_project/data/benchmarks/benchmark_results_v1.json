@@ -1,0 +1,1073 @@
+{
+  "generated_at": "2026-12-26T17:12:03",
+  "repeats": 3,
+  "warmups": 1,
+  "environment": {
+    "sqlite": "SQLite (single process, star schema, 2.16 GB)",
+    "spark": "Spark 3.5.5 local[4] on Parquet (606 MB)",
+    "neo4j": "Neo4j 4.4.40 Community, Bolt, heap 2G"
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "title": "某年上映电影数量",
+      "category": "时间",
+      "params": {
+        "year": 2008
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            0.1,
+            0.08,
+            0.08
+          ],
+          "median_ms": 0.08,
+          "mean_ms": 0.09,
+          "min_ms": 0.08,
+          "rows": 1
+        },
+        "spark": {
+          "runs_ms": [
+            269.92,
+            275.0,
+            274.19
+          ],
+          "median_ms": 274.19,
+          "mean_ms": 273.04,
+          "min_ms": 269.92,
+          "rows": 1
+        },
+        "neo4j": {
+          "runs_ms": [
+            20.35,
+            13.97,
+            16.25
+          ],
+          "median_ms": 16.25,
+          "mean_ms": 16.86,
+          "min_ms": 13.97,
+          "rows": 1
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q02",
+      "title": "按片名关键字查电影及版本数",
+      "category": "名称",
+      "params": {
+        "keyword": "Harry Potter",
+        "pattern": "%Harry Potter%"
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            4.99,
+            6.76,
+            6.06
+          ],
+          "median_ms": 6.06,
+          "mean_ms": 5.94,
+          "min_ms": 4.99,
+          "rows": 4
+        },
+        "spark": {
+          "runs_ms": [
+            1508.9,
+            933.72,
+            925.09
+          ],
+          "median_ms": 933.72,
+          "mean_ms": 1122.57,
+          "min_ms": 925.09,
+          "rows": 4
+        },
+        "neo4j": {
+          "runs_ms": [
+            25.59,
+            23.53,
+            25.5
+          ],
+          "median_ms": 25.5,
+          "mean_ms": 24.87,
+          "min_ms": 23.53,
+          "rows": 4
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q03",
+      "title": "某导演执导电影数量",
+      "category": "导演",
+      "params": {
+        "name": "Sam Newfield"
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            0.22,
+            0.11,
+            0.1
+          ],
+          "median_ms": 0.11,
+          "mean_ms": 0.14,
+          "min_ms": 0.1,
+          "rows": 1
+        },
+        "spark": {
+          "runs_ms": [
+            783.44,
+            761.77,
+            652.98
+          ],
+          "median_ms": 761.77,
+          "mean_ms": 732.73,
+          "min_ms": 652.98,
+          "rows": 1
+        },
+        "neo4j": {
+          "runs_ms": [
+            19.15,
+            18.08,
+            18.89
+          ],
+          "median_ms": 18.89,
+          "mean_ms": 18.71,
+          "min_ms": 18.08,
+          "rows": 1
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q04",
+      "title": "某演员参演电影数量",
+      "category": "演员",
+      "params": {
+        "name": "Amitabh Bachchan"
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            0.18,
+            0.1,
+            0.08
+          ],
+          "median_ms": 0.1,
+          "mean_ms": 0.12,
+          "min_ms": 0.08,
+          "rows": 1
+        },
+        "spark": {
+          "runs_ms": [
+            586.96,
+            379.67,
+            365.87
+          ],
+          "median_ms": 379.67,
+          "mean_ms": 444.17,
+          "min_ms": 365.87,
+          "rows": 1
+        },
+        "neo4j": {
+          "runs_ms": [
+            13.22,
+            13.56,
+            14.17
+          ],
+          "median_ms": 13.56,
+          "mean_ms": 13.65,
+          "min_ms": 13.22,
+          "rows": 1
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q05",
+      "title": "某类型电影数量",
+      "category": "类型",
+      "params": {
+        "genre": "Action"
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            0.27,
+            0.22,
+            0.31
+          ],
+          "median_ms": 0.27,
+          "mean_ms": 0.27,
+          "min_ms": 0.22,
+          "rows": 1
+        },
+        "spark": {
+          "runs_ms": [
+            138.13,
+            124.8,
+            155.28
+          ],
+          "median_ms": 138.13,
+          "mean_ms": 139.4,
+          "min_ms": 124.8,
+          "rows": 1
+        },
+        "neo4j": {
+          "runs_ms": [
+            8.54,
+            10.54,
+            6.46
+          ],
+          "median_ms": 8.54,
+          "mean_ms": 8.51,
+          "min_ms": 6.46,
+          "rows": 1
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q06",
+      "title": "执导电影最多的导演 Top 10",
+      "category": "导演",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            27.31,
+            28.35,
+            23.84
+          ],
+          "median_ms": 27.31,
+          "mean_ms": 26.5,
+          "min_ms": 23.84,
+          "rows": 10
+        },
+        "spark": {
+          "runs_ms": [
+            786.61,
+            514.32,
+            563.44
+          ],
+          "median_ms": 563.44,
+          "mean_ms": 621.46,
+          "min_ms": 514.32,
+          "rows": 10
+        },
+        "neo4j": {
+          "runs_ms": [
+            49.38,
+            54.49,
+            51.94
+          ],
+          "median_ms": 51.94,
+          "mean_ms": 51.94,
+          "min_ms": 49.38,
+          "rows": 10
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q07",
+      "title": "参演电影最多的演员 Top 10",
+      "category": "演员",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            19.9,
+            20.2,
+            20.67
+          ],
+          "median_ms": 20.2,
+          "mean_ms": 20.26,
+          "min_ms": 19.9,
+          "rows": 10
+        },
+        "spark": {
+          "runs_ms": [
+            487.16,
+            569.27,
+            723.35
+          ],
+          "median_ms": 569.27,
+          "mean_ms": 593.26,
+          "min_ms": 487.16,
+          "rows": 10
+        },
+        "neo4j": {
+          "runs_ms": [
+            77.6,
+            80.53,
+            64.56
+          ],
+          "median_ms": 77.6,
+          "mean_ms": 74.23,
+          "min_ms": 64.56,
+          "rows": 10
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q08",
+      "title": "经常合作的导演-演员组合 Top 10",
+      "category": "合作关系",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            56.5,
+            56.53,
+            53.03
+          ],
+          "median_ms": 56.5,
+          "mean_ms": 55.35,
+          "min_ms": 53.03,
+          "rows": 10
+        },
+        "spark": {
+          "runs_ms": [
+            905.98,
+            791.22,
+            725.42
+          ],
+          "median_ms": 791.22,
+          "mean_ms": 807.54,
+          "min_ms": 725.42,
+          "rows": 10
+        },
+        "neo4j": {
+          "runs_ms": [
+            421.24,
+            344.35,
+            304.61
+          ],
+          "median_ms": 344.35,
+          "mean_ms": 356.73,
+          "min_ms": 304.61,
+          "rows": 10
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q09",
+      "title": "经常合作的演员组合 Top 10",
+      "category": "合作关系",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            18.04,
+            18.99,
+            18.65
+          ],
+          "median_ms": 18.65,
+          "mean_ms": 18.56,
+          "min_ms": 18.04,
+          "rows": 10
+        },
+        "spark": {
+          "runs_ms": [
+            683.76,
+            691.43,
+            679.94
+          ],
+          "median_ms": 683.76,
+          "mean_ms": 685.04,
+          "min_ms": 679.94,
+          "rows": 10
+        },
+        "neo4j": {
+          "runs_ms": [
+            485.2,
+            394.18,
+            308.87
+          ],
+          "median_ms": 394.18,
+          "mean_ms": 396.08,
+          "min_ms": 308.87,
+          "rows": 10
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q10",
+      "title": "评分 3 分以上且评论数达标的电影 Top 10",
+      "category": "用户评价",
+      "params": {
+        "min_avg": 3.0,
+        "min_reviews": 5
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            298.11,
+            303.73,
+            315.74
+          ],
+          "median_ms": 303.73,
+          "mean_ms": 305.86,
+          "min_ms": 298.11,
+          "rows": 10
+        },
+        "spark": {
+          "runs_ms": [
+            1516.52,
+            1725.11,
+            1408.77
+          ],
+          "median_ms": 1516.52,
+          "mean_ms": 1550.13,
+          "min_ms": 1408.77,
+          "rows": 10
+        },
+        "neo4j": {
+          "runs_ms": [
+            262.9,
+            220.24,
+            230.17
+          ],
+          "median_ms": 230.17,
+          "mean_ms": 237.77,
+          "min_ms": 220.24,
+          "rows": 10
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q11",
+      "title": "评论最多的电影 Top 10",
+      "category": "用户评价",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            309.68,
+            307.68,
+            321.92
+          ],
+          "median_ms": 309.68,
+          "mean_ms": 313.09,
+          "min_ms": 307.68,
+          "rows": 10
+        },
+        "spark": {
+          "runs_ms": [
+            705.06,
+            861.37,
+            723.43
+          ],
+          "median_ms": 723.43,
+          "mean_ms": 763.29,
+          "min_ms": 705.06,
+          "rows": 10
+        },
+        "neo4j": {
+          "runs_ms": [
+            369.45,
+            352.69,
+            365.7
+          ],
+          "median_ms": 365.7,
+          "mean_ms": 362.61,
+          "min_ms": 352.69,
+          "rows": 10
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q12",
+      "title": "各年份电影评论数",
+      "category": "时间",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            46713.89,
+            10483.74,
+            7694.63
+          ],
+          "median_ms": 10483.74,
+          "mean_ms": 21630.75,
+          "min_ms": 7694.63,
+          "rows": 15
+        },
+        "spark": {
+          "runs_ms": [
+            575.32,
+            483.6,
+            543.78
+          ],
+          "median_ms": 543.78,
+          "mean_ms": 534.23,
+          "min_ms": 483.6,
+          "rows": 15
+        },
+        "neo4j": {
+          "runs_ms": [
+            115.98,
+            140.81,
+            133.16
+          ],
+          "median_ms": 133.16,
+          "mean_ms": 129.98,
+          "min_ms": 115.98,
+          "rows": 15
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q13",
+      "title": "某年各季度电影评论数",
+      "category": "时间",
+      "params": {
+        "year": 2008
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            776.63,
+            761.7,
+            780.55
+          ],
+          "median_ms": 776.63,
+          "mean_ms": 772.96,
+          "min_ms": 761.7,
+          "rows": 4
+        },
+        "spark": {
+          "runs_ms": [
+            453.54,
+            376.16,
+            323.43
+          ],
+          "median_ms": 376.16,
+          "mean_ms": 384.38,
+          "min_ms": 323.43,
+          "rows": 4
+        },
+        "neo4j": {
+          "runs_ms": [
+            136.39,
+            136.76,
+            126.7
+          ],
+          "median_ms": 136.39,
+          "mean_ms": 133.28,
+          "min_ms": 126.7,
+          "rows": 4
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q14",
+      "title": "某年某月电影评论数",
+      "category": "时间",
+      "params": {
+        "year": 2008,
+        "month": 6
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            808.69,
+            804.46,
+            870.64
+          ],
+          "median_ms": 808.69,
+          "mean_ms": 827.93,
+          "min_ms": 804.46,
+          "rows": 1
+        },
+        "spark": {
+          "runs_ms": [
+            253.07,
+            293.77,
+            234.86
+          ],
+          "median_ms": 253.07,
+          "mean_ms": 260.57,
+          "min_ms": 234.86,
+          "rows": 1
+        },
+        "neo4j": {
+          "runs_ms": [
+            142.37,
+            140.17,
+            132.39
+          ],
+          "median_ms": 140.17,
+          "mean_ms": 138.31,
+          "min_ms": 132.39,
+          "rows": 1
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q15",
+      "title": "某星期几的电影评论数",
+      "category": "时间",
+      "params": {
+        "weekday": 1
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            1123.02,
+            1265.33,
+            1017.08
+          ],
+          "median_ms": 1123.02,
+          "mean_ms": 1135.14,
+          "min_ms": 1017.08,
+          "rows": 1
+        },
+        "spark": {
+          "runs_ms": [
+            317.27,
+            306.98,
+            288.33
+          ],
+          "median_ms": 306.98,
+          "mean_ms": 304.19,
+          "min_ms": 288.33,
+          "rows": 1
+        },
+        "neo4j": {
+          "runs_ms": [
+            103.53,
+            92.27,
+            78.14
+          ],
+          "median_ms": 92.27,
+          "mean_ms": 91.31,
+          "min_ms": 78.14,
+          "rows": 1
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q16",
+      "title": "正面评价最多的电影 Top 10",
+      "category": "用户评价",
+      "params": {
+        "min_score": 4
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            2239.0,
+            2209.64,
+            2420.91
+          ],
+          "median_ms": 2239.0,
+          "mean_ms": 2289.85,
+          "min_ms": 2209.64,
+          "rows": 10
+        },
+        "spark": {
+          "runs_ms": [
+            757.67,
+            800.71,
+            677.86
+          ],
+          "median_ms": 757.67,
+          "mean_ms": 745.41,
+          "min_ms": 677.86,
+          "rows": 10
+        },
+        "neo4j": {
+          "runs_ms": [
+            535.28,
+            540.15,
+            532.47
+          ],
+          "median_ms": 535.28,
+          "mean_ms": 535.97,
+          "min_ms": 532.47,
+          "rows": 10
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q17",
+      "title": "类型 + 年份区间组合统计",
+      "category": "组合查询",
+      "params": {
+        "genre": "Drama",
+        "year_from": 2000,
+        "year_to": 2010
+      },
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            69.71,
+            63.47,
+            64.54
+          ],
+          "median_ms": 64.54,
+          "mean_ms": 65.91,
+          "min_ms": 63.47,
+          "rows": 1
+        },
+        "spark": {
+          "runs_ms": [
+            3012.58,
+            2808.53,
+            3118.59
+          ],
+          "median_ms": 3012.58,
+          "mean_ms": 2979.9,
+          "min_ms": 2808.53,
+          "rows": 1
+        },
+        "neo4j": {
+          "runs_ms": [
+            196.56,
+            213.53,
+            197.28
+          ],
+          "median_ms": 197.28,
+          "mean_ms": 202.46,
+          "min_ms": 196.56,
+          "rows": 1
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q18",
+      "title": "各类型电影数量排行",
+      "category": "类型",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            2.27,
+            2.19,
+            2.36
+          ],
+          "median_ms": 2.27,
+          "mean_ms": 2.27,
+          "min_ms": 2.19,
+          "rows": 22
+        },
+        "spark": {
+          "runs_ms": [
+            565.69,
+            566.89,
+            635.44
+          ],
+          "median_ms": 566.89,
+          "mean_ms": 589.34,
+          "min_ms": 565.69,
+          "rows": 22
+        },
+        "neo4j": {
+          "runs_ms": [
+            34.05,
+            34.9,
+            48.4
+          ],
+          "median_ms": 34.9,
+          "mean_ms": 39.12,
+          "min_ms": 34.05,
+          "rows": 22
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q19",
+      "title": "商品分类分布（非电影数据识别）",
+      "category": "溯源",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            174.41,
+            172.12,
+            190.55
+          ],
+          "median_ms": 174.41,
+          "mean_ms": 179.03,
+          "min_ms": 172.12,
+          "rows": 6
+        },
+        "spark": {
+          "runs_ms": [
+            558.37,
+            547.82,
+            512.71
+          ],
+          "median_ms": 547.82,
+          "mean_ms": 539.63,
+          "min_ms": 512.71,
+          "rows": 6
+        },
+        "neo4j": {
+          "runs_ms": [
+            102.94,
+            100.06,
+            94.72
+          ],
+          "median_ms": 100.06,
+          "mean_ms": 99.24,
+          "min_ms": 94.72,
+          "rows": 6
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q20",
+      "title": "哈利波特系列电影及版本数（溯源）",
+      "category": "溯源",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            1.67,
+            2.06,
+            1.66
+          ],
+          "median_ms": 1.67,
+          "mean_ms": 1.8,
+          "min_ms": 1.66,
+          "rows": 4
+        },
+        "spark": {
+          "runs_ms": [
+            843.47,
+            659.55,
+            601.56
+          ],
+          "median_ms": 659.55,
+          "mean_ms": 701.53,
+          "min_ms": 601.56,
+          "rows": 4
+        },
+        "neo4j": {
+          "runs_ms": [
+            12.94,
+            15.44,
+            19.11
+          ],
+          "median_ms": 15.44,
+          "mean_ms": 15.83,
+          "min_ms": 12.94,
+          "rows": 4
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q21",
+      "title": "电影评论评分分布",
+      "category": "用户评价",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            5092.67,
+            5071.38,
+            4696.74
+          ],
+          "median_ms": 5071.38,
+          "mean_ms": 4953.6,
+          "min_ms": 4696.74,
+          "rows": 5
+        },
+        "spark": {
+          "runs_ms": [
+            361.08,
+            367.97,
+            390.15
+          ],
+          "median_ms": 367.97,
+          "mean_ms": 373.07,
+          "min_ms": 361.08,
+          "rows": 5
+        },
+        "neo4j": {
+          "runs_ms": [
+            98.42,
+            101.45,
+            109.51
+          ],
+          "median_ms": 101.45,
+          "mean_ms": 103.13,
+          "min_ms": 98.42,
+          "rows": 5
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    },
+    {
+      "id": "Q22",
+      "title": "各上映年份电影数量",
+      "category": "时间",
+      "params": {},
+      "backends": {
+        "sqlite": {
+          "runs_ms": [
+            1.25,
+            1.16,
+            0.95
+          ],
+          "median_ms": 1.16,
+          "mean_ms": 1.12,
+          "min_ms": 0.95,
+          "rows": 101
+        },
+        "spark": {
+          "runs_ms": [
+            236.6,
+            235.32,
+            411.73
+          ],
+          "median_ms": 236.6,
+          "mean_ms": 294.55,
+          "min_ms": 235.32,
+          "rows": 101
+        },
+        "neo4j": {
+          "runs_ms": [
+            20.22,
+            19.7,
+            18.0
+          ],
+          "median_ms": 19.7,
+          "mean_ms": 19.31,
+          "min_ms": 18.0,
+          "rows": 101
+        }
+      },
+      "consistent": true,
+      "consistent_detail": {
+        "sqlite": true,
+        "spark": true,
+        "neo4j": true
+      }
+    }
+  ]
+}

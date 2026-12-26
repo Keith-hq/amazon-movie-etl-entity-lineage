@@ -1,201 +1,153 @@
-# Amazon 电影数据仓库大项目（三存储模型 + 数据治理 + 性能对比）
+# Amazon 电影数据仓库大项目（v2：同学补充数据升级版）
 
-本目录是期末大作业「数据仓库大项目」的完整实现：以 SNAP Amazon movie reviews（`movies.txt.gz`）为事实来源，复用工作区已有 ODS 仓库（`D:/datasets/amazon-movie-etl-entity-lineage/warehouse.sqlite`，25.7 GB）中的评论、商品、电影、人物、类型、版本映射与第三方补充证据，建立**关系型星型模型**、**Spark on Parquet 分布式文件型仓库**、**Neo4j 属性图**三套存储模型，统一 22 条查询目录，量化对比三端执行时间，并配套数据治理体系与 Web 展现界面。
+本目录是期末大作业「数据仓库大项目」的完整实现。**v2 在 v1 基础上并入同学数据包的 IMDb 锚定实体模型与全量目录元数据**（见 `data/supplement/classmate_20261226/README.md`），用新数据重建了关系型星型模型、Parquet 文件仓库与 Neo4j 属性图，重跑 22 条统一查询、三端基准、数据治理与 Web 界面。
 
-## 1. 数据来源与预处理
+## 1. 数据来源（v2）
 
-| 来源 | 内容 | 在项目中的作用 |
+| 来源 | 内容 | 用途 |
 |---|---|---|
-| Stanford SNAP `movies.txt.gz`（官方统计 7,911,684 评论 / 253,059 商品 / 889,176 用户，1997-08 至 2012-10） | 评论（productId、userId、profileName、helpfulness、score、time、summary、text） | 事实表 `fact_review` 的唯一来源 |
-| UCSD 2018 Movies & TV 元数据、SNAP 2014/2006 元数据、IMDb 公开基础表、商品页面快照（`sup_page_product` 6,833 / `sup_reader_product` 1,520） | 标题、上映年份、类型、导演、演员、版本、IMDb ID | 电影/人物/类型/商品维度与商品-作品映射的证据 |
-| 评论商品清单 `product` | 253,059 个 ASIN | `dim_product` 与版本映射 `bridge_product_movie` |
+| Stanford SNAP `movies.txt.gz` | 7,911,684 评论 / 253,059 商品 / 889,176 用户（1997-08 至 2012-10） | 评论事实表唯一来源 |
+| 同学补充导出 `cm_*`（IMDb 锚定） | 电影 18,619（title/release_year 全有）、人物 103,729、电影-人物 204,233（actor 169,529 / director 24,739 / other 9,965）、电影-类型 40,090（28 类）、movie_release 18,625、商品-作品确认映射 19,038（single_film_edition 18,230 / film_series_member 808）、商品版本分类 253,059、人物别名 103,905、外部 ID 122,348 | 维度与桥表的实体层 |
+| 同学 `field_assertion`/`field_selection` 导出 | 电影 title/original_title/title_type、人物 name_raw | 维度名称字段 |
+| Kaggle 三个 Video 评论表（9,427,621 行 / 540,227 ASIN） | product_title 等 | 目录证据：ODS `sup_kaggle_product`（清单内 206,331） |
+| UCSD/SNAP 全量元数据 metadata.json.gz（9,430,088 行） | title/description/brand/price/categories | 目录证据：ODS `sup_ucsd_all_product`（126,171） |
+| 本项目 v1 采集 | 商品页面快照 sup_page_product 6,833 + sup_reader_product 1,520 | 页面级证据（同学无） |
 
-**清洗与实体化结果（ODS→DWD）**
+**覆盖**：有来源证据的商品 218,158 / 253,059（86.21%），缺失 34,901（v1 为 203,888 / 80.57% / 49,171）。
 
-- 评论：7,911,684 行全部装载；主键唯一；评分域 1–5；评论年份 1997–2012；用户 889,176 个。
-- 电影作品 `dim_movie`：8,903 部（IMDb ID 全部有值，上映年份全部有值，`release_precision='year'`，`release_date` 全为空）。
-- 人物 `dim_person`：12,647 人；导演关系 9,642 对、演员（cast）关系 9,162 对、类型关系 19,595 对。
-- 商品-作品映射 `bridge_product_movie`：只装载 `match_status='confirmed'` 的 8,983 对（对应 8,983 个商品、8,903 部作品）。
-- 电影关联评论：`fact_review.movie_id IS NOT NULL` 的 252,525 条（经商品→作品确认映射解析），覆盖 8,903 部作品；其余 7,659,159 条评论保留在事实表中但 `movie_id` 为空（TV、合集、演唱会、非电影或未确认商品）。
+**分类词表统一**（同学原词表 → 本项目词表）：pending→uncertain、television_series→series、compilation→collection、concert_or_other→concert_other。
 
-**过滤 TV/非电影（任务 3）**
-
-| 商品分类（`dim_product.classification`） | 商品数 | 含义 |
+| classification（统一） | 商品数 | 原词表 |
 |---|---:|---|
-| movie | 10,232 | 明确为电影商品 |
-| series | 2,858 | 剧集（TV）→ 非电影 |
-| concert_other | 1,450 | 演唱会/音乐视频等 → 非电影 |
-| collection | 826 | 合集（未验证内容）→ 非电影 |
-| non_movie | 81 | 明确非电影（书籍、游戏等） |
-| uncertain | 237,612 | 证据不足，待确认，不计入电影 |
+| movie | 18,536 | movie |
+| series | 3,145 | television_series |
+| non_movie | 2,035 | non_movie |
+| collection | 992 | compilation |
+| concert_other | 67 | concert_or_other |
+| uncertain | 228,284 | pending |
 
-显式非电影商品 **5,215** 个，对应评论 **107,986** 条；待确认商品 237,612 个（评论 7,523,569 条）。电影作品实体不直接使用商品分类，而是经 `product_movie` 确认映射得到（更严格，宁缺毋滥）。
+显式非电影商品 6,239 个，对应评论 149,267 条；uncertain 228,284 个保留待确认，不计入电影。
 
-## 2. 三种存储模型
+## 2. 三种存储模型（v2）
 
 ### 2.1 关系型数据仓库（SQLite 星型模型）
 
-- 文件：`data/relational/dw_relational.sqlite`（2.16 GB，构建 634.6 s，脚本 `scripts/build_relational.py`）
-- 维度：`dim_movie`(8,903) `dim_person`(12,647) `dim_genre`(22) `dim_product`(253,059) `dim_date`(6,209)
-- 桥表：`bridge_movie_genre`(19,595) `bridge_movie_person`(18,804) `bridge_product_movie`(8,983)
-- 事实：`fact_review`(7,911,684；其中 `movie_id` 非空 252,525)
-- 索引：`fact_review(movie_id)`、`(product_id)`、`(review_date_key)`、`(review_year, review_quarter)`、`(score)` 等 11 个二级索引；已执行 `ANALYZE`。
+- `data/relational_v2/dw_relational.sqlite`（2.20 GB，构建 592 s，`scripts/build_relational_v2.py`）
+- 维度：`dim_movie`(18,619；movie_id=imdb:tt…；title/original_title/release_year/title_type 全有，release_date 全空、precision=year)、`dim_person`(103,729；person_id=imdb:nm…，姓名全有)、`dim_genre`(28)、`dim_product`(253,059；classification + classification_raw)、`dim_date`(6,209)
+- 桥表：`bridge_movie_genre`(40,076)、`bridge_movie_person`(198,065；cast=actor 映射)、`bridge_product_movie`(19,038；confirmed)
+- 事实：`fact_review`(7,911,684；其中 `movie_id` 非空 **456,129**，v1 为 252,525；覆盖电影 18,619 部中的绝大多数)
 
-```sql
--- 事实表（粒度：一条评论）
-fact_review(review_id PK, product_id, movie_id NULL, reviewer_id, score, review_date_key,
-            helpful_votes, total_votes, review_year, review_quarter, review_month, weekday)
-```
+### 2.2 分布式文件型（Parquet + Spark SQL）
 
-### 2.2 分布式文件型数据仓库（Parquet + Spark SQL）
-
-- 文件：`data/file_dw/warehouse/`，Hive 风格目录，24 个 Parquet 文件，636 MB（压缩 snappy）；导出脚本 `scripts/build_file_dw.py`（PyArrow，133 s）。
-- `fact_review` 按 `review_year` 分区（16 个年份目录，`year=1997 … year=2012`），维表/桥表为单文件数据集。
-- Spark：3.5.5，`local[4]`，driver 4 GB，`spark.sql.shuffle.partitions=16`；运行时从 ASCII 镜像 `D:/datasets/dw_parquet/warehouse` 读取（Windows 下 Spark 对含中文的本地路径不友好），并加载 `winutils.exe`/`hadoop.dll`。
-- 查询脚本 `scripts/spark_check.py` 验证 22 条查询全部返回与关系库一致的结果。
+- `data/file_dw_v2/warehouse/`：24 个 Parquet 文件，640 MB（snappy），`fact_review` 按 `review_year` 分区（1997–2012，16 个目录）；导出 433 s（`scripts/build_file_dw.py`）。
+- Spark 3.5.5 `local[4]`，driver 4 GB，shuffle 16；运行时读 ASCII 镜像 `D:/datasets/dw_parquet_v2/warehouse`（winutils 见第 7 节）。
 
 ### 2.3 图数据库（Neo4j 4.4.40 Community）
 
-- 服务：`bolt://127.0.0.1:7687`（`tools/neo4j/neo4j-community-4.4.40`，本地关闭认证，heap 2 GB）；装载脚本 `scripts/load_graph.py`，耗时 61.7 s。
-
-| 节点 | 数量 | 关系 | 数量 |
-|---|---:|---|---:|
-| Movie | 8,903 | (:Movie)-[:HAS_REVIEW]->(:Review) | 252,525 |
-| Person | 12,647 | (:Movie)-[:HAS_GENRE]->(:Genre) | 19,595 |
-| Genre | 22 | (:Person)-[:DIRECTED]->(:Movie) | 9,642 |
-| Product | 253,059 | (:Person)-[:ACTED_IN]->(:Movie) | 9,162 |
-| Review | 252,525 | (:Product)-[:EDITION_OF]->(:Movie) | 8,983 |
-
-Movie 节点带 `review_count`、`avg_score` 预聚合属性；Review 节点带 `score/review_year/review_quarter/review_month/weekday`。
+- `scripts/load_graph.py` 重新装载，耗时 138.5 s；`data/graph_v2/load_report.json`。
+- 节点：Movie 18,619、Person 103,729、Genre 28、Product 253,059、Review **456,129**。
+- 关系：HAS_REVIEW 456,129、DIRECTED 24,739、ACTED_IN 163,647、HAS_GENRE 40,076、EDITION_OF 19,038。
 
 ## 3. 统一查询目录（22 条，`dwlib/queries.py`）
 
-每条查询定义一次，三种方言（SQLite SQL / Spark SQL / Cypher）实现，默认参数可复现：
+三方言（SQLite / Spark SQL / Cypher）实现，v2 对涉及人物/作品身份的查询增加 `person_id`、`movie_id` 列（避免同名人物/同名电影被合并），排序加入 ID 作为稳定次序。22/22 条查询三后端结果一致（排序后逐行比较，数值容差 0.001）。
 
 | 类别 | 查询 |
 |---|---|
-| 时间 | Q01 某年上映电影数；Q12 各年电影评论数；Q13 某年各季度评论数；Q14 某年某月评论数；Q15 某星期几评论数；Q22 各上映年份电影数 |
-| 名称 | Q02 片名关键字 → 电影及版本数（默认 Harry Potter） |
-| 导演/演员 | Q03 某导演执导数；Q04 某演员参演数；Q06 执导最多导演 Top10；Q07 参演最多演员 Top10 |
-| 合作关系 | Q08 导演-演员合作 Top10；Q09 演员-演员合作 Top10 |
-| 类型 | Q05 某类型电影数；Q18 各类型电影数排行 |
-| 用户评价 | Q10 平均分≥3 且评论数≥5 的电影 Top10；Q11 评论最多电影 Top10；Q16 正面评价（≥4 分）最多 Top10；Q21 评分分布 |
-| 组合 | Q17 类型 + 年份区间统计（电影数/评论数/平均分） |
-| 溯源 | Q19 商品分类分布（非电影识别）；Q20 哈利波特系列及版本数 |
+| 时间 | Q01 某年上映电影数（2008→869）；Q12 各年电影评论数；Q13 某年各季度；Q14 某年某月；Q15 某星期几；Q22 各上映年份电影数 |
+| 名称 | Q02 片名关键字 → 电影及版本数（Harry Potter→5 部） |
+| 导演/演员 | Q03 某导演执导数（Sam Newfield→24）；Q04 某演员参演数（Amitabh Bachchan→30）；Q06 执导最多导演 Top10（Joseph Kane 30）；Q07 参演最多演员 Top10（Eric Roberts 49、Christopher Lee 47） |
+| 合作关系 | Q08 导演-演员合作 Top10（Joseph Kane–Roy Rogers 15）；Q09 演员-演员合作 Top10（Roy Rogers–Trigger 21） |
+| 类型 | Q05 某类型电影数（Action→2,819）；Q18 各类型排行（Drama 9,315、Comedy 5,228） |
+| 用户评价 | Q10 平均分≥3 且评论数≥5 Top10（Looking for Ms. Locklear 5.0/32）；Q11 评论最多 Top10（Planet of the Apes 1,888/4.394）；Q16 正面评价最多 Top10（Planet of the Apes 1,612）；Q21 评分分布（1 星 43,531 …） |
+| 组合 | Q17 类型+年份区间（Drama 2000–2010：3,390 部 / 108,128 评论 / 3.895） |
+| 溯源 | Q19 商品分类分布；Q20 哈利波特系列及版本数 |
 
-**三端一致性**：22/22 条查询三后端结果一致（排序后逐行比较，数值容差 0.001）。
+## 4. 性能对比（`data/benchmarks/benchmark_results.{json,csv}`，v1 保留为 `*_v1.json`）
 
-## 4. 性能对比（`data/benchmarks/benchmark_results.{json,csv}`）
-
-方法：SQLite 单进程、Spark `local[4]`、Neo4j 4.4 服务端；每条查询每后端先预热 1 次（丢弃），再计时 3 次取中位数（ms）。
+方法：SQLite 单进程、Spark `local[4]`、Neo4j 4.4；每查询每后端预热 1 次 + 计时 3 次取中位数（ms）。
 
 | 指标 | SQLite | Spark + Parquet | Neo4j |
 |---|---:|---:|---:|
-| 22 条查询中位耗时之和 (ms) | 21,489.2 | 14,964.2 | **3,052.8** |
-| 各查询中位数的中位数 (ms) | **41.9** | 565.2 | 96.2 |
-| 最快查询数（22 条中） | **14** | 0 | 8 |
+| v2 中位耗时之和 (ms) | 47,981.4 | 21,778.8 | **12,785.8** |
+| v2 中位数的中位数 (ms) | 323.2 | 544.0 | **183.2** |
+| v2 最快查询数（22 条） | **13** | 2 | 7 |
+| v1 对照：中位耗时之和 (ms) | 21,489.2 | 14,964.2 | 3,052.8 |
+| v1 对照：最快查询数 | 14 | 0 | 8 |
 
-- SQLite 在点查/小聚合（Q01–Q07、Q18、Q20、Q22）上最快（0.08–27 ms）。
-- Neo4j 在跨 252,525 条评论的聚合（Q12–Q17、Q21）上最快（92–535 ms），整体总耗时最低。
-- Spark 本地伪分布式有 JVM/任务调度固定开销（每条查询 138–3,013 ms），在单机 local[4] 上没有优势；其价值在于分区裁剪与可横向扩展，大数据量/多节点时才会体现。
-- 最慢的 SQLite 查询是 Q12（10.5 s，7.9M 行按年分组，走 `review_year` 索引再过滤 `movie_id IS NOT NULL`）和 Q21（5.1 s）。
+- 数据量变大（电影 2.1 倍、人物 8.2 倍、电影评论 1.8 倍）后，Neo4j 在跨评论聚合（Q12–Q16、Q21）上仍最快；SQLite 在点查/小聚合上最快（0.07–82 ms，13 条最快），但 7.9M 行全表聚合 Q12 达 25.2 s；Spark 单机 `local[4]` 在本轮拿到 2 条最快（Q12 359 ms、Q14 173 ms），其余受 JVM/调度固定开销影响。
+- 图表：`reports/figures/benchmark_all_queries.png`、`benchmark_category_avg.png`（由 `scripts/make_charts.py` 重绘）。
 
-图表：`reports/figures/benchmark_all_queries.png`、`reports/figures/benchmark_category_avg.png`。
+## 5. 数据治理（`data/governance/`，v2）
 
-> 可随仓库分发的数据：`data/samples/` 提供全量维表/桥表 CSV、完整的电影关联评论事实 `fact_movie_review.csv`（252,525 行）以及全量评论事实的 10 万行随机抽样（详见 `data/samples/README.md`）。完整 2.16 GB SQLite、636 MB Parquet 与 Neo4j 存储不进入 Git，按第 7 节脚本重建。
+- `quality_report.json`：**24 条规则全部通过**（评论/用户官方对账、主键唯一、外键 0 孤儿、评分/年份/星期取值域、上映日期精度、confirmed 映射、姓名兜底、同名人物独立 ID、待确认分类单列、标题覆盖 18,619/18,619 等）。
+- `metadata_catalog.json`：9 张 DW 表（层/粒度/行数/说明）。
+- `lineage.json`：21 节点、36 条边（SNAP/同学导出/字段导出/Kaggle/UCSD-all → DW → Parquet/Neo4j → 查询目录 → Web）。
+- **溯源答案**（`provenance.json`）：
+  - 非电影数据：显式非电影商品 **6,239** 个（series 3,145 + non_movie 2,035 + collection 992 + concert_other 67），对应评论 **149,267** 条；uncertain 228,284 个商品保留待确认。
+  - 哈利波特系列：v2 找到 **5 部**电影（Prisoner of Azkaban 2004、Goblet of Fire 2005、Order of the Phoenix 2007、Half-Blood Prince 2009、Deathly Hallows Part 1 2010），确认映射商品版本 **6 个**（B00005JMAH、B000E6EK3S、B00005JPI2、B000ZECQ08、B004P9FAK2、B001UV4XI8），评论 3,710 条，UCSD 2018 元数据 8 条；这些商品的实时页面快照 sup_page_product / sup_reader_product 仍为 0 / 0。
+  - 页面快照中标题含 Harry Potter 的 4 个商品（《魔法石》3 个网页 0790767325 / 079076735X / 5550130718，以及 B0009PRU6S《火焰杯》）仍未确认映射到电影实体，只作页面证据保留。
 
-## 5. 数据治理体系（`data/governance/`）
-
-- **质量规则** `quality_report.json`：22 条规则全部通过（完整性、唯一性、参照完整性、有效性、一致性），包括官方统计对账（评论 7,911,684 / 用户 889,176）、主键唯一、0 孤儿外键、评分/年份/星期取值域、上映日期精度治理（8,903 部全部 `release_precision='year'`、`release_date` 为空，不虚构月日）、映射仅 confirmed、人物姓名缺失兜底、同名人物独立 ID（71 组同名）、待确认分类单列、演员覆盖有限告警。
-- **元数据目录** `metadata_catalog.json`：9 张 DW 表的层、粒度、行数、说明。
-- **数据血缘** `lineage.json`：21 个节点、34 条边，覆盖 ODS → DWD/DWS → Parquet/Neo4j → 查询目录 → Web。
-- **问题台账（治理发现）**：
-  1. `release_date` 全空 → 月度/季度上映统计不可做，改用评论时间口径并在界面注明；
-  2. cast 名单稀疏：8,856/8,903 部电影只有 1 名 cast，导致演员-演员合作对（Q09）覆盖很窄，结果只能作示例；
-  3. 71 组人物同名（不同 person_id），Q09 出现同名组合，按 person_id 区分不做姓名合并；
-  4. 106 个 source 人物无 canonical_name，维度以 person_id 兜底；
-  5. `uncertain` 商品 237,612 个（占 93.9%），未计入电影，电影作品只取经证据确认的映射。
-
-### 溯源查询答案（`provenance.json`）
-
-- **非电影数据**：显式非电影商品 **5,215** 个（series 2,858 + concert_other 1,450 + collection 826 + non_movie 81），对应评论 **107,986** 条；另有 uncertain 237,612 个商品、7,523,569 条评论保留待确认。
-- **哈利波特系列**：已确认电影实体 **4 部**（Prisoner of Azkaban 2004、Order of the Phoenix 2007、Half-Blood Prince 2009、Deathly Hallows Part 1 2010）；确认映射商品版本 **5 个**（B00005JMAH、B00005JPI2、B000ZECQ08、B001UV4XI8、B004P9FAK2），评论 3,152 条，UCSD 2018 元数据记录 7 条；这些商品的实时页面快照 `sup_page_product`/`sup_reader_product` 均为 **0**。
-- **页面快照中标题含 Harry Potter 的商品 4 个**：`0790767325`（魔法石 VHS）、`079076735X`（魔法石 DVD 宽屏特别版）、`5550130718`（魔法石 VHS USA）为第一部《魔法石》的 **3 个不同网页**，以及 `B0009PRU6S`（火焰杯）。这 4 个商品均没有 `product_movie` 确认映射（0 行），因此**未合并进电影实体**，只作为页面证据保留。
-
-## 6. Web 展现界面（`web/app.py` + `web/templates/index.html`）
-
-- 启动（需使用带 pyspark/flask/neo4j 的 ASCII 路径环境）：
+## 6. Web 展现界面
 
 ```powershell
 $env:DW_WEB_PORT = '5050'
-D:\datasets\dw_venv\Scripts\python.exe -B -u dw_project\web\app.py
-# 浏览器打开 http://127.0.0.1:5050
+D:\datasets\dw_venv\Scripts\python.exe -B -u dw_project\web\app.py   # http://127.0.0.1:5050
 ```
 
-- 页面：**概览**（KPI + 架构）；**查询工作台**（选查询/参数/后端 → 三端执行，显示毫秒数值、SVG 柱状图、结果表、历史）；**性能对比**（22 条基准柱状图对数刻度 + 类别平均 + 明细表）；**数据治理**（质量规则/元数据目录/血缘）；**溯源查询**（非电影统计、哈利波特）。
-- API：`GET /api/overview`、`GET /api/queries`、`POST /api/run`、`GET /api/benchmark`、`GET /api/governance`、`GET /api/history`。
+页面：概览（KPI 读 v2 行数）、查询工作台（三后端执行 + 毫秒数值 + SVG 柱状图 + 结果表 + 历史）、性能对比（v2 基准图/类别平均/明细）、数据治理（24 条规则/元数据目录/血缘）、溯源查询。已实测 Q01/Q07/Q11 三端一致（如 Q07 首行 Eric Roberts 49 部）。
 
-## 7. 复现步骤
+## 7. 复现步骤（v2）
 
 ```powershell
-# 1) 关系型星型模型（主环境 Python 3.13 的 sqlite3 可用；约 10 分钟）
-.\.venv\Scripts\python.exe -B -u dw_project\scripts\build_relational.py
-
-# 2) Parquet 文件仓库（约 2 分钟）
+# 0) 同学数据已解压/导入：D:\datasets\classmate_bundle_20261226、classmate_supplement_20261226.sqlite
+# 1) 关系型 v2（主环境 Python 3.13；约 10 分钟）
+.\.venv\Scripts\python.exe -B -u dw_project\scripts\build_relational_v2.py
+# 2) Parquet v2（约 7 分钟）+ 镜像
 dw_project\.venv\Scripts\python.exe -B -u dw_project\scripts\build_file_dw.py
-
-# 3) 启动 Neo4j（JAVA_HOME 指向 Temurin 11 JRE），然后装载图
-$env:JAVA_HOME = 'D:\tools\amazon-etl\java\temurin-11.0.32.1\jdk-11.0.32.1+1-jre'
-Start-Process dw_project\tools\neo4j\neo4j-community-4.4.40\bin\neo4j.bat -ArgumentList 'console' -WindowStyle Hidden
+Copy-Item -Recurse -Force dw_project\data\file_dw_v2\warehouse D:\datasets\dw_parquet_v2\warehouse
+# 3) Neo4j v2（需 Neo4j 服务在 bolt://127.0.0.1:7687，JAVA_HOME 指向 Temurin 11）
 dw_project\.venv\Scripts\python.exe -B -u dw_project\scripts\load_graph.py
-
-# 4) 验证查询（三端）
+# 4) 校验
 dw_project\.venv\Scripts\python.exe -B -u dw_project\scripts\check_queries.py
 dw_project\.venv\Scripts\python.exe -B -u dw_project\scripts\check_cypher.py
 D:\datasets\dw_venv\Scripts\python.exe -B -u dw_project\scripts\spark_check.py
-
-# 5) 基准测试（约 5 分钟）与图表
+# 5) 基准（约 8 分钟）与图表
 D:\datasets\dw_venv\Scripts\python.exe -B -u dw_project\scripts\benchmark.py --repeats 3 --warmups 1
 dw_project\.venv\Scripts\python.exe -B -u dw_project\scripts\make_charts.py
-
-# 6) 数据治理产物（用主环境 Python 3.13，其 sqlite3 可打开 WAL 模式的 25GB ODS 库）
+# 6) 治理（主环境 Python 3.13，可打开 25GB ODS）
 .\.venv\Scripts\python.exe -B -u dw_project\scripts\governance.py
-
-# 7) Web 界面
+# 7) Web
 D:\datasets\dw_venv\Scripts\python.exe -B -u dw_project\web\app.py
 ```
 
-环境要点（Windows 单机）：
-
-- `dw_project\.venv`（Python 3.12）：duckdb/flask/matplotlib/neo4j/pandas/pyarrow/pyspark 3.5.5（pyspark 需 `--no-cache-dir`，镜像源用清华）。
-- Spark 运行环境必须在纯 ASCII 路径：`D:\datasets\dw_venv`（复制 pyspark/py4j，安装 flask/neo4j）；`JAVA_HOME` 用已有的 Temurin 11 JRE；`HADOOP_HOME=D:\datasets\dw_hadoop` 放 `winutils.exe`、`hadoop.dll`；`TEMP/TMP=D:\datasets\dw_tmp`；Parquet 镜像 `D:\datasets\dw_parquet\warehouse`。
-- SQLite 在 `TEMP` 目录受限时会报 `unable to open database file`：连接后执行 `PRAGMA temp_store=MEMORY` 即可（`dwlib/runtime.py` 已设置）。
-- 打开 25 GB ODS（WAL 模式）请用主环境 `.venv` 的 Python 3.13；dw 的 3.12 uv 版 sqlite3 无法打开该库。
-- 所有大文件（数据库、Parquet、Neo4j 数据、虚拟环境）都在工作区/`D:\datasets` 内，未上传 Git。
+环境要点：Spark 需 ASCII 路径 venv（`D:\datasets\dw_venv`）、Java 11、`HADOOP_HOME=D:\datasets\dw_hadoop`（winutils/hadoop.dll）、`TEMP=D:\datasets\dw_tmp`；SQLite 连接后 `PRAGMA temp_store=MEMORY`；25 GB ODS（WAL）用主环境 Python 3.13 打开。
 
 ## 8. 目录结构
 
 ```
 dw_project/
-  dwlib/queries.py        22 条查询的三方言目录
-  dwlib/runtime.py        SQLite/Spark/Neo4j 运行封装
-  scripts/build_relational.py, build_file_dw.py, load_graph.py
-  scripts/check_queries.py, check_cypher.py, spark_check.py
-  scripts/benchmark.py, make_charts.py, governance.py
+  dwlib/queries.py, runtime.py        # 22 条查询三方言 + 运行时（v2 路径）
+  scripts/build_relational_v2.py      # v2 关系型星型模型
+  scripts/build_file_dw.py, load_graph.py, check_*.py, spark_check.py
+  scripts/benchmark.py, make_charts.py, governance.py, export_samples.py, make_report_docx.py
   web/app.py, web/templates/index.html
-  data/relational/        dw_relational.sqlite + build_report.json
-  data/file_dw/           warehouse/**.parquet + build_report.json
-  data/graph/load_report.json
-  data/benchmarks/        benchmark_results.json/.csv, web_history.jsonl
-  data/governance/        quality_report.json, metadata_catalog.json, lineage.json, provenance.json
-  reports/figures/        benchmark_all_queries.png, benchmark_category_avg.png
-  docs/                   期末大作业报告（Word）
+  data/relational_v2/                 # dw_relational.sqlite (2.20 GB) + build_report.json
+  data/file_dw_v2/warehouse/          # Parquet v2 (640 MB) + build_report.json
+  data/graph_v2/load_report.json      # Neo4j v2 计数
+  data/benchmarks/                    # benchmark_results.json/.csv（v2），*_v1.json 对照
+  data/governance/                    # quality_report / metadata_catalog / lineage / provenance（v2）
+  data/supplement/classmate_20261226/ # 同学补充库 440.7 MB + 对比报告
+  data/samples/                       # 可分发 CSV（v1 抽样；v2 可用 export_samples.py 重导）
+  data/relational/ data/file_dw/ data/graph/  # v1 基线（保留）
+  reports/figures/                    # v2 基准图
+  docs/                               # Word 报告（V2.0.0）
 ```
 
 ## 9. 限制与说明
 
-- Spark 为单机 `local[4]` 伪分布式，不是多节点集群；基准结果反映"同机同数据量"下的引擎特性，不代表集群扩展性。
-- 电影上映信息只有年份精度（`release_precision='year'`）；季度/月度/星期统计均按评论时间口径。
-- 数据源的演员名单只覆盖部分 cast（每片多为 1 人），演员合作类查询结果有限，仅作示例。
-- 事实表 `fact_review` 不存评论文本 `review_text`（保留在 ODS），文本仅用于来源证据与血缘。
-- 图数据库仅装载电影关联评论（252,525 条）为 Review 节点；全部 7.9M 评论保留在关系型与 Parquet 事实表中。
+- 同学 `cm_*` 实体用 IMDb 锚定 ID，已直接作为 v2 维度主键；v1 的 `mov_`/`per_` 内部 ID 保留在 v1 仓库，两者经 `imdb_id`/`external_id` 可映射。
+- 电影上映日期仍只有年份精度（`release_date` 全空）；季度/月度/星期统计按评论时间口径。
+- 演员为 IMDb principal cast（含少量非人物条目，如 Q09 出现的 "Trigger"），仅作来源事实展示。
+- Spark 为单机 `local[4]` 伪分布式，基准反映同机同数据量下的引擎特性。
+- 事实表不存评论文本（保留在 ODS）。

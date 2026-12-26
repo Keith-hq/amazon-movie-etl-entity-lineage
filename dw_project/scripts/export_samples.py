@@ -1,4 +1,4 @@
-"""Export a compact, GitHub-friendly CSV sample of the relational star schema.
+﻿"""Export a compact, GitHub-friendly CSV sample of the relational star schema.
 
 Full data (2.16 GB SQLite, 636 MB Parquet, Neo4j store) stays local; this script writes
 the dimension/bridge tables in full and the complete movie-linked review fact (252,525 rows)
@@ -13,8 +13,8 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DB = ROOT / 'data' / 'relational' / 'dw_relational.sqlite'
-OUT = ROOT / 'data' / 'samples'
+DB = ROOT / 'data' / 'relational_v2' / 'dw_relational.sqlite'
+OUT = ROOT / 'data' / 'samples_v2'
 
 
 def dump(con, sql, name, header=True):
@@ -73,3 +73,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

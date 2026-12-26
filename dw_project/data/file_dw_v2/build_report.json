@@ -1,0 +1,27 @@
+{
+  "tables": {
+    "dim_movie": 18619,
+    "dim_person": 103729,
+    "dim_genre": 28,
+    "dim_product": 253059,
+    "dim_date": 6209,
+    "bridge_movie_genre": 40076,
+    "bridge_movie_person": 198065,
+    "bridge_product_movie": 19038,
+    "fact_review": 7911684
+  },
+  "seconds": {
+    "dim_movie": 1.58,
+    "dim_person": 0.35,
+    "dim_genre": 0.01,
+    "dim_product": 1.16,
+    "dim_date": 0.08,
+    "bridge_movie_genre": 0.12,
+    "bridge_movie_person": 0.76,
+    "bridge_product_movie": 0.15,
+    "fact_review": 428.62
+  },
+  "bytes": 640171991,
+  "files": 24,
+  "total_seconds": 433.0
+}

@@ -5,7 +5,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from dwlib.queries import QUERIES, normalise_params
 
-con = sqlite3.connect(str(ROOT / 'data' / 'relational' / 'dw_relational.sqlite'))
+con = sqlite3.connect(str(ROOT / 'data' / 'relational_v2' / 'dw_relational.sqlite'))
 con.execute('PRAGMA temp_store=MEMORY')
 con.execute('PRAGMA cache_size=-200000')
 for q in QUERIES:

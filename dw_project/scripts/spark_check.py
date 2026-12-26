@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT))
 from dwlib.queries import QUERIES, normalise_params, spark_sql
 from pyspark.sql import SparkSession
 
-WH = os.environ.get('DW_PARQUET', r'D:\datasets\dw_parquet\warehouse')
+WH = os.environ.get('DW_PARQUET', r'D:\datasets\dw_parquet_v2\warehouse')
 spark = (SparkSession.builder.master('local[4]').appName('dw-check')
          .config('spark.ui.enabled', 'false')
          .config('spark.ui.showConsoleProgress', 'false')
@@ -50,3 +50,4 @@ for q in QUERIES:
     except Exception as e:
         print(f"{q['id']} ERROR {type(e).__name__}: {str(e)[:400]}", flush=True)
 spark.stop()
+

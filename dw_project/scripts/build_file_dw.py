@@ -14,17 +14,17 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 ROOT = Path(__file__).resolve().parents[1]
-REL = ROOT / 'data' / 'relational' / 'dw_relational.sqlite'
-OUT = ROOT / 'data' / 'file_dw' / 'warehouse'
+REL = ROOT / 'data' / 'relational_v2' / 'dw_relational.sqlite'
+OUT = ROOT / 'data' / 'file_dw_v2' / 'warehouse'
 
 TABLES = {
     'dim_movie': pa.schema([('movie_id', pa.string()), ('title', pa.string()), ('original_title', pa.string()),
                             ('release_year', pa.int32()), ('release_date', pa.string()),
                             ('release_precision', pa.string()), ('imdb_id', pa.string()),
-                            ('quality_status', pa.string())]),
+                            ('quality_status', pa.string()), ('title_type', pa.string())]),
     'dim_person': pa.schema([('person_id', pa.string()), ('canonical_name', pa.string()), ('external_id', pa.string())]),
     'dim_genre': pa.schema([('genre', pa.string())]),
-    'dim_product': pa.schema([('product_id', pa.string()), ('classification', pa.string()), ('crawl_status', pa.string())]),
+    'dim_product': pa.schema([('product_id', pa.string()), ('classification', pa.string()), ('classification_raw', pa.string()), ('crawl_status', pa.string())]),
     'dim_date': pa.schema([('date_key', pa.int32()), ('date', pa.string()), ('year', pa.int32()), ('quarter', pa.int32()),
                            ('month', pa.int32()), ('day', pa.int32()), ('weekday', pa.int32()),
                            ('weekday_name', pa.string()), ('is_weekend', pa.int32())]),
@@ -92,7 +92,7 @@ def main():
     report['bytes'] = sum(p.stat().st_size for p in OUT.rglob('*') if p.is_file())
     report['files'] = sum(1 for p in OUT.rglob('*') if p.is_file())
     report['total_seconds'] = round(time.perf_counter() - started, 1)
-    (ROOT / 'data' / 'file_dw' / 'build_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+    (ROOT / 'data' / 'file_dw_v2' / 'build_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
     print(json.dumps(report, ensure_ascii=False, indent=2), flush=True)
 
 
