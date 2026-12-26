@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Amazon 电影数据仓库 · 三存储模型性能对比</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1c2536;--muted:#667085;--line:#e4e7ec;--brand:#1d4ed8;--ok:#067647;--bad:#b42318;--sqlite:#2563eb;--spark:#ea580c;--neo4j:#059669}
+*{box-sizing:border-box}body{margin:0;font-family:"Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(120deg,#0f172a,#1e3a8a);color:#fff;padding:20px 28px}
+header h1{margin:0 0 4px;font-size:22px}header p{margin:0;opacity:.8;font-size:13px}
+nav{display:flex;gap:6px;padding:12px 28px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav button{border:1px solid var(--line);background:#fff;padding:8px 16px;border-radius:8px;cursor:pointer;font-size:14px}
+nav button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+main{padding:20px 28px;max-width:1500px;margin:auto}.tab{display:none}.tab.active{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:16px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.card h3{margin:0 0 10px;font-size:16px}.muted{color:var(--muted);font-size:13px}
+.grid{display:grid;gap:14px}.g6{grid-template-columns:repeat(6,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}.kpi .num{font-size:24px;font-weight:700;color:#1e3a8a}.kpi .lbl{font-size:12px;color:var(--muted);margin-top:4px}
+.arch{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px}.arch .box{border:1px dashed #94a3b8;border-radius:10px;padding:10px 14px;background:#f8fafc}.arch .arrow{color:#94a3b8}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}label{font-size:13px;color:var(--muted);display:block;margin-bottom:4px}
+select,input{padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:14px;min-width:150px}
+button.primary{background:var(--brand);color:#fff;border:none;padding:9px 22px;border-radius:8px;cursor:pointer;font-size:14px}button.primary:disabled{opacity:.5}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:#f8fafc;position:sticky;top:0}
+.tblwrap{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+.badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;background:#eef2ff;color:#3730a3;margin-right:6px}
+.ok{color:var(--ok);font-weight:700}.bad{color:var(--bad);font-weight:700}
+.timing{font-size:26px;font-weight:700}.c-sqlite{color:var(--sqlite)}.c-spark{color:var(--spark)}.c-neo4j{color:var(--neo4j)}
+.result{border:1px solid var(--line);border-radius:10px;padding:12px;background:#fff}.result h4{margin:0 0 6px;font-size:14px}
+svg text{font-family:"Microsoft YaHei",sans-serif}
+pre{background:#0f172a;color:#e2e8f0;padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:360px}
+.small{font-size:12px}
+</style>
+</head>
+<body>
+<header><h1>Amazon 电影数据仓库 · 三存储模型查询与性能对比</h1><p>关系型 SQLite 星型模型 ｜ Spark SQL on Parquet ｜ Neo4j 属性图　·　SNAP Amazon movie reviews 7,911,684 条评论 / 253,059 个商品</p></header>
+<nav>
+<button data-tab="overview" class="active">概览</button>
+<button data-tab="workbench">查询工作台</button>
+<button data-tab="bench">性能对比</button>
+<button data-tab="gov">数据治理</button>
+<button data-tab="prov">溯源查询</button>
+</nav>
+<main>
+<section id="overview" class="tab active">
+  <div class="grid g6" id="kpis"></div>
+  <div class="card" style="margin-top:16px"><h3>数据仓库分层与三种存储模型</h3>
+    <div class="arch">
+      <div class="box">SNAP movies.txt.gz<br><span class="muted">7,911,684 评论 · 253,059 商品</span></div><span class="arrow">→</span>
+      <div class="box">ODS 仓库（SQLite）<br><span class="muted">review / product / movie / person / product_movie …</span></div><span class="arrow">→</span>
+      <div class="box">DWD / DWS 星型模型<br><span class="muted">8 dims · 4 bridges · fact_review</span></div>
+    </div>
+    <div class="arch" style="margin-top:12px">
+      <div class="box" style="border-color:var(--sqlite)"><b class="c-sqlite">关系型</b>：SQLite 星型模型<br><span class="muted" id="size-sqlite"></span></div>
+      <div class="box" style="border-color:var(--spark)"><b class="c-spark">分布式文件型</b>：Parquet（按 review_year 分区）+ Spark SQL<br><span class="muted" id="size-parquet"></span></div>
+      <div class="box" style="border-color:var(--neo4j)"><b class="c-neo4j">图数据库</b>：Neo4j 4.4 属性图<br><span class="muted" id="graph-info"></span></div>
+    </div>
+  </div>
+  <div class="card"><h3>说明</h3><p class="muted">评论时间统计仅针对“电影关联评论”（商品经 product_movie 确认映射到电影作品，共 252,525 条 / 8,903 部电影）；上映日期原始数据只有年份精度（release_date 全为空），季度/月度统计因此使用评论时间，不虚构上映月日。22 条查询在三个后端返回一致结果（数值容差 0.001）。</p></div>
+</section>
+
+<section id="workbench" class="tab">
+  <div class="card"><h3>查询工作台</h3>
+    <div class="row">
+      <div><label>查询</label><select id="q-select" style="min-width:420px"></select></div>
+      <div id="param-box" class="row"></div>
+      <div><label>后端</label>
+        <label style="display:inline;margin-right:8px"><input type="checkbox" class="bk" value="sqlite" checked> SQLite</label>
+        <label style="display:inline;margin-right:8px"><input type="checkbox" class="bk" value="spark" checked> Spark</label>
+        <label style="display:inline"><input type="checkbox" class="bk" value="neo4j" checked> Neo4j</label></div>
+      <button class="primary" id="run-btn">执行查询</button>
+    </div>
+    <p class="muted" id="q-desc" style="margin:10px 0 0"></p>
+  </div>
+  <div class="card"><h3>执行时间（毫秒，本次实测）</h3><div id="live-chart"></div><div class="grid g3" id="timings" style="margin-top:12px"></div></div>
+  <div class="grid g3" id="results"></div>
+  <div class="card"><h3>最近查询历史</h3><div id="history" class="small muted"></div></div>
+</section>
+
+<section id="bench" class="tab">
+  <div class="card"><h3>基准测试：每条查询三后端中位数耗时（毫秒，对数刻度）</h3><div id="bench-chart"></div>
+    <p class="muted" id="bench-meta"></p></div>
+  <div class="card"><h3>按类别平均耗时（毫秒）</h3><div id="cat-chart"></div></div>
+  <div class="card"><h3>明细</h3><div class="tblwrap" id="bench-table"></div></div>
+</section>
+
+<section id="gov" class="tab">
+  <div class="card"><h3>数据质量规则（<span id="dq-sum"></span>）</h3><div class="tblwrap" id="dq-table"></div></div>
+  <div class="card"><h3>元数据目录</h3><div class="tblwrap" id="catalog-table"></div></div>
+  <div class="card"><h3>数据血缘</h3><div id="lineage"></div></div>
+</section>
+
+<section id="prov" class="tab">
+  <div class="card"><h3>在过程中，我们找出了多少非电影的数据？</h3><div id="prov-nonmovie"></div></div>
+  <div class="card"><h3>哈利波特系列：电影、版本与网页</h3><div id="prov-hp"></div></div>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const COLORS={sqlite:'#2563eb',spark:'#ea580c',neo4j:'#059669'}, NAMES={sqlite:'SQLite（关系型）',spark:'Spark + Parquet',neo4j:'Neo4j（图）'};
+let QUERIES=[];
+function esc(s){return String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+function fmt(v){if(v===null||v===undefined)return 'NULL'; if(typeof v==='number')return Number.isInteger(v)?v.toLocaleString():v.toLocaleString(undefined,{maximumFractionDigits:3}); return esc(v)}
+function tableHTML(rows,cols){ if(!rows||!rows.length)return '<div class="muted small">（无数据）</div>'; cols=cols||Object.keys(rows[0]);
+  return '<div class="tblwrap"><table><thead><tr>'+cols.map(c=>'<th>'+esc(c)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+cols.map(c=>'<td>'+fmt(r[c])+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function barChart(items,{width=1100,height=260,log=false,unit='ms'}={}){ // items:[{label,value,color}]
+  const padL=60,padB=70,padT=16,padR=16, W=width, H=height, n=items.length, bw=Math.max(6,Math.min(46,(W-padL-padR)/n*0.8)), gap=(W-padL-padR)/n;
+  const max=Math.max(...items.map(i=>i.value||0),1); const sc=v=>log?Math.log10(Math.max(v,0.01)+1)/Math.log10(max+1):v/max;
+  let s='<svg viewBox="0 0 '+W+' '+H+'" width="100%" height="'+H+'">';
+  for(let k=0;k<=4;k++){const y=padT+(H-padT-padB)*(1-k/4); s+='<line x1="'+padL+'" y1="'+y+'" x2="'+(W-padR)+'" y2="'+y+'" stroke="#e4e7ec"/><text x="'+(padL-6)+'" y="'+(y+4)+'" text-anchor="end" font-size="10" fill="#667085">'+(log?Math.round(Math.pow(max+1,k/4)-1):Math.round(max*k/4))+'</text>'}
+  items.forEach((it,i)=>{const x=padL+gap*i+(gap-bw)/2; const h=(H-padT-padB)*sc(it.value||0); const y=H-padB-h;
+    s+='<rect x="'+x+'" y="'+y+'" width="'+bw+'" height="'+Math.max(h,1)+'" fill="'+it.color+'" rx="2"><title>'+esc(it.label)+': '+it.value+' '+unit+'</title></rect>';
+    s+='<text x="'+(x+bw/2)+'" y="'+(H-padB+14)+'" text-anchor="middle" font-size="10" fill="#475467" transform="rotate(-25 '+(x+bw/2)+' '+(H-padB+14)+')">'+esc(it.label)+'</text>';
+    if(it.value>=max*0.12) s+='<text x="'+(x+bw/2)+'" y="'+(y-3)+'" text-anchor="middle" font-size="10" fill="#1c2536">'+it.value+'</text>';});
+  s+='</svg>'; return s;}
+async function j(url,opt){const r=await fetch(url,opt); return r.json()}
+$$('nav button').forEach(b=>b.onclick=()=>{$$('nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');$$('.tab').forEach(t=>t.classList.remove('active'));$('#'+b.dataset.tab).classList.add('active'); if(b.dataset.tab==='bench')loadBench(); if(b.dataset.tab==='gov')loadGov(); if(b.dataset.tab==='prov')loadGov()});
+async function loadOverview(){const d=await j('/api/overview'); const c=d.counts;
+  const items=[['评论总数',c.fact_review],['电影作品',c.dim_movie],['人物',c.dim_person],['类型',c.dim_genre],['商品',c.dim_product],['电影关联评论',c.fact_review_with_movie]];
+  $('#kpis').innerHTML=items.map(i=>'<div class="kpi"><div class="num">'+i[1].toLocaleString()+'</div><div class="lbl">'+i[0]+'</div></div>').join('');
+  $('#size-sqlite').textContent='库文件 '+((d.sizes.relational_sqlite||0)/1048576).toFixed(0)+' MB';
+  $('#size-parquet').textContent=((d.sizes.file_parquet||0)/1048576).toFixed(0)+' MB，24 个文件';
+  const g=d.graph||{}; $('#graph-info').textContent=g.node_counts?Object.entries(g.node_counts).map(([k,v])=>k+' '+v).join(' · '):''}
+async function loadQueries(){QUERIES=await j('/api/queries'); const cats={}; QUERIES.forEach(q=>{(cats[q.category]=cats[q.category]||[]).push(q)});
+  $('#q-select').innerHTML=Object.entries(cats).map(([c,arr])=>'<optgroup label="'+c+'">'+arr.map(q=>'<option value="'+q.id+'">'+q.id+' '+esc(q.title)+'</option>').join('')+'</optgroup>').join(''); renderParams()}
+function renderParams(){const q=QUERIES.find(x=>x.id===$('#q-select').value); $('#q-desc').textContent=q.description;
+  $('#param-box').innerHTML=(q.params||[]).map(p=>'<div><label>'+esc(p.label)+'</label><input id="p-'+p.name+'" value="'+p.default+'" style="width:130px"></div>').join('')}
+$('#q-select').onchange=renderParams;
+$('#run-btn').onclick=async()=>{const id=$('#q-select').value; const q=QUERIES.find(x=>x.id===id); const params={}; (q.params||[]).forEach(p=>{params[p.name]=$('#p-'+p.name).value}); const backends=$$('.bk:checked').map(x=>x.value); if(!backends.length)return;
+  $('#run-btn').disabled=true; $('#run-btn').textContent='执行中…';
+  try{const d=await j('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,params,backends})});
+    const items=[]; $('#timings').innerHTML=''; $('#results').innerHTML='';
+    for(const b of backends){const r=d.backends[b]; if(!r)continue;
+      items.push({label:NAMES[b],value:r.elapsed_ms||0,color:COLORS[b]});
+      $('#timings').innerHTML+='<div class="result"><h4>'+NAMES[b]+'</h4><div class="timing c-'+b+'">'+(r.ok?(r.elapsed_ms+' ms'):'失败')+'</div><div class="muted small">'+(r.ok?(r.row_count+' 行'):esc(r.error||''))+'</div></div>';
+      $('#results').innerHTML+='<div class="result"><h4>'+NAMES[b]+' 结果</h4>'+(r.ok?tableHTML(r.rows,r.columns):'<div class="bad small">'+esc(r.error||'')+'</div>')+'</div>';}
+    $('#live-chart').innerHTML=barChart(items,{width:1000,height:230,log:false}); await loadHistory();
+  }catch(e){alert('执行失败: '+e)} finally{$('#run-btn').disabled=false; $('#run-btn').textContent='执行查询'}};
+async function loadHistory(){const h=await j('/api/history'); $('#history').innerHTML=h.slice(-12).reverse().map(x=>'<div>'+x.at+'　'+x.id+'　'+Object.entries(x.timings||{}).map(([b,v])=>NAMES[b]+': '+v+' ms').join('　')+'</div>').join('')||'（暂无）'}
+let benchCache=null;
+async function loadBench(){ if(!benchCache) benchCache=await j('/api/benchmark'); const res=benchCache.results||[]; if(!res.length){$('#bench-chart').innerHTML='<span class="muted">暂无基准结果</span>';return}
+  $('#bench-meta').textContent='生成时间 '+benchCache.generated_at+'　预热 '+benchCache.warmups+' 次、计时 '+benchCache.repeats+' 次（取中位数）　环境：'+Object.values(benchCache.environment||{}).join(' ｜ ');
+  const items=[]; res.forEach(e=>{['sqlite','spark','neo4j'].forEach(b=>items.push({label:e.id+' '+b,value:e.backends[b].median_ms,color:COLORS[b]}))});
+  $('#bench-chart').innerHTML=barChart(items,{width:1400,height:300,log:true});
+  // category averages
+  const cats={}; res.forEach(e=>{cats[e.category]=cats[e.category]||{sqlite:[],spark:[],neo4j:[]}; ['sqlite','spark','neo4j'].forEach(b=>cats[e.category][b].push(e.backends[b].median_ms))});
+  const ci=[]; Object.entries(cats).forEach(([c,o])=>{['sqlite','spark','neo4j'].forEach(b=>ci.push({label:c+' '+b,value:+(o[b].reduce((a,x)=>a+x,0)/o[b].length).toFixed(2),color:COLORS[b]}))});
+  $('#cat-chart').innerHTML=barChart(ci,{width:1300,height:260,log:false});
+  $('#bench-table').innerHTML='<table><thead><tr><th>ID</th><th>查询</th><th>类别</th><th>SQLite ms</th><th>Spark ms</th><th>Neo4j ms</th><th>行数</th><th>三端一致</th></tr></thead><tbody>'+res.map(e=>'<tr><td>'+e.id+'</td><td>'+esc(e.title)+'</td><td>'+esc(e.category)+'</td><td>'+e.backends.sqlite.median_ms+'</td><td>'+e.backends.spark.median_ms+'</td><td>'+e.backends.neo4j.median_ms+'</td><td>'+e.backends.sqlite.rows+'</td><td class="'+(e.consistent?'ok':'bad')+'">'+(e.consistent?'✔':'✘')+'</td></tr>').join('')+'</tbody></table>'}
+async function loadGov(){const d=await j('/api/governance'); const q=d.quality_report;
+  if(q){$('#dq-sum').textContent=q.checks_passed+' / '+q.checks_total+' 通过'; $('#dq-table').innerHTML='<table><thead><tr><th>编号</th><th>规则</th><th>维度</th><th>期望</th><th>实际</th><th>结果</th></tr></thead><tbody>'+q.checks.map(c=>'<tr><td>'+c.id+'</td><td>'+esc(c.name)+'</td><td>'+esc(c.dimension)+'</td><td>'+esc(c.rule)+'</td><td>'+esc(c.actual)+'</td><td class="'+(c.passed?'ok':'bad')+'">'+(c.passed?'PASS':'FAIL')+'</td></tr>').join('')+'</tbody></table>'}
+  if(d.metadata_catalog){$('#catalog-table').innerHTML='<table><thead><tr><th>表</th><th>层</th><th>粒度</th><th>行数</th><th>说明</th></tr></thead><tbody>'+d.metadata_catalog.map(t=>'<tr><td>'+t.table+'</td><td>'+t.layer+'</td><td>'+esc(t.grain)+'</td><td>'+t.rows.toLocaleString()+'</td><td>'+esc(t.description)+'</td></tr>').join('')+'</tbody></table>'}
+  if(d.lineage){$('#lineage').innerHTML='<div class="small muted" style="margin-bottom:6px">共 '+d.lineage.edges.length+' 条血缘边</div><div class="tblwrap"><table><thead><tr><th>上游</th><th>下游</th><th>转换</th></tr></thead><tbody>'+d.lineage.edges.map(e=>'<tr><td>'+esc(e[0])+'</td><td>'+esc(e[1])+'</td><td>'+esc(e[2])+'</td></tr>').join('')+'</tbody></table></div>'}
+  if(d.provenance){const p=d.provenance; const nm=p.non_movie;
+    $('#prov-nonmovie').innerHTML='<p>显式判定的非电影商品（series / concert_other / collection / non_movie）：<b>'+nm.explicit_non_movie_products.toLocaleString()+'</b> 个商品，对应 <b>'+nm.explicit_non_movie_reviews.toLocaleString()+'</b> 条评论。</p><p class="muted">另有 uncertain（证据不足待确认）不计入电影，保留待确认状态。</p>'+tableHTML(Object.entries(nm.classification_counts).map(([k,v])=>({classification:k,products:v})));
+    const hp=p.harry_potter;
+    $('#prov-hp').innerHTML='<p>在已确认的电影实体中找到 <b>'+hp.movie_count+'</b> 部哈利波特系列电影；确认映射的商品版本 <b>'+hp.product_count+'</b> 个；关联评论 <b>'+hp.reviews.toLocaleString()+'</b> 条；UCSD 2018 元数据记录 <b>'+hp.metadata_product_rows+'</b> 条；这些商品的实时页面快照（sup_page_product / sup_reader_product）：<b>'+hp.page_snapshots_for_mapped_products+' / '+hp.reader_snapshots_for_mapped_products+'</b>。</p><h4 class="small">电影实体</h4>'+tableHTML(hp.movies)+'<h4 class="small" style="margin-top:10px">页面快照中标题含 Harry Potter 的商品（未确认映射到电影实体）</h4>'+tableHTML(hp.page_snapshots_with_hp_title)+'<p class="muted small">'+esc(hp.note)+'</p>'}
+}
+loadOverview(); loadQueries(); loadHistory();
+</script>
+</body>
+</html>

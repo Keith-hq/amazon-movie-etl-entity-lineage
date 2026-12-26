@@ -1,0 +1,4397 @@
+{
+  "generated_at": "2026-11-07T11:21:15.920713+00:00",
+  "database": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+  "database_bytes": 26206371840,
+  "database_mtime_ns": 1794046361919683500,
+  "evidence_sha256": {
+    "reports\\real_evidence\\agent_verified_examples.json": "cebd171761720f23e47762e13013266ce943d1f201bb94e8fa765e9858fabd10",
+    "reports\\catalog_evidence\\agent_verified_examples.json": "6b2c1c190aaf579e541ee7ef0514e9ed8be22ee66e186ea4a570105f8e630291"
+  },
+  "cross_version_pairs": 36,
+  "cross_version_distinct_works": 33,
+  "aliases_in_inventory": 8,
+  "supplemental_only_aliases": [
+    {
+      "product_id": "B000YAA68C",
+      "source_name": "Jr. Harry Connick",
+      "reason": "Supplemental source product outside review inventory"
+    },
+    {
+      "product_id": "B001AVCFJM",
+      "source_name": "Zoe Saldana",
+      "reason": "Supplemental source product outside review inventory"
+    },
+    {
+      "product_id": "B001FB55YE",
+      "source_name": "Thandie Newton",
+      "reason": "Supplemental source product outside review inventory"
+    }
+  ],
+  "editions": [
+    {
+      "product_ids": [
+        "6304602898",
+        "B00006JMSM"
+      ],
+      "imdb_id": "tt0087363",
+      "mappings": [
+        [
+          "6304602898",
+          "mov_cd88218e86c1a1d7878cc405",
+          "tt0087363"
+        ],
+        [
+          "B00006JMSM",
+          "mov_cd88218e86c1a1d7878cc405",
+          "tt0087363"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6304701527",
+        "B001C47ZOW"
+      ],
+      "imdb_id": "tt0080024",
+      "mappings": [
+        [
+          "6304701527",
+          "mov_91c7a4eb2c8ad14bc1e5df81",
+          "tt0080024"
+        ],
+        [
+          "B001C47ZOW",
+          "mov_91c7a4eb2c8ad14bc1e5df81",
+          "tt0080024"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6304907729",
+        "B006FSRSFQ"
+      ],
+      "imdb_id": "tt0075686",
+      "mappings": [
+        [
+          "6304907729",
+          "mov_bc1f2d7aedb0d64b5c63e85d",
+          "tt0075686"
+        ],
+        [
+          "B006FSRSFQ",
+          "mov_bc1f2d7aedb0d64b5c63e85d",
+          "tt0075686"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6304970455",
+        "B003QOO8PA"
+      ],
+      "imdb_id": "tt0084867",
+      "mappings": [
+        [
+          "6304970455",
+          "mov_8ae6e849833a9150fc373a3f",
+          "tt0084867"
+        ],
+        [
+          "B003QOO8PA",
+          "mov_8ae6e849833a9150fc373a3f",
+          "tt0084867"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6305574944",
+        "B000PHX5N2"
+      ],
+      "imdb_id": "tt0126886",
+      "mappings": [
+        [
+          "6305574944",
+          "mov_fff5c3accb1705192ef61730",
+          "tt0126886"
+        ],
+        [
+          "B000PHX5N2",
+          "mov_fff5c3accb1705192ef61730",
+          "tt0126886"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6305767866",
+        "B000GFLEIQ"
+      ],
+      "imdb_id": "tt0146675",
+      "mappings": [
+        [
+          "6305767866",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ],
+        [
+          "B000GFLEIQ",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6305767866",
+        "B001B7CNXS"
+      ],
+      "imdb_id": "tt0146675",
+      "mappings": [
+        [
+          "6305767866",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ],
+        [
+          "B001B7CNXS",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00003CXHJ",
+        "B000E1ZK5A"
+      ],
+      "imdb_id": "tt0141926",
+      "mappings": [
+        [
+          "B00003CXHJ",
+          "mov_3146079226659276af8fe13e",
+          "tt0141926"
+        ],
+        [
+          "B000E1ZK5A",
+          "mov_3146079226659276af8fe13e",
+          "tt0141926"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00003CXKJ",
+        "B00158K1CI"
+      ],
+      "imdb_id": "tt0230030",
+      "mappings": [
+        [
+          "B00003CXKJ",
+          "mov_ec25026a7066c03891432921",
+          "tt0230030"
+        ],
+        [
+          "B00158K1CI",
+          "mov_ec25026a7066c03891432921",
+          "tt0230030"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00003CXZ1",
+        "B000GTJT0C"
+      ],
+      "imdb_id": "tt0146316",
+      "mappings": [
+        [
+          "B00003CXZ1",
+          "mov_62849621721e8dba4d879ac5",
+          "tt0146316"
+        ],
+        [
+          "B000GTJT0C",
+          "mov_62849621721e8dba4d879ac5",
+          "tt0146316"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00004STGX",
+        "B0011XVLGW"
+      ],
+      "imdb_id": "tt0048657",
+      "mappings": [
+        [
+          "B00004STGX",
+          "mov_b679c98c840ceb8ddf3892ea",
+          "tt0048657"
+        ],
+        [
+          "B0011XVLGW",
+          "mov_b679c98c840ceb8ddf3892ea",
+          "tt0048657"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000059SJ0",
+        "B00005UQA2"
+      ],
+      "imdb_id": "tt0216787",
+      "mappings": [
+        [
+          "B000059SJ0",
+          "mov_c0af7bebd604a8e0ced2de40",
+          "tt0216787"
+        ],
+        [
+          "B00005UQA2",
+          "mov_c0af7bebd604a8e0ced2de40",
+          "tt0216787"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00005JL1P",
+        "B0000634AQ"
+      ],
+      "imdb_id": "tt0064418",
+      "mappings": [
+        [
+          "B00005JL1P",
+          "mov_be2ae1f260704ab3809b82cc",
+          "tt0064418"
+        ],
+        [
+          "B0000634AQ",
+          "mov_be2ae1f260704ab3809b82cc",
+          "tt0064418"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00005JMIJ",
+        "B00006AGHO"
+      ],
+      "imdb_id": "tt0324133",
+      "mappings": [
+        [
+          "B00005JMIJ",
+          "mov_a6c388e3284201a2f934e8b6",
+          "tt0324133"
+        ],
+        [
+          "B00006AGHO",
+          "mov_a6c388e3284201a2f934e8b6",
+          "tt0324133"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0000640SL",
+        "B000YKI4TA"
+      ],
+      "imdb_id": "tt0067384",
+      "mappings": [
+        [
+          "B0000640SL",
+          "mov_11f27bc3896ba8c547e62dfe",
+          "tt0067384"
+        ],
+        [
+          "B000YKI4TA",
+          "mov_11f27bc3896ba8c547e62dfe",
+          "tt0067384"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00006G8I5",
+        "B0001GH7HW"
+      ],
+      "imdb_id": "tt0062957",
+      "mappings": [
+        [
+          "B00006G8I5",
+          "mov_d3628fa9cdd5ac88bb49ae19",
+          "tt0062957"
+        ],
+        [
+          "B0001GH7HW",
+          "mov_d3628fa9cdd5ac88bb49ae19",
+          "tt0062957"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00008G8NN",
+        "B000BT96UU"
+      ],
+      "imdb_id": "tt0074506",
+      "mappings": [
+        [
+          "B00008G8NN",
+          "mov_b4b14689ae484da4aaffe4d8",
+          "tt0074506"
+        ],
+        [
+          "B000BT96UU",
+          "mov_b4b14689ae484da4aaffe4d8",
+          "tt0074506"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00008G8Q8",
+        "B005ENCIZI"
+      ],
+      "imdb_id": "tt0184503",
+      "mappings": [
+        [
+          "B00008G8Q8",
+          "mov_b897f7581a1c897d92e1a436",
+          "tt0184503"
+        ],
+        [
+          "B005ENCIZI",
+          "mov_b897f7581a1c897d92e1a436",
+          "tt0184503"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00009V7OI",
+        "B000URDCC6"
+      ],
+      "imdb_id": "tt0059742",
+      "mappings": [
+        [
+          "B00009V7OI",
+          "mov_f24ebf9837bb0de36acb55c7",
+          "tt0059742"
+        ],
+        [
+          "B000URDCC6",
+          "mov_f24ebf9837bb0de36acb55c7",
+          "tt0059742"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0000AISI4",
+        "B00021R7BM"
+      ],
+      "imdb_id": "tt0243609",
+      "mappings": [
+        [
+          "B0000AISI4",
+          "mov_1f674d95efb7b46a62ee523f",
+          "tt0243609"
+        ],
+        [
+          "B00021R7BM",
+          "mov_1f674d95efb7b46a62ee523f",
+          "tt0243609"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0000TPA4C",
+        "B001G7Q186"
+      ],
+      "imdb_id": "tt0063442",
+      "mappings": [
+        [
+          "B0000TPA4C",
+          "mov_55abade1bb932bc120a7ddbc",
+          "tt0063442"
+        ],
+        [
+          "B001G7Q186",
+          "mov_55abade1bb932bc120a7ddbc",
+          "tt0063442"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0001K2KXE",
+        "B000HT3PGK"
+      ],
+      "imdb_id": "tt0052225",
+      "mappings": [
+        [
+          "B0001K2KXE",
+          "mov_5599d899251cd97865205758",
+          "tt0052225"
+        ],
+        [
+          "B000HT3PGK",
+          "mov_5599d899251cd97865205758",
+          "tt0052225"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00029LO0Y",
+        "B000621P8I"
+      ],
+      "imdb_id": "tt0299172",
+      "mappings": [
+        [
+          "B00029LO0Y",
+          "mov_7a27eea4a3f7ffae4d13257f",
+          "tt0299172"
+        ],
+        [
+          "B000621P8I",
+          "mov_7a27eea4a3f7ffae4d13257f",
+          "tt0299172"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0002MJT0I",
+        "B0006A9FKA"
+      ],
+      "imdb_id": "tt0365748",
+      "mappings": [
+        [
+          "B0002MJT0I",
+          "mov_9da8ca2644a789d3ada1f2a2",
+          "tt0365748"
+        ],
+        [
+          "B0006A9FKA",
+          "mov_9da8ca2644a789d3ada1f2a2",
+          "tt0365748"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0009UC7HA",
+        "B000A3DB9Y"
+      ],
+      "imdb_id": "tt0318649",
+      "mappings": [
+        [
+          "B0009UC7HA",
+          "mov_2a6f236a73b27556c596d16e",
+          "tt0318649"
+        ],
+        [
+          "B000A3DB9Y",
+          "mov_2a6f236a73b27556c596d16e",
+          "tt0318649"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000BY9VO6",
+        "B0014HST4W"
+      ],
+      "imdb_id": "tt0439630",
+      "mappings": [
+        [
+          "B000BY9VO6",
+          "mov_54da6211995f66ff18ba7ebb",
+          "tt0439630"
+        ],
+        [
+          "B0014HST4W",
+          "mov_54da6211995f66ff18ba7ebb",
+          "tt0439630"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000E1YW04",
+        "B000LXH0AY"
+      ],
+      "imdb_id": "tt0294870",
+      "mappings": [
+        [
+          "B000E1YW04",
+          "mov_49b832cc6575b08e662334a6",
+          "tt0294870"
+        ],
+        [
+          "B000LXH0AY",
+          "mov_49b832cc6575b08e662334a6",
+          "tt0294870"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000E6ESEO",
+        "B001G7Q186"
+      ],
+      "imdb_id": "tt0063442",
+      "mappings": [
+        [
+          "B000E6ESEO",
+          "mov_55abade1bb932bc120a7ddbc",
+          "tt0063442"
+        ],
+        [
+          "B001G7Q186",
+          "mov_55abade1bb932bc120a7ddbc",
+          "tt0063442"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000GFLEIQ",
+        "B001B7CNXS"
+      ],
+      "imdb_id": "tt0146675",
+      "mappings": [
+        [
+          "B000GFLEIQ",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ],
+        [
+          "B001B7CNXS",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000WCN8PA",
+        "B000WCN8PK"
+      ],
+      "imdb_id": "tt0388182",
+      "mappings": [
+        [
+          "B000WCN8PA",
+          "mov_9f1938ca7afb757be3a31dbd",
+          "tt0388182"
+        ],
+        [
+          "B000WCN8PK",
+          "mov_9f1938ca7afb757be3a31dbd",
+          "tt0388182"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000WMFZMY",
+        "B000WMFZNS"
+      ],
+      "imdb_id": "tt0054847",
+      "mappings": [
+        [
+          "B000WMFZMY",
+          "mov_069c315bd3c1ae173bc3ed93",
+          "tt0054847"
+        ],
+        [
+          "B000WMFZNS",
+          "mov_069c315bd3c1ae173bc3ed93",
+          "tt0054847"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000ZECQ08",
+        "B004P9FAK2"
+      ],
+      "imdb_id": "tt0417741",
+      "mappings": [
+        [
+          "B000ZECQ08",
+          "mov_5cbe41b6f574d6ecbe3770e9",
+          "tt0417741"
+        ],
+        [
+          "B004P9FAK2",
+          "mov_5cbe41b6f574d6ecbe3770e9",
+          "tt0417741"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B001FB55LW",
+        "B001FB55M6"
+      ],
+      "imdb_id": "tt1068680",
+      "mappings": [
+        [
+          "B001FB55LW",
+          "mov_5df2076c4f20384c5995e325",
+          "tt1068680"
+        ],
+        [
+          "B001FB55M6",
+          "mov_5df2076c4f20384c5995e325",
+          "tt1068680"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B001NCDFU6",
+        "B001NCDFUG"
+      ],
+      "imdb_id": "tt0479952",
+      "mappings": [
+        [
+          "B001NCDFU6",
+          "mov_681f574a6a0320faf8be4ef8",
+          "tt0479952"
+        ],
+        [
+          "B001NCDFUG",
+          "mov_681f574a6a0320faf8be4ef8",
+          "tt0479952"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B004LWZW24",
+        "B004LWZW2E"
+      ],
+      "imdb_id": "tt1591095",
+      "mappings": [
+        [
+          "B004LWZW24",
+          "mov_65d9bf3a2e5cae3ebabaf7a2",
+          "tt1591095"
+        ],
+        [
+          "B004LWZW2E",
+          "mov_65d9bf3a2e5cae3ebabaf7a2",
+          "tt1591095"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B005WAP2U6",
+        "B005WAP2V0"
+      ],
+      "imdb_id": "tt1540133",
+      "mappings": [
+        [
+          "B005WAP2U6",
+          "mov_dae938222ad8f8348c4e28f9",
+          "tt1540133"
+        ],
+        [
+          "B005WAP2V0",
+          "mov_dae938222ad8f8348c4e28f9",
+          "tt1540133"
+        ]
+      ],
+      "passed": true
+    }
+  ],
+  "aliases": [
+    {
+      "product_id": "B001MYIXAW",
+      "imdb_id": "tt1139797",
+      "external_id": "nm2968765",
+      "source_name": "Kare Hedebrant",
+      "canonical_name": "Kåre Hedebrant",
+      "person_ids": [
+        "per_0659f581cdd328aa17c9d583"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B004S801ZO",
+      "imdb_id": "tt0086242",
+      "external_id": "nm0467653",
+      "source_name": "Yuko Kotegawa",
+      "canonical_name": "Yûko Kotegawa",
+      "person_ids": [
+        "per_0ce8951acedfd54794f6c56d"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B004S801ZO",
+      "imdb_id": "tt0086242",
+      "external_id": "nm0411631",
+      "source_name": "Juzo Itami",
+      "canonical_name": "Jūzō Itami",
+      "person_ids": [
+        "per_273899df3545fdcc8a0e83be"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B004WPYO38",
+      "imdb_id": "tt0808526",
+      "external_id": "nm0001354",
+      "source_name": "Ciaran Hinds",
+      "canonical_name": "Ciarán Hinds",
+      "person_ids": [
+        "per_c7e8ae277596e664d76249c4"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B0055CP9BI",
+      "imdb_id": "tt1425257",
+      "external_id": "nm0955782",
+      "source_name": "Zhou Xun",
+      "canonical_name": "Xun Zhou",
+      "person_ids": [
+        "per_bccc026efa3193af9e0a5b8b"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B005LS4MW8",
+      "imdb_id": "tt1954498",
+      "external_id": "nm0668241",
+      "source_name": "Carl Payne",
+      "canonical_name": "Carl Anthony Payne II",
+      "person_ids": [
+        "per_59858979222505cb70089e0e"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B006ML50YC",
+      "imdb_id": "tt0053106",
+      "external_id": "nm0759967",
+      "source_name": "Tatyana Samojlova",
+      "canonical_name": "Tatyana Samoylova",
+      "person_ids": [
+        "per_f09c8206fefef78c1278b50a"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B006ML50YC",
+      "imdb_id": "tt0053106",
+      "external_id": "nm0515106",
+      "source_name": "Vasili Livanov",
+      "canonical_name": "Vasiliy Livanov",
+      "person_ids": [
+        "per_6013b423bb64a9bb618ab75b"
+      ],
+      "passed": true
+    }
+  ],
+  "human_annotation": false,
+  "merged_clusters": [
+    {
+      "movie_id": "mov_069c315bd3c1ae173bc3ed93",
+      "imdb_id": "tt0054847",
+      "members": [
+        {
+          "product_id": "B000WMFZMY",
+          "source_identities": [
+            "tt0054847"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000WMFZMY.imdb.tsv",
+              "sha256": "791c1aef59739ab221d7b22ff86da3856d484efa90259c5a7442c9ef759cb679",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000WMFZMY.ucsd.json",
+              "sha256": "9babd91740e183b107e6abd49dbd69a2baae32c411b40516c49cef8ce69447ad",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000WMFZNS",
+          "source_identities": [
+            "tt0054847"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000WMFZNS.imdb.tsv",
+              "sha256": "791c1aef59739ab221d7b22ff86da3856d484efa90259c5a7442c9ef759cb679",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000WMFZNS.ucsd.json",
+              "sha256": "08f2d7a22db1f992953e70d46dc818f0740c6ea7479eaf88a31085a90bb45d75",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_10b32f045980a2d43bee1dc0",
+      "imdb_id": "tt0377062",
+      "members": [
+        {
+          "product_id": "B0007KIFI2",
+          "source_identities": [
+            "tt0377062"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0007KIFI2.ucsd.json",
+              "sha256": "3040c1d5cabfa0f9c707ab8f9c6d3b25196fb7e535702c381cfddd0ee73b5309",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0007KIFI2.imdb.tsv",
+              "sha256": "02cc44e18cc57562f9615f7899966cdd3f8cc50cfbab7a75c6be1abddc72e0ee",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0007KIFIC",
+          "source_identities": [
+            "tt0377062"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0007KIFIC.ucsd.json",
+              "sha256": "408983646aa27fb91bb0ecc3cb15e43cf13d3c743d4cb9f4632069babd9b480f",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0007KIFIC.imdb.tsv",
+              "sha256": "02cc44e18cc57562f9615f7899966cdd3f8cc50cfbab7a75c6be1abddc72e0ee",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_11f27bc3896ba8c547e62dfe",
+      "imdb_id": "tt0067384",
+      "members": [
+        {
+          "product_id": "B0000640SL",
+          "source_identities": [
+            "tt0067384"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000640SL.ucsd.json",
+              "sha256": "23b68e407e20ca7ccd904135d57e3f53fd92fd42e9b3a5f9e5c6ea6aacd60d9e",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000640SL.imdb.tsv",
+              "sha256": "821d103fbf55727c31e330618c567a2896a0bc035f14246b52d7079bef0470ab",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000YKI4TA",
+          "source_identities": [
+            "tt0067384"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000YKI4TA.ucsd.json",
+              "sha256": "945ab01b19a4dfd1854769ba8af5a62536e9a3390e0109601413efba73f06852",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000YKI4TA.imdb.tsv",
+              "sha256": "821d103fbf55727c31e330618c567a2896a0bc035f14246b52d7079bef0470ab",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_165df86fffafafb063fd86ea",
+      "imdb_id": "tt1135983",
+      "members": [
+        {
+          "product_id": "B004L49K52",
+          "source_identities": [
+            "tt1135983"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004L49K52.imdb.tsv",
+              "sha256": "5df3e2e802def5e03ff7fb1c6e3a52a20e2aac4e7a0e863581eda19b4df4dea2",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004L49K52.ucsd.json",
+              "sha256": "31a8f8c8cb24e5af3e93ceb51f176ce5de134fbdef8c8c0fa7dee88104635a3d",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0076YFJEA",
+          "source_identities": [
+            "tt1135983"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0076YFJEA.imdb.tsv",
+              "sha256": "5df3e2e802def5e03ff7fb1c6e3a52a20e2aac4e7a0e863581eda19b4df4dea2",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0076YFJEA.ucsd.json",
+              "sha256": "97ed5149c62baf624afa409e4c48fcc7b60d8e48dd1fe0f73c1d15abc125bba6",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_198aa33961960e5044c1e6fe",
+      "imdb_id": "tt0115665",
+      "members": [
+        {
+          "product_id": "B00024I3GC",
+          "source_identities": [
+            "tt0115665"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00024I3GC.imdb.tsv",
+              "sha256": "5fbaa79e5ac09f05db2d406f26d791b642331952da1b0a5552ee9e335f97c5f5",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00024I3GC.ucsd.json",
+              "sha256": "36a2e5a23b0283f4e86b7a12a5b4e9e708bef25c7b49208ea75da3f144974d26",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000A2X3IY",
+          "source_identities": [
+            "tt0115665"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000A2X3IY.ucsd.json",
+              "sha256": "67148a469305b0c42caf544424faa891014ecbb57ac93bcd7b7f7acb1a739273",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000A2X3IY.imdb.tsv",
+              "sha256": "5fbaa79e5ac09f05db2d406f26d791b642331952da1b0a5552ee9e335f97c5f5",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_1a77acd1d48916ee1adb6e99",
+      "imdb_id": "tt0371846",
+      "members": [
+        {
+          "product_id": "B0001IXTNQ",
+          "source_identities": [
+            "tt0371846"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0001IXTNQ.imdb.tsv",
+              "sha256": "2fe5e4dadb80c49f8e3f0fa7617bfe9889fe8c7ae3152bc57cdeca38012c751e",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0001IXTNQ.ucsd.json",
+              "sha256": "4fecc3243ed060a61413578d4f1db2fd71d97160a5117b2680eca2284f46b343",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00064ADZC",
+          "source_identities": [
+            "tt0371846"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00064ADZC.imdb.tsv",
+              "sha256": "2fe5e4dadb80c49f8e3f0fa7617bfe9889fe8c7ae3152bc57cdeca38012c751e",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00064ADZC.ucsd.json",
+              "sha256": "2312ab66f6253efa8f399f0539a4bf8cea676894007fb99bd06a82c05f681293",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_1f674d95efb7b46a62ee523f",
+      "imdb_id": "tt0243609",
+      "members": [
+        {
+          "product_id": "B0000AISI4",
+          "source_identities": [
+            "tt0243609"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000AISI4.imdb.tsv",
+              "sha256": "5c589b3ccbe5ff3fe8c4f0726ebaf2fbeabe70e6bde0a5c4d52fe468790bfc43",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000AISI4.ucsd.json",
+              "sha256": "f312e09df40e663d55061b10b7c45f787fb458453c852a915dfff127d0f45aac",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00021R7BM",
+          "source_identities": [
+            "tt0243609"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00021R7BM.ucsd.json",
+              "sha256": "d49519b42f7c59529c402cd41544f520d54a91b798d5c7358c78bccd428ee2d9",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00021R7BM.imdb.tsv",
+              "sha256": "5c589b3ccbe5ff3fe8c4f0726ebaf2fbeabe70e6bde0a5c4d52fe468790bfc43",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_1ff36f8a8db0f9047843f7cc",
+      "imdb_id": "tt0318627",
+      "members": [
+        {
+          "product_id": "0767834739",
+          "source_identities": [
+            "tt0318627"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\0767834739.imdb.tsv",
+              "sha256": "0c2d207956378d9633586a90296cabfe1aa200ea2fb05fb3037d188c5f461d77",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\0767834739.ucsd.json",
+              "sha256": "db0b171ebf31e2f6b0c55c385a234033c1dfa7812ea289eaedfb453ac0c314b8",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000BYRCR4",
+          "source_identities": [
+            "tt0318627"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BYRCR4.imdb.tsv",
+              "sha256": "0c2d207956378d9633586a90296cabfe1aa200ea2fb05fb3037d188c5f461d77",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BYRCR4.ucsd.json",
+              "sha256": "60b9867b431aa4b36d592148001005066fda114f0908d07704b891e13090fe0b",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_22afff2ab16f23d7d517c3df",
+      "imdb_id": "tt0032221",
+      "members": [
+        {
+          "product_id": "B000BITV9C",
+          "source_identities": [
+            "tt0032221"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BITV9C.imdb.tsv",
+              "sha256": "7ed2efc67c271cc692c82ce78e565de3cd472d7a12290ad21fdc1078af31084a",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BITV9C.ucsd.json",
+              "sha256": "37b1a4d92982295e41e38a0b809f467aa2fe92b6a097ffb0c8c7bc4045ba9023",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B009M4KTRO",
+          "source_identities": [
+            "tt0032221"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B009M4KTRO.ucsd.json",
+              "sha256": "c1bada260701cad83cb0276e5d73090565aa5a87cf5c3ff335587ec7a0adf15f",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B009M4KTRO.imdb.tsv",
+              "sha256": "7ed2efc67c271cc692c82ce78e565de3cd472d7a12290ad21fdc1078af31084a",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_27028651a76b999572f58ed7",
+      "imdb_id": "tt0079367",
+      "members": [
+        {
+          "product_id": "0783226799",
+          "source_identities": [
+            "tt0079367"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\0783226799.imdb.tsv",
+              "sha256": "659201a6260dc8bac42de97b6de4598fef530ac99ad69bd2faa9f058453538f4",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\0783226799.ucsd.json",
+              "sha256": "393b9f71febda7ac90bf8e3722b50118053f56016b3fdd127e1a765dde1b36ad",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0009IOR5M",
+          "source_identities": [
+            "tt0079367"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0009IOR5M.imdb.tsv",
+              "sha256": "659201a6260dc8bac42de97b6de4598fef530ac99ad69bd2faa9f058453538f4",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0009IOR5M.ucsd.json",
+              "sha256": "82cd743d752d9b9fb86b0913b387bd58f5b61d6d92446f808ba417105829d63f",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_2a6f236a73b27556c596d16e",
+      "imdb_id": "tt0318649",
+      "members": [
+        {
+          "product_id": "B0009UC7HA",
+          "source_identities": [
+            "tt0318649"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0009UC7HA.imdb.tsv",
+              "sha256": "804e1c792a482468b8e33f9fbd922810bbd8db6627ec560a1a653cc4ad38dd44",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0009UC7HA.ucsd.json",
+              "sha256": "5977e769ec57c01e8dab9fb7dc61e7cb91ef0652317e8397d86174b805325b65",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000A3DB9Y",
+          "source_identities": [
+            "tt0318649"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000A3DB9Y.imdb.tsv",
+              "sha256": "804e1c792a482468b8e33f9fbd922810bbd8db6627ec560a1a653cc4ad38dd44",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000A3DB9Y.ucsd.json",
+              "sha256": "c931ae227f316233e71dc28c2baf25657b5a199c08e0ac3840b5bacf701ecd69",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_2b7d297a0179e2dfdc7e2e1c",
+      "imdb_id": "tt0042210",
+      "members": [
+        {
+          "product_id": "6305417547",
+          "source_identities": [
+            "tt0042210"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305417547.imdb.tsv",
+              "sha256": "eb0ab9740092373c4963f0b44e44e4bc3332c20768af48246f2964816e39a703",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305417547.ucsd.json",
+              "sha256": "317c652ef6ed889167f7e240337052b800ccc6f050d222b0717f237964aa33fb",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00005BJWJ",
+          "source_identities": [
+            "tt0042210"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005BJWJ.imdb.tsv",
+              "sha256": "eb0ab9740092373c4963f0b44e44e4bc3332c20768af48246f2964816e39a703",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005BJWJ.ucsd.json",
+              "sha256": "833c88b4a477257492d9b3a52de1e36fb9519e0b31ecbe5c15131e94a0662e67",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_2f39a69049b4a6c6fc02148c",
+      "imdb_id": "tt2396701",
+      "members": [
+        {
+          "product_id": "B007P636BW",
+          "source_identities": [
+            "tt2396701"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B007P636BW.ucsd.json",
+              "sha256": "caedfa7154eaf1768143552a33d90b198a5401adb14a621a887a484e9001bcec",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B007P636BW.imdb.tsv",
+              "sha256": "08a93daa19960fb6fc9079bd16b49e0bac6b05adc5251fa34711a7c2ce149d7b",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B007P636CQ",
+          "source_identities": [
+            "tt2396701"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B007P636CQ.ucsd.json",
+              "sha256": "88dbbd2092dadd5f3c347b010e4542fc0a82b7240dc7845d1df8ee814ba6c4af",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B007P636CQ.imdb.tsv",
+              "sha256": "08a93daa19960fb6fc9079bd16b49e0bac6b05adc5251fa34711a7c2ce149d7b",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_3146079226659276af8fe13e",
+      "imdb_id": "tt0141926",
+      "members": [
+        {
+          "product_id": "B00003CXHJ",
+          "source_identities": [
+            "tt0141926"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00003CXHJ.imdb.tsv",
+              "sha256": "8576de3faedb14aacd8ac9f9c8474c4dde6c4af9d1488a426f4ee12e718c6882",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00003CXHJ.ucsd.json",
+              "sha256": "1543e8726e0de2db2d1c4c93f8e324fdffb282e45e50f0bf676bcbcff7072419",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000E1ZK5A",
+          "source_identities": [
+            "tt0141926"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000E1ZK5A.imdb.tsv",
+              "sha256": "8576de3faedb14aacd8ac9f9c8474c4dde6c4af9d1488a426f4ee12e718c6882",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000E1ZK5A.ucsd.json",
+              "sha256": "8f2304b1b7a72c0ef44ea68f455c64b11db7df3d7ad396354502da4bf6a04c39",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_3827a2c007a038a63fb8d1f1",
+      "imdb_id": "tt0023692",
+      "members": [
+        {
+          "product_id": "B0009XT8U6",
+          "source_identities": [
+            "tt0023692"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0009XT8U6.imdb.tsv",
+              "sha256": "b4ff5b028049f0f4bcf0d999016b4bddf07bda00335f114367377b3055610920",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0009XT8U6.ucsd.json",
+              "sha256": "4ac6735cdb55db831f58a049caae50d6e3c7741f6bc939bf03c7d5c84de4663f",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B001AD6V22",
+          "source_identities": [
+            "tt0023692"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001AD6V22.ucsd.json",
+              "sha256": "8f15b1979327ef5544bd14b4eecec01cf433c646746566cd1370e8e92c25a765",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001AD6V22.imdb.tsv",
+              "sha256": "b4ff5b028049f0f4bcf0d999016b4bddf07bda00335f114367377b3055610920",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_384e331b3c3a9b7051fda415",
+      "imdb_id": "tt0410097",
+      "members": [
+        {
+          "product_id": "B000BITUWU",
+          "source_identities": [
+            "tt0410097"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BITUWU.imdb.tsv",
+              "sha256": "f00f29da83046748a5e3f572b78ebfa3531fa633bebdfee736cb3bd1eff591c7",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BITUWU.ucsd.json",
+              "sha256": "f48aeb2afa4cafbe7b934c39728af881b7f97f105e5d19505546bab015b16e92",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000BITUX4",
+          "source_identities": [
+            "tt0410097"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BITUX4.ucsd.json",
+              "sha256": "b55829191465ead02d4aa4fc4498c7be55f6fac3e17be2f36b50e42833d66b79",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BITUX4.imdb.tsv",
+              "sha256": "f00f29da83046748a5e3f572b78ebfa3531fa633bebdfee736cb3bd1eff591c7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_3f4d242524d4c101213c47c3",
+      "imdb_id": "tt0096073",
+      "members": [
+        {
+          "product_id": "0767817737",
+          "source_identities": [
+            "tt0096073"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\0767817737.imdb.tsv",
+              "sha256": "d36c22991bfd878856ddd06cead832dd5136fab6f8b05dfa634875c6918a8013",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\0767817737.ucsd.json",
+              "sha256": "edab30572d6e8926a1bc6e980f96ae5d655a69b0276cd57675639e4c719f9685",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00004T8WW",
+          "source_identities": [
+            "tt0096073"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00004T8WW.imdb.tsv",
+              "sha256": "d36c22991bfd878856ddd06cead832dd5136fab6f8b05dfa634875c6918a8013",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00004T8WW.ucsd.json",
+              "sha256": "d6f8c6a512c82be9ba05099368c4f27bdfce2f2f335a62d9dfd7af3bc519b5c7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_408673424455975d79ab90da",
+      "imdb_id": "tt0027511",
+      "members": [
+        {
+          "product_id": "B000F0UULE",
+          "source_identities": [
+            "tt0027511"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000F0UULE.imdb.tsv",
+              "sha256": "57964975d0a0e6f37992d44e534e5f0044652130818785ff72b3c09fc638c9a7",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000F0UULE.ucsd.json",
+              "sha256": "7d729ed1628574bf3aba1a1ec4af105fdb101e84c8f6d465f7874a0016aa5668",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000WPJSYC",
+          "source_identities": [
+            "tt0027511"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000WPJSYC.ucsd.json",
+              "sha256": "d4b8576ab0efb70007c9f39a59dabc7134e984f86182f41c080dfce2af92a705",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000WPJSYC.imdb.tsv",
+              "sha256": "57964975d0a0e6f37992d44e534e5f0044652130818785ff72b3c09fc638c9a7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_41dfe8e75454ab83fdb5c0b1",
+      "imdb_id": "tt0006333",
+      "members": [
+        {
+          "product_id": "6305268150",
+          "source_identities": [
+            "tt0006333"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305268150.imdb.tsv",
+              "sha256": "d79ae27e1153044e37d54060aa6fb27f17234c08ff8f616eb36c4fb4727dfc62",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305268150.ucsd.json",
+              "sha256": "d1fbd18544ebbf40078c1c04d95b90ecfe506f32e5967bcfd25570e1887fc50e",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B001PHDL5S",
+          "source_identities": [
+            "tt0006333"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001PHDL5S.imdb.tsv",
+              "sha256": "d79ae27e1153044e37d54060aa6fb27f17234c08ff8f616eb36c4fb4727dfc62",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001PHDL5S.ucsd.json",
+              "sha256": "ec5eb60c1eac72d31c5edb7dfb3c5b938d97b1adf6c88e60860dd8cefe873757",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_431bcbb173eb8c536ce8de80",
+      "imdb_id": "tt0426459",
+      "members": [
+        {
+          "product_id": "B000GLL1U6",
+          "source_identities": [
+            "tt0426459"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000GLL1U6.ucsd.json",
+              "sha256": "60525bb80eadf1662a518edc3d2bff564b81db0e660357517595b0d6119b0e8c",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000GLL1U6.imdb.tsv",
+              "sha256": "f1c6232d620de9663d7c67aad9398f58eb3c059fa3a2d7b048a87e0f9364be4c",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000N3AXPG",
+          "source_identities": [
+            "tt0426459"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000N3AXPG.ucsd.json",
+              "sha256": "e454e6ee005285bd199b90c02a2fe2b1af1560348e9c2c415ddbaf4af041fc3e",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000N3AXPG.imdb.tsv",
+              "sha256": "f1c6232d620de9663d7c67aad9398f58eb3c059fa3a2d7b048a87e0f9364be4c",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_470c4187ade15a069aa1d75f",
+      "imdb_id": "tt0091223",
+      "members": [
+        {
+          "product_id": "B00005ASOH",
+          "source_identities": [
+            "tt0091223"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005ASOH.imdb.tsv",
+              "sha256": "5c197849c4b9c9c4da7c83360e0d5b240b11b5a122a4eec20ce382f9d74c9325",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005ASOH.ucsd.json",
+              "sha256": "73dfed564c717b2cf36c9756afc0323564c91e190cc644ea913f7975ed102830",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0053TWVK0",
+          "source_identities": [
+            "tt0091223"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0053TWVK0.imdb.tsv",
+              "sha256": "5c197849c4b9c9c4da7c83360e0d5b240b11b5a122a4eec20ce382f9d74c9325",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0053TWVK0.ucsd.json",
+              "sha256": "69d4fc0147ac4e0bf97f62d2d6bf6f015f7497c157746b919cdcaccf0c8d99ff",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_49b832cc6575b08e662334a6",
+      "imdb_id": "tt0294870",
+      "members": [
+        {
+          "product_id": "B000E1YW04",
+          "source_identities": [
+            "tt0294870"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000E1YW04.imdb.tsv",
+              "sha256": "a6dad5852ce47fb4a1049918d243decaf3ab06113381d51b9081fae54d00f903",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000E1YW04.ucsd.json",
+              "sha256": "4f3740d4958d55f1822d661198e71bc731a607a08a778c507689416b2847378c",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000LXH0AY",
+          "source_identities": [
+            "tt0294870"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000LXH0AY.imdb.tsv",
+              "sha256": "a6dad5852ce47fb4a1049918d243decaf3ab06113381d51b9081fae54d00f903",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000LXH0AY.ucsd.json",
+              "sha256": "d54533ee71d06ea084d49298ba6d7f4c19304790f288386a563ec5c9214284ee",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_5068308135645a380ea3ffaa",
+      "imdb_id": "tt0211492",
+      "members": [
+        {
+          "product_id": "B000056N4R",
+          "source_identities": [
+            "tt0211492"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000056N4R.ucsd.json",
+              "sha256": "16699baf283a7747aeac87d988348e869caecfb1b1e321b3f5f8054d3aac8c6e",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000056N4R.imdb.tsv",
+              "sha256": "057a8b9663d6bf5a73ea5e609b90f8a5617e45684caf1b7c98ad5d60ce822329",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00005N91D",
+          "source_identities": [
+            "tt0211492"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005N91D.imdb.tsv",
+              "sha256": "057a8b9663d6bf5a73ea5e609b90f8a5617e45684caf1b7c98ad5d60ce822329",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005N91D.ucsd.json",
+              "sha256": "7893fc9e2e8ceb9f08af86fc2f247f42db443cff77056f64c145ad1335b81eb8",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_5141627c0e2531b4e0d632bb",
+      "imdb_id": "tt0068414",
+      "members": [
+        {
+          "product_id": "B00005NG01",
+          "source_identities": [
+            "tt0068414"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005NG01.ucsd.json",
+              "sha256": "8201c35806d9b2d85a4557e3063d35c8d636213f4014c161cca13f0d05461267",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005NG01.imdb.tsv",
+              "sha256": "c7a28cb5a9a24de570663b591a480e4bab31f76b004ffa26225386b9f156a3e0",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000MV9O3Q",
+          "source_identities": [
+            "tt0068414"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000MV9O3Q.ucsd.json",
+              "sha256": "9ea376ad0e2aa3e2bbf307f07f2a273d7f2d5e27c519030886b9a0bf3270fbc4",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000MV9O3Q.imdb.tsv",
+              "sha256": "c7a28cb5a9a24de570663b591a480e4bab31f76b004ffa26225386b9f156a3e0",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_536c3987bca317475112d366",
+      "imdb_id": "tt0052560",
+      "members": [
+        {
+          "product_id": "B00001TZ6I",
+          "source_identities": [
+            "tt0052560"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00001TZ6I.imdb.tsv",
+              "sha256": "5281ff3818cfcc5dd8391d1b680180f93974412152784f374f6b6b69a2bf3417",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00001TZ6I.ucsd.json",
+              "sha256": "ffedfbb960143fa95e8e4f0c84da0c4c2101ecbf2922797307a682eea9b9adf3",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B004V2FUMG",
+          "source_identities": [
+            "tt0052560"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004V2FUMG.imdb.tsv",
+              "sha256": "5281ff3818cfcc5dd8391d1b680180f93974412152784f374f6b6b69a2bf3417",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004V2FUMG.ucsd.json",
+              "sha256": "dba347a28bce26881f50a55778bb655e5779be78e4bc03c584af15fd347c02e5",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_54da6211995f66ff18ba7ebb",
+      "imdb_id": "tt0439630",
+      "members": [
+        {
+          "product_id": "B000BY9VO6",
+          "source_identities": [
+            "tt0439630"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BY9VO6.imdb.tsv",
+              "sha256": "53f3c6e8d3ac1981855e3ce0890d173dcfa14932ff71800ab32dcce420a4bc75",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BY9VO6.ucsd.json",
+              "sha256": "a212ca06fb9bb2d525a3376118adbc07c80e1faefa7ca2b99cbad739f6e158ef",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0014HST4W",
+          "source_identities": [
+            "tt0439630"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0014HST4W.imdb.tsv",
+              "sha256": "53f3c6e8d3ac1981855e3ce0890d173dcfa14932ff71800ab32dcce420a4bc75",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0014HST4W.ucsd.json",
+              "sha256": "913e7d610ca819a4d93d07d9a5edb6db0df967e629e5040f24a59cec249119bd",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_5599d899251cd97865205758",
+      "imdb_id": "tt0052225",
+      "members": [
+        {
+          "product_id": "B0001K2KXE",
+          "source_identities": [
+            "tt0052225"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0001K2KXE.ucsd.json",
+              "sha256": "d819d9a408b9b112ba1db0eeffd2c2ae1a4196fe61814d97b864d0c4b0d43ef4",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0001K2KXE.imdb.tsv",
+              "sha256": "3611b9d095405d730eb82e6852aeb88d42871ef751aa2cad35e6782205d961f0",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000HT3PGK",
+          "source_identities": [
+            "tt0052225"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000HT3PGK.ucsd.json",
+              "sha256": "0cc5279b875507f3dcea94461470749341b3127bd53066a3230ffa9772d910c1",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000HT3PGK.imdb.tsv",
+              "sha256": "3611b9d095405d730eb82e6852aeb88d42871ef751aa2cad35e6782205d961f0",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_55abade1bb932bc120a7ddbc",
+      "imdb_id": "tt0063442",
+      "members": [
+        {
+          "product_id": "B0000TPA4C",
+          "source_identities": [
+            "tt0063442"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000TPA4C.imdb.tsv",
+              "sha256": "1a51f126625f234ecaa409293c4e1f9dfc09c59a4cd12c91afe0ee7ed4aa9946",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000TPA4C.ucsd.json",
+              "sha256": "eb8507b631068bba33c7a7d419dd0da774eedac4f19b6f7816145c7f2aaa4cf0",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000E6ESEO",
+          "source_identities": [
+            "tt0063442"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000E6ESEO.ucsd.json",
+              "sha256": "29fe1db74b225dfc3d2664e173e06a51a2c156b3d1908548f16753531636a55c",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000E6ESEO.imdb.tsv",
+              "sha256": "1a51f126625f234ecaa409293c4e1f9dfc09c59a4cd12c91afe0ee7ed4aa9946",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B001G7Q186",
+          "source_identities": [
+            "tt0063442"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001G7Q186.ucsd.json",
+              "sha256": "352adbb202200096a258e8b1a6ac8d7be9833e5ba279c0b16609d2d2b87dd506",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001G7Q186.imdb.tsv",
+              "sha256": "1a51f126625f234ecaa409293c4e1f9dfc09c59a4cd12c91afe0ee7ed4aa9946",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_5aabaf0b5b8bb904bff16cf8",
+      "imdb_id": "tt0467200",
+      "members": [
+        {
+          "product_id": "B0012QE4Q2",
+          "source_identities": [
+            "tt0467200"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0012QE4Q2.imdb.tsv",
+              "sha256": "d191c1f4fb9487330e6fd5918beae6f279b08bf302f5476e026f187d8ca25a89",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0012QE4Q2.ucsd.json",
+              "sha256": "864199dee3cf652fe06c3da598334619036d64557ffe0ad9c682982fd722f35f",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0017APPSE",
+          "source_identities": [
+            "tt0467200"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0017APPSE.imdb.tsv",
+              "sha256": "d191c1f4fb9487330e6fd5918beae6f279b08bf302f5476e026f187d8ca25a89",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0017APPSE.ucsd.json",
+              "sha256": "c908a3d186327a9afda8842c0e4569a5e37a3dd32fbd91ee95c8417b42d9233d",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_5cbe41b6f574d6ecbe3770e9",
+      "imdb_id": "tt0417741",
+      "members": [
+        {
+          "product_id": "B000ZECQ08",
+          "source_identities": [
+            "tt0417741"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\real_evidence\\snapshots\\B000ZECQ08.imdb-basics.tsv",
+              "sha256": "3f48c6140b207d1e9da8cb51f8f532c61a5c8a205418039944962f2fb2d202f8",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\real_evidence\\snapshots\\B000ZECQ08.raw-record.json",
+              "sha256": "aed7425c2544ef6dbaeb1ef3c516b7fd0ae1ed4b1f8c1df9b7a279421359a896",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B004P9FAK2",
+          "source_identities": [
+            "tt0417741"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\real_evidence\\snapshots\\B004P9FAK2.raw-record.json",
+              "sha256": "24197904f1f5caa4436bc943104ac1dc9859b1fd901f91bd61999edb8945c5f0",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\real_evidence\\snapshots\\B004P9FAK2.imdb-basics.tsv",
+              "sha256": "3f48c6140b207d1e9da8cb51f8f532c61a5c8a205418039944962f2fb2d202f8",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_5df2076c4f20384c5995e325",
+      "imdb_id": "tt1068680",
+      "members": [
+        {
+          "product_id": "B001FB55LW",
+          "source_identities": [
+            "tt1068680"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001FB55LW.ucsd.json",
+              "sha256": "fe33a3d2ccb81f3eab457fce4d54d45936b626d3022a2451a44f09a3732e55f5",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001FB55LW.imdb.tsv",
+              "sha256": "239eee4fb9b68e59759a241ebcced17b63f58f388960a3f991aac8a98611e058",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B001FB55M6",
+          "source_identities": [
+            "tt1068680"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001FB55M6.imdb.tsv",
+              "sha256": "239eee4fb9b68e59759a241ebcced17b63f58f388960a3f991aac8a98611e058",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001FB55M6.ucsd.json",
+              "sha256": "1547efabf71a47c1de1f6b98d2cc8a5a1a2c4e38036af0b50e80b09a2755eef3",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_62849621721e8dba4d879ac5",
+      "imdb_id": "tt0146316",
+      "members": [
+        {
+          "product_id": "B00003CXZ1",
+          "source_identities": [
+            "tt0146316"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00003CXZ1.ucsd.json",
+              "sha256": "a6cc17fc875cb34e0f04826fe3f51a0564c06f9b14de487ee9d5360478a3bceb",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00003CXZ1.imdb.tsv",
+              "sha256": "bb4b634b51effe4368a80f1692a063695c76c3b367125cc4d08500fcf32e8fd9",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000GTJT0C",
+          "source_identities": [
+            "tt0146316"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000GTJT0C.imdb.tsv",
+              "sha256": "bb4b634b51effe4368a80f1692a063695c76c3b367125cc4d08500fcf32e8fd9",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000GTJT0C.ucsd.json",
+              "sha256": "3fa15b1e62f8bb5f794b3c4f39537a812bcf56db15c15144a61b99473f45446f",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_65d9bf3a2e5cae3ebabaf7a2",
+      "imdb_id": "tt1591095",
+      "members": [
+        {
+          "product_id": "B004LWZW24",
+          "source_identities": [
+            "tt1591095"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004LWZW24.ucsd.json",
+              "sha256": "e1781aa65828b5b70910873773f2497fe4a1c12df3c749171498784747437acd",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004LWZW24.imdb.tsv",
+              "sha256": "89cd94e792813f4d4be788612712ede7c686f1689e59c91f59c453447d7c48fa",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B004LWZW2E",
+          "source_identities": [
+            "tt1591095"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004LWZW2E.ucsd.json",
+              "sha256": "2c0d3e4c445badc6275b189f75ecf07e3a686e2662f5f8759219d4998c9f7559",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004LWZW2E.imdb.tsv",
+              "sha256": "89cd94e792813f4d4be788612712ede7c686f1689e59c91f59c453447d7c48fa",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_681f574a6a0320faf8be4ef8",
+      "imdb_id": "tt0479952",
+      "members": [
+        {
+          "product_id": "B001NCDFU6",
+          "source_identities": [
+            "tt0479952"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001NCDFU6.imdb.tsv",
+              "sha256": "01acce2c52f21330c86ce63e9f03214a4c069e4e010dd853b4dfb980fa1812f5",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001NCDFU6.ucsd.json",
+              "sha256": "9d922df07a7f31a0e0e204da965e871e8e14cb548706bac4fdde6f11ca0a3297",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B001NCDFUG",
+          "source_identities": [
+            "tt0479952"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001NCDFUG.ucsd.json",
+              "sha256": "43a27242872a3ec2603fc87bdd0a3d83993404c6fa47320c39f90d00b2d3cbbc",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001NCDFUG.imdb.tsv",
+              "sha256": "01acce2c52f21330c86ce63e9f03214a4c069e4e010dd853b4dfb980fa1812f5",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_770a5dcc1e2dc52ad3edcca8",
+      "imdb_id": "tt0086244",
+      "members": [
+        {
+          "product_id": "B00005CDV7",
+          "source_identities": [
+            "tt0086244"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005CDV7.ucsd.json",
+              "sha256": "2d543547aa10e4faf8efa77113b71a801e4b8b6cc7b84c11014a0b022b2dd77b",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005CDV7.imdb.tsv",
+              "sha256": "5f300e458d5a995b712b610d61abf7cea5797ef4df1d1eb3c0c5449b5a47823d",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0000AC8MO",
+          "source_identities": [
+            "tt0086244"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000AC8MO.ucsd.json",
+              "sha256": "8ff11d57d74b8b3e3b26de57412b4bf6acca7ca2667686552292c777bb5b3414",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000AC8MO.imdb.tsv",
+              "sha256": "5f300e458d5a995b712b610d61abf7cea5797ef4df1d1eb3c0c5449b5a47823d",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_7928609eda52d79dc78001cc",
+      "imdb_id": "tt1194236",
+      "members": [
+        {
+          "product_id": "B003QHVKVW",
+          "source_identities": [
+            "tt1194236"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B003QHVKVW.imdb.tsv",
+              "sha256": "deb447210deda040d34fffbb9ca6ba1505c3773aca39c70c4220b7ffe9d6b281",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B003QHVKVW.ucsd.json",
+              "sha256": "8ab10e35d38d7c190602c3d843b325958582f04ac8c2350e6dcb99eebf1cfc95",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B003XMD59U",
+          "source_identities": [
+            "tt1194236"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B003XMD59U.ucsd.json",
+              "sha256": "a1565f7f4288415d9b759ea5b87ed8a03e08d8e1aa27b27a145ebaa754112225",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B003XMD59U.imdb.tsv",
+              "sha256": "deb447210deda040d34fffbb9ca6ba1505c3773aca39c70c4220b7ffe9d6b281",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_7a27eea4a3f7ffae4d13257f",
+      "imdb_id": "tt0299172",
+      "members": [
+        {
+          "product_id": "B00029LO0Y",
+          "source_identities": [
+            "tt0299172"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00029LO0Y.imdb.tsv",
+              "sha256": "a705b587957e3fb367cbca9e7233530538ef169d755c20a03ea7a467b5997ff0",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00029LO0Y.ucsd.json",
+              "sha256": "dcc889af1cf8cf9b54c7637fc4385998264bca1db9efe116f50512780786d6e4",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000621P8I",
+          "source_identities": [
+            "tt0299172"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000621P8I.ucsd.json",
+              "sha256": "a070c749658e98ccc27f551148938983cccce9843b49b95e870af851d4f676bf",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000621P8I.imdb.tsv",
+              "sha256": "a705b587957e3fb367cbca9e7233530538ef169d755c20a03ea7a467b5997ff0",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_8ae6e849833a9150fc373a3f",
+      "imdb_id": "tt0084867",
+      "members": [
+        {
+          "product_id": "6304970455",
+          "source_identities": [
+            "tt0084867"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304970455.imdb.tsv",
+              "sha256": "ba49c5016e129fc37d9522940c3af64e8e1cbc9f43a06b2b2fcd37d3bd936b63",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304970455.ucsd.json",
+              "sha256": "c9b8e4a3f7d55e4cce403cdfc287bbdaf8d679f7331ae60862fe24e443a0394d",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B003QOO8PA",
+          "source_identities": [
+            "tt0084867"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B003QOO8PA.imdb.tsv",
+              "sha256": "ba49c5016e129fc37d9522940c3af64e8e1cbc9f43a06b2b2fcd37d3bd936b63",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B003QOO8PA.ucsd.json",
+              "sha256": "68290e9e076a2f347898a012b503493df5ac826c482fb3cd3ea2878a2ddc4015",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_8d6a73df819ac3adbc3c6cd9",
+      "imdb_id": "tt0146675",
+      "members": [
+        {
+          "product_id": "6305767866",
+          "source_identities": [
+            "tt0146675"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305767866.imdb.tsv",
+              "sha256": "6ced6254cc8db966cbf1ee288aee7e4925e7dd62c013ec1529c03b9a08c74c3d",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305767866.ucsd.json",
+              "sha256": "a80a7ccb49b71074bca0744614dbf2bc501f7f83cfb1bb1e8b86797334076d80",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000GFLEIQ",
+          "source_identities": [
+            "tt0146675"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000GFLEIQ.ucsd.json",
+              "sha256": "ad4da5827cc72cf8511bd0bc5ced550c9248634788a0c47d2e2ff29317228b48",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000GFLEIQ.imdb.tsv",
+              "sha256": "6ced6254cc8db966cbf1ee288aee7e4925e7dd62c013ec1529c03b9a08c74c3d",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B001B7CNXS",
+          "source_identities": [
+            "tt0146675"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001B7CNXS.ucsd.json",
+              "sha256": "15e7065f6389dbc5e40eab8cb3de8d5f2282a9383dbffe9adcc9574c92b05597",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001B7CNXS.imdb.tsv",
+              "sha256": "6ced6254cc8db966cbf1ee288aee7e4925e7dd62c013ec1529c03b9a08c74c3d",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_8ea6236751b4edcfd36aa587",
+      "imdb_id": "tt0069833",
+      "members": [
+        {
+          "product_id": "6304701705",
+          "source_identities": [
+            "tt0069833"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304701705.ucsd.json",
+              "sha256": "df179fc46613ebd6b13d57577aa6cdd3318643fcdcf213fa2313a29e3d67b2db",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304701705.imdb.tsv",
+              "sha256": "283444b9e1f7fea9fc732c2c41bfab69ec53440b075826c68e5f7e443397e7eb",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00005CC62",
+          "source_identities": [
+            "tt0069833"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005CC62.imdb.tsv",
+              "sha256": "283444b9e1f7fea9fc732c2c41bfab69ec53440b075826c68e5f7e443397e7eb",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005CC62.ucsd.json",
+              "sha256": "5461b5d2a8467e92616916f79a329122c1b09c3e1b2a78976a2b2788925d67ed",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_915d193e59a1221ce01824c8",
+      "imdb_id": "tt0082620",
+      "members": [
+        {
+          "product_id": "B000E5KQK0",
+          "source_identities": [
+            "tt0082620"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000E5KQK0.imdb.tsv",
+              "sha256": "149f49f8e4c4427cf39f8d22797a780ff3969a31bb4b8ef5c36689cd28757aab",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000E5KQK0.ucsd.json",
+              "sha256": "6f0f652dc00e1151ea5580ecf74f8128309066628515e67ebab925556a8cafb2",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000S76NMO",
+          "source_identities": [
+            "tt0082620"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000S76NMO.imdb.tsv",
+              "sha256": "149f49f8e4c4427cf39f8d22797a780ff3969a31bb4b8ef5c36689cd28757aab",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000S76NMO.ucsd.json",
+              "sha256": "8fef92907a4c1311448c92fcd999dad8436af56ef3e0f4b7474589aa17467fd7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_91c7a4eb2c8ad14bc1e5df81",
+      "imdb_id": "tt0080024",
+      "members": [
+        {
+          "product_id": "6304701527",
+          "source_identities": [
+            "tt0080024"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304701527.imdb.tsv",
+              "sha256": "003061d0b690c26a8e365ff8ffe71029df263cea463820a9a4534261505bc16e",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304701527.ucsd.json",
+              "sha256": "8f9da4bc733f0d08e8bd3947bf47b56d82ab7ce77e41948124748de5682074b7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B001C47ZOW",
+          "source_identities": [
+            "tt0080024"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001C47ZOW.ucsd.json",
+              "sha256": "bdc38e4d4662cc793d4c893a7fcf979d32fcc4db062d973deb96c01b937fc766",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001C47ZOW.imdb.tsv",
+              "sha256": "003061d0b690c26a8e365ff8ffe71029df263cea463820a9a4534261505bc16e",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_93bd854516ac80cdafe23db5",
+      "imdb_id": "tt0102793",
+      "members": [
+        {
+          "product_id": "6305382441",
+          "source_identities": [
+            "tt0102793"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305382441.imdb.tsv",
+              "sha256": "e1e811253c36b696e3190381a4ba05a36ab4033dba78e49e8d930058b15fc1e8",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305382441.ucsd.json",
+              "sha256": "9a253fe227e26861fab7d7254453ef17c6e4f44a22beb3115721e49120967ea7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000094FE2",
+          "source_identities": [
+            "tt0102793"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000094FE2.imdb.tsv",
+              "sha256": "e1e811253c36b696e3190381a4ba05a36ab4033dba78e49e8d930058b15fc1e8",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000094FE2.ucsd.json",
+              "sha256": "0f05f1a07911cf9b6110380052305936592abcf227ed265e954edd7eb45103a7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_9da8ca2644a789d3ada1f2a2",
+      "imdb_id": "tt0365748",
+      "members": [
+        {
+          "product_id": "B0002MJT0I",
+          "source_identities": [
+            "tt0365748"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0002MJT0I.imdb.tsv",
+              "sha256": "e1b58e06f8a8d622acd0a5f3dc9b8c38f1f1ee7ab773cf9779d03568ad3c84b7",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0002MJT0I.ucsd.json",
+              "sha256": "db6e177688b8a75f488dc548200a005eae0c14f366d6f975ebdc1466234f2904",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0006A9FKA",
+          "source_identities": [
+            "tt0365748"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0006A9FKA.imdb.tsv",
+              "sha256": "e1b58e06f8a8d622acd0a5f3dc9b8c38f1f1ee7ab773cf9779d03568ad3c84b7",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0006A9FKA.ucsd.json",
+              "sha256": "df02228b1ac3b2193278251f5ddfa93e5183066589d9a7e44bb4269c6e0711a2",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_9f1938ca7afb757be3a31dbd",
+      "imdb_id": "tt0388182",
+      "members": [
+        {
+          "product_id": "B000WCN8PA",
+          "source_identities": [
+            "tt0388182"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000WCN8PA.ucsd.json",
+              "sha256": "c2b5f73f31cc0906a83cb4c83527a73c8654f6ad5bd29840ae930f3c6c201423",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000WCN8PA.imdb.tsv",
+              "sha256": "45b8ef787915740f3b8e36d1ce5b6c07bfb12fd88c6cc5128242e25abeaa7c07",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000WCN8PK",
+          "source_identities": [
+            "tt0388182"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000WCN8PK.ucsd.json",
+              "sha256": "a45326ff495f05af0e673085e68b41b395b21cc1e19a9051c947f8e3f9e33182",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000WCN8PK.imdb.tsv",
+              "sha256": "45b8ef787915740f3b8e36d1ce5b6c07bfb12fd88c6cc5128242e25abeaa7c07",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_a37dc1c9591ce7c3bc661100",
+      "imdb_id": "tt0086189",
+      "members": [
+        {
+          "product_id": "B00005OSK0",
+          "source_identities": [
+            "tt0086189"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005OSK0.imdb.tsv",
+              "sha256": "5270a461a5ca74d3db6438f9f6951b95fd761328a02b6904f266ea060ed4b170",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005OSK0.ucsd.json",
+              "sha256": "00583092ff793244b7bba4d180d9be14f7697f27ca876feb31cd76f2282bf848",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00008H2J1",
+          "source_identities": [
+            "tt0086189"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008H2J1.imdb.tsv",
+              "sha256": "5270a461a5ca74d3db6438f9f6951b95fd761328a02b6904f266ea060ed4b170",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008H2J1.ucsd.json",
+              "sha256": "b25829707ed5f289ecdc181e5608fbef0bae54713b98b16557dc9007a1aaace2",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_a6c388e3284201a2f934e8b6",
+      "imdb_id": "tt0324133",
+      "members": [
+        {
+          "product_id": "B00005JMIJ",
+          "source_identities": [
+            "tt0324133"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005JMIJ.imdb.tsv",
+              "sha256": "dce55b536a1f9d368f26be502b4d8fb65bf538ac68308475f3e16d1f02ee3953",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005JMIJ.ucsd.json",
+              "sha256": "5f2159b815468e93d03d971e94ce734b025b9036952c61bb58e0cb0f066a7dff",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00006AGHO",
+          "source_identities": [
+            "tt0324133"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00006AGHO.imdb.tsv",
+              "sha256": "dce55b536a1f9d368f26be502b4d8fb65bf538ac68308475f3e16d1f02ee3953",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00006AGHO.ucsd.json",
+              "sha256": "8ebb3488a28c27fbdee64a54183a598a9d2780b94b00bd31fb723146c89d7d0a",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_ae04f18a4fe858f090d028f5",
+      "imdb_id": "tt0048535",
+      "members": [
+        {
+          "product_id": "6305493820",
+          "source_identities": [
+            "tt0048535"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305493820.ucsd.json",
+              "sha256": "49b90ac8545e38b3a199f29d5e0b7e94d9a030100bc18efec548ca96032c2028",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305493820.imdb.tsv",
+              "sha256": "54d9cb4ca01ded5585c1b099aa8282cf102dcb65891b7e5793c1f54544455629",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00006AUGB",
+          "source_identities": [
+            "tt0048535"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00006AUGB.ucsd.json",
+              "sha256": "351df67c516f31e5b7f90c24873c72dd1fb2154d5cfacc52b0cd257e888b194a",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00006AUGB.imdb.tsv",
+              "sha256": "54d9cb4ca01ded5585c1b099aa8282cf102dcb65891b7e5793c1f54544455629",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_b3ead6d58fee7e1ad0df0e89",
+      "imdb_id": "tt0024240",
+      "members": [
+        {
+          "product_id": "B006QS9M1S",
+          "source_identities": [
+            "tt0024240"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B006QS9M1S.imdb.tsv",
+              "sha256": "ab0913fc3d3d3fe93c2d87cb0109882d3e9b152f0c59100f213a08d547ac4505",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B006QS9M1S.ucsd.json",
+              "sha256": "17c4f2db27ef86ee7c923844236cb8efdcdc8d787f285a35b8ce66f866cc2983",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B006QS9MC2",
+          "source_identities": [
+            "tt0024240"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B006QS9MC2.imdb.tsv",
+              "sha256": "ab0913fc3d3d3fe93c2d87cb0109882d3e9b152f0c59100f213a08d547ac4505",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B006QS9MC2.ucsd.json",
+              "sha256": "7a23d3e9176017e69c4dbc264c4fc994ba513669038bbade4af0d5a4cc0247a6",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_b4b14689ae484da4aaffe4d8",
+      "imdb_id": "tt0074506",
+      "members": [
+        {
+          "product_id": "B00008G8NN",
+          "source_identities": [
+            "tt0074506"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008G8NN.ucsd.json",
+              "sha256": "5fa864c1c717bfcc6e87ec656be953add2401fc622636b5d75f971661b791501",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008G8NN.imdb.tsv",
+              "sha256": "78702299d4efca090f816994b1952edb2cc5c02460efb6e0e9df4be505c72d3b",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000BT96UU",
+          "source_identities": [
+            "tt0074506"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BT96UU.ucsd.json",
+              "sha256": "fe558210aab2828987dd7ac73828d54783b42d3cec68cf153dc7404fcee5b96d",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000BT96UU.imdb.tsv",
+              "sha256": "78702299d4efca090f816994b1952edb2cc5c02460efb6e0e9df4be505c72d3b",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_b679c98c840ceb8ddf3892ea",
+      "imdb_id": "tt0048657",
+      "members": [
+        {
+          "product_id": "B00004STGX",
+          "source_identities": [
+            "tt0048657"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00004STGX.ucsd.json",
+              "sha256": "1e428f203817f237d4bc598c12ab67f8d5254906c7e30c0aafa935620ad9c10e",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00004STGX.imdb.tsv",
+              "sha256": "38235ec55335b8adfc13bf3e64af89bc5147d5a038c9ca6764883f77a2562ce2",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0011XVLGW",
+          "source_identities": [
+            "tt0048657"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0011XVLGW.ucsd.json",
+              "sha256": "9d17e8fdec23bad8135211ee1549390da1eb50d24d810fc1a49244dacc91017d",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0011XVLGW.imdb.tsv",
+              "sha256": "38235ec55335b8adfc13bf3e64af89bc5147d5a038c9ca6764883f77a2562ce2",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_b897f7581a1c897d92e1a436",
+      "imdb_id": "tt0184503",
+      "members": [
+        {
+          "product_id": "B00008G8Q8",
+          "source_identities": [
+            "tt0184503"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008G8Q8.ucsd.json",
+              "sha256": "3dc11a5979a69d678980e25cfa7b10f3d93daf8f1590aeff350e3fa17b1dcf7f",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008G8Q8.imdb.tsv",
+              "sha256": "b0962ce475a489eceb14f372d1a72350c67dcf8913e1d6273a2a17f61736f4f4",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B005ENCIZI",
+          "source_identities": [
+            "tt0184503"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B005ENCIZI.ucsd.json",
+              "sha256": "883f78e2a49b1039cc650bcd6a109316e5cf9e0efcffa3834c67beac67a3a844",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B005ENCIZI.imdb.tsv",
+              "sha256": "b0962ce475a489eceb14f372d1a72350c67dcf8913e1d6273a2a17f61736f4f4",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_b93129b69c1bc2085eef4526",
+      "imdb_id": "tt0419663",
+      "members": [
+        {
+          "product_id": "B00133KFJO",
+          "source_identities": [
+            "tt0419663"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00133KFJO.ucsd.json",
+              "sha256": "f6040783d7d101307cca649d9bddf4c6efc440394eff2587cb00a3661488eea1",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00133KFJO.imdb.tsv",
+              "sha256": "26cdefb0efc09bd14f3ea3a02469d28de8be0d93adda5d6201a040251a64208a",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B001DF67WQ",
+          "source_identities": [
+            "tt0419663"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001DF67WQ.imdb.tsv",
+              "sha256": "26cdefb0efc09bd14f3ea3a02469d28de8be0d93adda5d6201a040251a64208a",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001DF67WQ.ucsd.json",
+              "sha256": "e77c3c5c3957536048e2624971684dbecc0077f68ffa8fb60621e1e4365f6f38",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_b9895fbb66ac791828a5a144",
+      "imdb_id": "tt0055230",
+      "members": [
+        {
+          "product_id": "6305669511",
+          "source_identities": [
+            "tt0055230"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305669511.ucsd.json",
+              "sha256": "f25e10bd92bd3351197733c8dfb001c2cea3ba7dfb2ae43e5f102180c2e73096",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305669511.imdb.tsv",
+              "sha256": "ae855750f1595ffcf428320dbb2655d593e47fe221c50084c1ee3ce46c587b46",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000GAKQGM",
+          "source_identities": [
+            "tt0055230"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000GAKQGM.ucsd.json",
+              "sha256": "2b7e7d4331762dc9206099b10d5bbfcb0d8f255d43c350b6419e01bbd35abecc",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000GAKQGM.imdb.tsv",
+              "sha256": "ae855750f1595ffcf428320dbb2655d593e47fe221c50084c1ee3ce46c587b46",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_bb4b3a6b74773549f465dc25",
+      "imdb_id": "tt0128844",
+      "members": [
+        {
+          "product_id": "B0007OP1US",
+          "source_identities": [
+            "tt0128844"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0007OP1US.ucsd.json",
+              "sha256": "e439f48b3fc65ff2b18131048bebebdb27d006b0f6150e4ea49693bc0864bdf4",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0007OP1US.imdb.tsv",
+              "sha256": "4907948e173817397ba5ce7e476eeade79d4a6a50d55f7b93be58c5d7a80d024",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000AB0Z6S",
+          "source_identities": [
+            "tt0128844"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000AB0Z6S.imdb.tsv",
+              "sha256": "4907948e173817397ba5ce7e476eeade79d4a6a50d55f7b93be58c5d7a80d024",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000AB0Z6S.ucsd.json",
+              "sha256": "1d624048e63cbef04a01e37fcbfc41ffa31709da8654fd552ab75357b36b3945",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_bc1f2d7aedb0d64b5c63e85d",
+      "imdb_id": "tt0075686",
+      "members": [
+        {
+          "product_id": "6304907729",
+          "source_identities": [
+            "tt0075686"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304907729.imdb.tsv",
+              "sha256": "2f9ff346754ca7ca66b5c052f9536050015d0c1ee3902761d2df1d3b1bb427f8",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304907729.ucsd.json",
+              "sha256": "61ba6c5d42604320340237361644baa70823bd8a46ce02d265c492353141ef2c",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B006FSRSFQ",
+          "source_identities": [
+            "tt0075686"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B006FSRSFQ.ucsd.json",
+              "sha256": "bf47555e4c093c179ec5170ae78a18c8c2528d41d7e0269c78942a3f0db78c49",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B006FSRSFQ.imdb.tsv",
+              "sha256": "2f9ff346754ca7ca66b5c052f9536050015d0c1ee3902761d2df1d3b1bb427f8",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_be2ae1f260704ab3809b82cc",
+      "imdb_id": "tt0064418",
+      "members": [
+        {
+          "product_id": "B00005JL1P",
+          "source_identities": [
+            "tt0064418"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005JL1P.ucsd.json",
+              "sha256": "3ecfbd6d71dc88bd8dab4bd6d146df88d77097677cbf68502999492555f55c3e",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005JL1P.imdb.tsv",
+              "sha256": "aff2078b0509beb30c0ec41a859ff251432b12a729033cc54f2b345b7d62881b",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0000634AQ",
+          "source_identities": [
+            "tt0064418"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000634AQ.ucsd.json",
+              "sha256": "b538516c44184f93bc58ba2000cda3cb79c0642cab63f92202aa386b45c67c6b",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000634AQ.imdb.tsv",
+              "sha256": "aff2078b0509beb30c0ec41a859ff251432b12a729033cc54f2b345b7d62881b",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_c0af7bebd604a8e0ced2de40",
+      "imdb_id": "tt0216787",
+      "members": [
+        {
+          "product_id": "B000059SJ0",
+          "source_identities": [
+            "tt0216787"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000059SJ0.ucsd.json",
+              "sha256": "3b7d3969766868b908dc7e96b5c3b1380a38e6d58c059cad31d32152d79b27a5",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000059SJ0.imdb.tsv",
+              "sha256": "7c0697613c3255ecd0d072457b448f741f852bc1a76a5036cdc70d9017f52e90",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00005UQA2",
+          "source_identities": [
+            "tt0216787"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005UQA2.imdb.tsv",
+              "sha256": "7c0697613c3255ecd0d072457b448f741f852bc1a76a5036cdc70d9017f52e90",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005UQA2.ucsd.json",
+              "sha256": "650ba4892115459502264ccea83a5793d351334f280fa5dee9c9ee5766e4ba64",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_cd88218e86c1a1d7878cc405",
+      "imdb_id": "tt0087363",
+      "members": [
+        {
+          "product_id": "6304602898",
+          "source_identities": [
+            "tt0087363"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304602898.imdb.tsv",
+              "sha256": "ffd19bdf59c697834b9b848a7db25c215ffc34e8e22eb15bc26ce9e33695c5ba",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304602898.ucsd.json",
+              "sha256": "c0c754a5ced961780328743006a936156e867bcdea15d8e72ea249d58b1993ef",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00006JMSM",
+          "source_identities": [
+            "tt0087363"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00006JMSM.ucsd.json",
+              "sha256": "9dafd741b79d6edae10e717230afc59e1f099580b217b719ea60717f6fcbdb0f",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00006JMSM.imdb.tsv",
+              "sha256": "ffd19bdf59c697834b9b848a7db25c215ffc34e8e22eb15bc26ce9e33695c5ba",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_d010e797703888b5e4bb253f",
+      "imdb_id": "tt0034120",
+      "members": [
+        {
+          "product_id": "B00008W2U1",
+          "source_identities": [
+            "tt0034120"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008W2U1.imdb.tsv",
+              "sha256": "c05929183e7bfd3b95a64453b383f176ca7410ba9d0bbe0b953cb0d83c1cf18d",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008W2U1.ucsd.json",
+              "sha256": "4377e5d91d09be2a97a6d614e65a3d26ad6e918fc88f933b449b8ee7daabfeef",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00009MEDT",
+          "source_identities": [
+            "tt0034120"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00009MEDT.imdb.tsv",
+              "sha256": "c05929183e7bfd3b95a64453b383f176ca7410ba9d0bbe0b953cb0d83c1cf18d",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00009MEDT.ucsd.json",
+              "sha256": "de260e3b7bfa22b1c2c93084f6a9a2eb2896b5d8f1d854364c4718deb2459f38",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_d3628fa9cdd5ac88bb49ae19",
+      "imdb_id": "tt0062957",
+      "members": [
+        {
+          "product_id": "B00006G8I5",
+          "source_identities": [
+            "tt0062957"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00006G8I5.imdb.tsv",
+              "sha256": "dfbafa91b5e0b4144fe2d5041576a0f84b2ae75d8215500dc2c3de928d736aaf",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00006G8I5.ucsd.json",
+              "sha256": "9b42a52f34aba6920001695989afeab5a876d0a65fdc6494cec7841476b2ad08",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0001GH7HW",
+          "source_identities": [
+            "tt0062957"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0001GH7HW.imdb.tsv",
+              "sha256": "dfbafa91b5e0b4144fe2d5041576a0f84b2ae75d8215500dc2c3de928d736aaf",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0001GH7HW.ucsd.json",
+              "sha256": "41248ba14362ec4a08d52b78269382d31fb24ebf77756c1d726b58b92b548474",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_d3bfa86ca328020034ff747a",
+      "imdb_id": "tt0073774",
+      "members": [
+        {
+          "product_id": "6304622759",
+          "source_identities": [
+            "tt0073774"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304622759.imdb.tsv",
+              "sha256": "0ff938681b360bfa708675b03092617c49ecb2d20ec8450b75b13f6bbf91ec58",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6304622759.ucsd.json",
+              "sha256": "f618ee527bda6c5df7d0b37896c08a5507651d55f69bb7fa11a3be22d24a19be",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000294HLC",
+          "source_identities": [
+            "tt0073774"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000294HLC.imdb.tsv",
+              "sha256": "0ff938681b360bfa708675b03092617c49ecb2d20ec8450b75b13f6bbf91ec58",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000294HLC.ucsd.json",
+              "sha256": "194ee0a4ad18f31e2ab291a3fb887a642c68a80a6d0bf41a4dff694055fb0261",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_d46b83f76a59d56601a2dc42",
+      "imdb_id": "tt0350258",
+      "members": [
+        {
+          "product_id": "B00005JND5",
+          "source_identities": [
+            "tt0350258"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005JND5.imdb.tsv",
+              "sha256": "bbf4bd79467174104b452fc0c0993d6c4eb7d4d756c5e6684596f180b173f8db",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00005JND5.ucsd.json",
+              "sha256": "6dc0bb14394350e1ab3d0a3bc71baaa0345f713a764da55ff474ec2ac1f92492",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0007IF19K",
+          "source_identities": [
+            "tt0350258"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0007IF19K.imdb.tsv",
+              "sha256": "bbf4bd79467174104b452fc0c0993d6c4eb7d4d756c5e6684596f180b173f8db",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0007IF19K.ucsd.json",
+              "sha256": "e948c2257675e852a6512d22b4ed6f684b2b78dc3002b6ab48f8e0a3a6d5584c",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_da7e499b19b5b5c217f1e5ee",
+      "imdb_id": "tt0086859",
+      "members": [
+        {
+          "product_id": "B00001W9FY",
+          "source_identities": [
+            "tt0086859"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00001W9FY.ucsd.json",
+              "sha256": "94e956b036cfed2f529797f0a8075904a5f29ca0d95b511867750859080e3bb2",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00001W9FY.imdb.tsv",
+              "sha256": "fc3b91b631270b9dbb927723aa8b288ba1bfcc1ae9b471190af51d2d96259898",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0043X1FKY",
+          "source_identities": [
+            "tt0086859"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0043X1FKY.ucsd.json",
+              "sha256": "eda4ce19ad724e6d06c44ec87696a766c86da90694fcbe322dc73e5973f40070",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0043X1FKY.imdb.tsv",
+              "sha256": "fc3b91b631270b9dbb927723aa8b288ba1bfcc1ae9b471190af51d2d96259898",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_dab77be8488d4aea7d56c2ed",
+      "imdb_id": "tt1438298",
+      "members": [
+        {
+          "product_id": "B004IM2M70",
+          "source_identities": [
+            "tt1438298"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004IM2M70.imdb.tsv",
+              "sha256": "4ee439071df2b3f2084401062cdcbea9bb9892af6351b898830849806bbb9b37",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004IM2M70.ucsd.json",
+              "sha256": "b178277b75943c12ffa620a96544ac866776d3d9279f733f76a64cbde83fab5b",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B004J6MKCC",
+          "source_identities": [
+            "tt1438298"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004J6MKCC.ucsd.json",
+              "sha256": "1beabcbf22dc82f7cda3284dab32e269bcf28aceca6e1f22e111d5233bef6349",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004J6MKCC.imdb.tsv",
+              "sha256": "4ee439071df2b3f2084401062cdcbea9bb9892af6351b898830849806bbb9b37",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_dae938222ad8f8348c4e28f9",
+      "imdb_id": "tt1540133",
+      "members": [
+        {
+          "product_id": "B005WAP2U6",
+          "source_identities": [
+            "tt1540133"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B005WAP2U6.ucsd.json",
+              "sha256": "a3c05c9de179c4cbecb2874753edd55613c23127016be0de54955fe19f557e0c",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B005WAP2U6.imdb.tsv",
+              "sha256": "b9eeef6c70d19d924e68c0810486acea0d14493f68a5cfc1dcaf6eb7aa32fbc7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B005WAP2V0",
+          "source_identities": [
+            "tt1540133"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B005WAP2V0.imdb.tsv",
+              "sha256": "b9eeef6c70d19d924e68c0810486acea0d14493f68a5cfc1dcaf6eb7aa32fbc7",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B005WAP2V0.ucsd.json",
+              "sha256": "52dea3264d8e36592e90aaf316f668a2f02c92ba54250425ac240f4de9ac342e",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_dc4552d14b9fe63ed9a5994f",
+      "imdb_id": "tt0256692",
+      "members": [
+        {
+          "product_id": "B00003CYLS",
+          "source_identities": [
+            "tt0256692"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00003CYLS.ucsd.json",
+              "sha256": "bc9f127ff9ab5d1e35eb769f2757e45bceca2c1f8b6643c65e1098b57d3a73f3",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00003CYLS.imdb.tsv",
+              "sha256": "7d2ae3d5df84f0d09a28fdfdb8ab69dd106ff713299d30869b2f380b0fe00700",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00008ZZ8M",
+          "source_identities": [
+            "tt0256692"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008ZZ8M.ucsd.json",
+              "sha256": "f14d999ad6d2e0474deea016f10ef6d458ceea4c6e897f45a5b9319ecacae1b6",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008ZZ8M.imdb.tsv",
+              "sha256": "7d2ae3d5df84f0d09a28fdfdb8ab69dd106ff713299d30869b2f380b0fe00700",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_de68f71dabd079a822d49ac9",
+      "imdb_id": "tt0443559",
+      "members": [
+        {
+          "product_id": "B001U0HB5Q",
+          "source_identities": [
+            "tt0443559"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001U0HB5Q.imdb.tsv",
+              "sha256": "85f48b70a613a33b8e8ab6fb8256bc47dfee4f9b692bed46394b9906ce1c79f6",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001U0HB5Q.ucsd.json",
+              "sha256": "20d22c783f402002839db40ab24089b0a41ea76c35803af7cafff71f7b1a3d58",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B004B93RGK",
+          "source_identities": [
+            "tt0443559"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004B93RGK.ucsd.json",
+              "sha256": "d8edeb7b7c730f433513541247a1bf306ebe2606945a4cbb1681e5467d80e2f2",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B004B93RGK.imdb.tsv",
+              "sha256": "85f48b70a613a33b8e8ab6fb8256bc47dfee4f9b692bed46394b9906ce1c79f6",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_df2677118c139f6c4992227f",
+      "imdb_id": "tt0056387",
+      "members": [
+        {
+          "product_id": "B001GOEY9C",
+          "source_identities": [
+            "tt0056387"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001GOEY9C.ucsd.json",
+              "sha256": "0d4501d402dba4503a674c0d54495c62a9b09766e5a13a7c0338a3d066ec354b",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001GOEY9C.imdb.tsv",
+              "sha256": "969ec1c718a6c5eb0231940423e14b5e2e7dc2d6f48ab29cb8200cca7bcdb590",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B001KGDNCK",
+          "source_identities": [
+            "tt0056387"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001KGDNCK.ucsd.json",
+              "sha256": "5df4f89b8865c4d28ec137d0809b36932ffa4057cdb337e6995f5dc392fee6d1",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B001KGDNCK.imdb.tsv",
+              "sha256": "969ec1c718a6c5eb0231940423e14b5e2e7dc2d6f48ab29cb8200cca7bcdb590",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_df3354a17c988f1daff6752e",
+      "imdb_id": "tt0411815",
+      "members": [
+        {
+          "product_id": "B000FQ4P7I",
+          "source_identities": [
+            "tt0411815"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000FQ4P7I.ucsd.json",
+              "sha256": "94acbc079b0cd0a66f3f3172bba55d208386b0badccf484d2e40a450803a83eb",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000FQ4P7I.imdb.tsv",
+              "sha256": "eb4f0aa9dc673d0bc3f300ba83a07f34ebd190fa2682946bfa7e999e8ff716a7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000IZJROW",
+          "source_identities": [
+            "tt0411815"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000IZJROW.ucsd.json",
+              "sha256": "1b07976a5059d0899efb184fbff1859e0c5d01be5902c2b16669c550963b1f66",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000IZJROW.imdb.tsv",
+              "sha256": "eb4f0aa9dc673d0bc3f300ba83a07f34ebd190fa2682946bfa7e999e8ff716a7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_e6747504cf8535e383ba5358",
+      "imdb_id": "tt0168080",
+      "members": [
+        {
+          "product_id": "B0001O3YKS",
+          "source_identities": [
+            "tt0168080"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0001O3YKS.ucsd.json",
+              "sha256": "82d70d99f11956615a73a35bb6de76ef4e24e660a3b7d75699637ec2eeff3901",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0001O3YKS.imdb.tsv",
+              "sha256": "52d3c10b8474266247d6d5955878942366e01709f43a226d5a20847daad0d539",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0001O3YLC",
+          "source_identities": [
+            "tt0168080"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0001O3YLC.ucsd.json",
+              "sha256": "98af0042ce9f67b6615b8fa18e6d2fb329d5f992c277b90593cce171dcbf023f",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0001O3YLC.imdb.tsv",
+              "sha256": "52d3c10b8474266247d6d5955878942366e01709f43a226d5a20847daad0d539",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_e90c061f5115e2911fb928e0",
+      "imdb_id": "tt0293664",
+      "members": [
+        {
+          "product_id": "B000068QL4",
+          "source_identities": [
+            "tt0293664"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000068QL4.ucsd.json",
+              "sha256": "b9bfd340c6084a190ea7540119caf36d3fb0087da5c3221a0c7c4393dc5b146d",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000068QL4.imdb.tsv",
+              "sha256": "bc6df1dd403a0c6e3512594eb76d5cc8095c44e17ce62819b556f819c84ae1e8",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00008AOU2",
+          "source_identities": [
+            "tt0293664"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008AOU2.imdb.tsv",
+              "sha256": "bc6df1dd403a0c6e3512594eb76d5cc8095c44e17ce62819b556f819c84ae1e8",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00008AOU2.ucsd.json",
+              "sha256": "95af31fc1da8e4a9ac37d515767343331908368a518f144431aa92241c3b90a2",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_ec25026a7066c03891432921",
+      "imdb_id": "tt0230030",
+      "members": [
+        {
+          "product_id": "B00003CXKJ",
+          "source_identities": [
+            "tt0230030"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00003CXKJ.ucsd.json",
+              "sha256": "cb205c2645f0a90870e9e5da0ccd5a0621b1af57749ef569bace7b3808d0c24f",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00003CXKJ.imdb.tsv",
+              "sha256": "6c45e00e99ec73a9aa4b094fa2e538054988215cfcef76533015be0c7579e10c",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B00158K1CI",
+          "source_identities": [
+            "tt0230030"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00158K1CI.ucsd.json",
+              "sha256": "b7a0be78b156de6df437a8a2100e1c259132836aa1a110296610a5c836e1447f",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00158K1CI.imdb.tsv",
+              "sha256": "6c45e00e99ec73a9aa4b094fa2e538054988215cfcef76533015be0c7579e10c",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_f24ebf9837bb0de36acb55c7",
+      "imdb_id": "tt0059742",
+      "members": [
+        {
+          "product_id": "B00009V7OI",
+          "source_identities": [
+            "tt0059742"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00009V7OI.imdb.tsv",
+              "sha256": "f56f0211d661e8642c5f4bc114d0da59a860a21265b977b2e17dedb8feab0b1f",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B00009V7OI.ucsd.json",
+              "sha256": "be154310a3280baae6e55a01760f5291ef7e20c6f19aca1dfbfc5a783aba8e83",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000URDCC6",
+          "source_identities": [
+            "tt0059742"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000URDCC6.imdb.tsv",
+              "sha256": "f56f0211d661e8642c5f4bc114d0da59a860a21265b977b2e17dedb8feab0b1f",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000URDCC6.ucsd.json",
+              "sha256": "0e0bb4c2e31ce9b4fd0c1c109cd76b0367b6be6f77f994d79938555e750afd20",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_f34c46c9c90de8e9a7f2dee9",
+      "imdb_id": "tt0092967",
+      "members": [
+        {
+          "product_id": "B0000649JL",
+          "source_identities": [
+            "tt0092967"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000649JL.imdb.tsv",
+              "sha256": "076fa503a0bc79155640a0fd78205a07ae333c82a3f9635b3d7ef6235a1ae136",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000649JL.ucsd.json",
+              "sha256": "f89dfc177125da693ccc78deedd919747c7f5904e75619d4854e5a9b6dc7d536",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0000ADXET",
+          "source_identities": [
+            "tt0092967"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000ADXET.ucsd.json",
+              "sha256": "3029a5efd30441b3cf9148c5d918a4da3fd542703207974451dad91e4d0a22c7",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000ADXET.imdb.tsv",
+              "sha256": "076fa503a0bc79155640a0fd78205a07ae333c82a3f9635b3d7ef6235a1ae136",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_f48e03672221b36201473fec",
+      "imdb_id": "tt0079917",
+      "members": [
+        {
+          "product_id": "B0000E6FP4",
+          "source_identities": [
+            "tt0079917"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000E6FP4.ucsd.json",
+              "sha256": "0f9ce1a422fa767278049696a2ad328d4c1aa010cc9496780093096b46cec469",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0000E6FP4.imdb.tsv",
+              "sha256": "ef75228ecdd111502a629680e9908af8afef94c95ba23513ee8104613ac555a7",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B007R3A2HE",
+          "source_identities": [
+            "tt0079917"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B007R3A2HE.imdb.tsv",
+              "sha256": "ef75228ecdd111502a629680e9908af8afef94c95ba23513ee8104613ac555a7",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B007R3A2HE.ucsd.json",
+              "sha256": "dc0c1f1bfa797dfaea0d6a8110a68b5501f23cdf04e43145b82a6955df6c6476",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_f8cf183317010dbde649903b",
+      "imdb_id": "tt0385307",
+      "members": [
+        {
+          "product_id": "B0009JE7NI",
+          "source_identities": [
+            "tt0385307"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0009JE7NI.ucsd.json",
+              "sha256": "cbcd8cabad68e974c2583fa4ddd3214e81a421980a8c5d396b51c4ea8c22309d",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0009JE7NI.imdb.tsv",
+              "sha256": "24135c494a7fb701752c6c38980254440ca39b834830bb66f0d8f561b16d687b",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B0009KA7C2",
+          "source_identities": [
+            "tt0385307"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0009KA7C2.imdb.tsv",
+              "sha256": "24135c494a7fb701752c6c38980254440ca39b834830bb66f0d8f561b16d687b",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B0009KA7C2.ucsd.json",
+              "sha256": "1e04aeec1543bd0e39a2577994b89352c9c40ff90ac395e5cf8b1f447fa6e491",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "movie_id": "mov_fff5c3accb1705192ef61730",
+      "imdb_id": "tt0126886",
+      "members": [
+        {
+          "product_id": "6305574944",
+          "source_identities": [
+            "tt0126886"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305574944.ucsd.json",
+              "sha256": "77b9099619ba9beeece73b3aad8cb98db2054bccad927e0ab7e6c39ec7f62140",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\6305574944.imdb.tsv",
+              "sha256": "ce479d578096326ae2fb014f431191ae2e3c1a4cc946f15692a216b7bb245e46",
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        {
+          "product_id": "B000PHX5N2",
+          "source_identities": [
+            "tt0126886"
+          ],
+          "snapshots": [
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000PHX5N2.imdb.tsv",
+              "sha256": "ce479d578096326ae2fb014f431191ae2e3c1a4cc946f15692a216b7bb245e46",
+              "passed": true
+            },
+            {
+              "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\snapshots\\B000PHX5N2.ucsd.json",
+              "sha256": "c3755ad056c4c2ada0f20ca642154cf418098f9ece240bab5b0dfb155c982d1e",
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "merged_cluster_count": 78,
+  "cluster_audit_scope": "Every current multi-product work: source identity agreement and snapshot hashes. Structural evidence check; not a new human-labelled sample.",
+  "scope": "Production integration of agent-verified real-source examples; not independent accuracy evaluation",
+  "passed": true
+}

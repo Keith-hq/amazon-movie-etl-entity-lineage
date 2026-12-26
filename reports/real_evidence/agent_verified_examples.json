@@ -1,0 +1,1500 @@
+{
+  "verification_origin": "agent_verified",
+  "human_annotation": false,
+  "scope": "Real source evidence examples for rule explanation only. They are not independent human evaluation labels and must not be included in acceptance metrics.",
+  "movie_cross_version_same_work": [
+    {
+      "left": {
+        "product_id": "B000ZECQ08",
+        "product_title": "Harry Potter and the Half-Blood Prince",
+        "imdb_id": "tt0417741",
+        "embedded_asin": "B000ZECQ08",
+        "asin_correspondence": true,
+        "imdb_anchor_text": "\"Harry Potter and the Half-Blood Prince\" on IMDb",
+        "imdb_link": "https://www.imdb.com/title/tt0417741/?_encoding=UTF8&ref_=amzn_dp_dvd",
+        "fields": {
+          "Actors": "Daniel Radcliffe , Rupert Grint , Emma Watson , Jim Broadbent , Elarica Gallacher",
+          "Directors": "David Yates",
+          "Format": "Multiple Formats, Color, Subtitled, Widescreen, Limited Edition, Special Edition, NTSC",
+          "Language": "English (Dolby Digital 5.1), Spanish (Dolby Digital 5.1)",
+          "Region": "Region 1 ( U.S. and Canada only. Read more about DVD formats. )",
+          "Number of discs": "2",
+          "Studio": "WarnerBrothers",
+          "DVD Release Date": "December 8, 2009",
+          "Run Time": "135 minutes",
+          "ASIN": "B000ZECQ08"
+        },
+        "description_index": 10,
+        "embedded_html_sha256": "f14eebff8b47bde9e7cc0644037c7d5fe228052aa2bd6000f0de565bf9c25c67",
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 105858,
+        "raw_start_offset": 155354960,
+        "raw_end_offset": 155375526,
+        "raw_record_sha256": "aed7425c2544ef6dbaeb1ef3c516b7fd0ae1ed4b1f8c1df9b7a279421359a896",
+        "verification_origin": "agent_verified",
+        "human_annotation": false,
+        "imdb_work_evidence": {
+          "tconst": "tt0417741",
+          "titleType": "movie",
+          "primaryTitle": "Harry Potter and the Half-Blood Prince",
+          "originalTitle": "Harry Potter and the Half-Blood Prince",
+          "isAdult": "0",
+          "startYear": "2009",
+          "endYear": "\\N",
+          "runtimeMinutes": "153",
+          "genres": "Adventure,Family,Fantasy",
+          "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+          "record_number": 400199,
+          "raw_record_sha256": "3f48c6140b207d1e9da8cb51f8f532c61a5c8a205418039944962f2fb2d202f8",
+          "raw_tsv": "tt0417741\tmovie\tHarry Potter and the Half-Blood Prince\tHarry Potter and the Half-Blood Prince\t0\t2009\t\\N\t153\tAdventure,Family,Fantasy"
+        },
+        "verification_status": "agent_verified_explicit_product_link",
+        "imdb_crew_evidence": {
+          "tconst": "tt0417741",
+          "directors": "nm0946734",
+          "writers": "nm0460141,nm0746830",
+          "source_url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+          "source_file_sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+          "record_number": 400199,
+          "raw_record_sha256": "8b24deab3b165d4bd4fa6448438eb25fb5cb3ae6e123dc5d9cc0b741106aa47a",
+          "raw_tsv": "tt0417741\tnm0946734\tnm0460141,nm0746830"
+        },
+        "verified_director_alignments": [
+          {
+            "product_id": "B000ZECQ08",
+            "imdb_id": "tt0417741",
+            "source_name": "David Yates",
+            "external_id": "nm0946734",
+            "canonical_name": "David Yates",
+            "ucsd_evidence": {
+              "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+              "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+              "record_number": 105858,
+              "raw_record_sha256": "aed7425c2544ef6dbaeb1ef3c516b7fd0ae1ed4b1f8c1df9b7a279421359a896",
+              "description_index": 10
+            },
+            "imdb_crew_evidence": {
+              "tconst": "tt0417741",
+              "directors": "nm0946734",
+              "writers": "nm0460141,nm0746830",
+              "source_url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+              "source_file_sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+              "record_number": 400199,
+              "raw_record_sha256": "8b24deab3b165d4bd4fa6448438eb25fb5cb3ae6e123dc5d9cc0b741106aa47a",
+              "raw_tsv": "tt0417741\tnm0946734\tnm0460141,nm0746830"
+            },
+            "imdb_person_evidence": {
+              "nconst": "nm0946734",
+              "primaryName": "David Yates",
+              "birthYear": "1963",
+              "deathYear": "\\N",
+              "primaryProfession": "director,producer,writer",
+              "knownForTitles": "tt1201607,tt0918940,tt0373889,tt0926084",
+              "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+              "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+              "record_number": 888881,
+              "raw_record_sha256": "7149d4e69cafae799ee05204698fbfca9d3bd8dda0ad4ce10cd4195263464610",
+              "raw_tsv": "nm0946734\tDavid Yates\t1963\t\\N\tdirector,producer,writer\ttt1201607,tt0918940,tt0373889,tt0926084"
+            },
+            "verification_origin": "agent_verified",
+            "human_annotation": false,
+            "reason": "Explicit product IMDb work link + exact same director name within official work-director relation; name alone was not used."
+          }
+        ],
+        "verified_actor_alignments": []
+      },
+      "right": {
+        "product_id": "B004P9FAK2",
+        "product_title": "Harry Potter and the Half-Blood Prince",
+        "imdb_id": "tt0417741",
+        "embedded_asin": "B004P9FAK2",
+        "asin_correspondence": true,
+        "imdb_anchor_text": "\"Harry Potter and the Half-Blood Prince (Two-Disc Ultimate Edition) [Blu-ray]\" on IMDb",
+        "imdb_link": "https://www.imdb.com/title/tt0417741/?_encoding=UTF8&ref_=amzn_dp_dvd",
+        "fields": {
+          "Actors": "Daniel Radcliffe , Emma Watson , Rupert Grint , Michael Gambon , Dave Legeno",
+          "Directors": "David Yates",
+          "Format": "Blu-ray, NTSC, Widescreen",
+          "Language": "English",
+          "Region": "Region A/1 (Read more about DVD/Blu-ray formats .)",
+          "Number of discs": "2",
+          "Studio": "Warner Home Video",
+          "DVD Release Date": "June 14, 2011",
+          "Run Time": "153 minutes",
+          "ASIN": "B004P9FAK2"
+        },
+        "description_index": 4,
+        "embedded_html_sha256": "967293188a8949dc0a1065aead59ecb90b12b6dd4c82d69497d128e3097e14e3",
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 146173,
+        "raw_start_offset": 224874600,
+        "raw_end_offset": 224896067,
+        "raw_record_sha256": "24197904f1f5caa4436bc943104ac1dc9859b1fd901f91bd61999edb8945c5f0",
+        "verification_origin": "agent_verified",
+        "human_annotation": false,
+        "imdb_work_evidence": {
+          "tconst": "tt0417741",
+          "titleType": "movie",
+          "primaryTitle": "Harry Potter and the Half-Blood Prince",
+          "originalTitle": "Harry Potter and the Half-Blood Prince",
+          "isAdult": "0",
+          "startYear": "2009",
+          "endYear": "\\N",
+          "runtimeMinutes": "153",
+          "genres": "Adventure,Family,Fantasy",
+          "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+          "record_number": 400199,
+          "raw_record_sha256": "3f48c6140b207d1e9da8cb51f8f532c61a5c8a205418039944962f2fb2d202f8",
+          "raw_tsv": "tt0417741\tmovie\tHarry Potter and the Half-Blood Prince\tHarry Potter and the Half-Blood Prince\t0\t2009\t\\N\t153\tAdventure,Family,Fantasy"
+        },
+        "verification_status": "agent_verified_explicit_product_link",
+        "imdb_crew_evidence": {
+          "tconst": "tt0417741",
+          "directors": "nm0946734",
+          "writers": "nm0460141,nm0746830",
+          "source_url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+          "source_file_sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+          "record_number": 400199,
+          "raw_record_sha256": "8b24deab3b165d4bd4fa6448438eb25fb5cb3ae6e123dc5d9cc0b741106aa47a",
+          "raw_tsv": "tt0417741\tnm0946734\tnm0460141,nm0746830"
+        },
+        "verified_director_alignments": [
+          {
+            "product_id": "B004P9FAK2",
+            "imdb_id": "tt0417741",
+            "source_name": "David Yates",
+            "external_id": "nm0946734",
+            "canonical_name": "David Yates",
+            "ucsd_evidence": {
+              "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+              "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+              "record_number": 146173,
+              "raw_record_sha256": "24197904f1f5caa4436bc943104ac1dc9859b1fd901f91bd61999edb8945c5f0",
+              "description_index": 4
+            },
+            "imdb_crew_evidence": {
+              "tconst": "tt0417741",
+              "directors": "nm0946734",
+              "writers": "nm0460141,nm0746830",
+              "source_url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+              "source_file_sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+              "record_number": 400199,
+              "raw_record_sha256": "8b24deab3b165d4bd4fa6448438eb25fb5cb3ae6e123dc5d9cc0b741106aa47a",
+              "raw_tsv": "tt0417741\tnm0946734\tnm0460141,nm0746830"
+            },
+            "imdb_person_evidence": {
+              "nconst": "nm0946734",
+              "primaryName": "David Yates",
+              "birthYear": "1963",
+              "deathYear": "\\N",
+              "primaryProfession": "director,producer,writer",
+              "knownForTitles": "tt1201607,tt0918940,tt0373889,tt0926084",
+              "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+              "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+              "record_number": 888881,
+              "raw_record_sha256": "7149d4e69cafae799ee05204698fbfca9d3bd8dda0ad4ce10cd4195263464610",
+              "raw_tsv": "nm0946734\tDavid Yates\t1963\t\\N\tdirector,producer,writer\ttt1201607,tt0918940,tt0373889,tt0926084"
+            },
+            "verification_origin": "agent_verified",
+            "human_annotation": false,
+            "reason": "Explicit product IMDb work link + exact same director name within official work-director relation; name alone was not used."
+          }
+        ],
+        "verified_actor_alignments": []
+      },
+      "expected_identity": "same_work",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "Different ASINs with explicit detail-bullets IMDb links to the same official movie identifier"
+    }
+  ],
+  "movie_cross_source_same_work": [
+    {
+      "left": {
+        "product_id": "B000PKG8TM",
+        "product_title": "Cashback",
+        "imdb_id": "tt0460740",
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 96987,
+        "raw_record_sha256": "5816c123b1c9cc5fe60537adba3c39895e3e25ef4dabc17f432df71e9cc6749b"
+      },
+      "right": {
+        "tconst": "tt0460740",
+        "titleType": "movie",
+        "primaryTitle": "Cashback",
+        "originalTitle": "Cashback",
+        "isAdult": "0",
+        "startYear": "2006",
+        "endYear": "\\N",
+        "runtimeMinutes": "102",
+        "genres": "Comedy,Drama,Romance",
+        "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+        "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+        "record_number": 442046,
+        "raw_record_sha256": "c6a4c523ee153c3b672bc6db19c17d00c905d7199810eac20d80fc25565487f6",
+        "raw_tsv": "tt0460740\tmovie\tCashback\tCashback\t0\t2006\t\\N\t102\tComedy,Drama,Romance"
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "same_work",
+      "reason": "Explicit product IMDb link matches official movie tconst; cross-source identity, not a second product edition."
+    },
+    {
+      "left": {
+        "product_id": "B000YAA68C",
+        "product_title": "P.S. I Love You",
+        "imdb_id": "tt0431308",
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 105076,
+        "raw_record_sha256": "4d25ce4a17e3ed7ce2ce64fbe415e8e23ed9e538c35364f5d7ab8eabe78f7c10"
+      },
+      "right": {
+        "tconst": "tt0431308",
+        "titleType": "movie",
+        "primaryTitle": "P.S. I Love You",
+        "originalTitle": "P.S. I Love You",
+        "isAdult": "0",
+        "startYear": "2007",
+        "endYear": "\\N",
+        "runtimeMinutes": "126",
+        "genres": "Comedy,Drama,Romance",
+        "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+        "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+        "record_number": 413419,
+        "raw_record_sha256": "67856eb83ddb1c33251ce53b325c13f0827c5080ced3503a718068052c2773e8",
+        "raw_tsv": "tt0431308\tmovie\tP.S. I Love You\tP.S. I Love You\t0\t2007\t\\N\t126\tComedy,Drama,Romance"
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "same_work",
+      "reason": "Explicit product IMDb link matches official movie tconst; cross-source identity, not a second product edition."
+    },
+    {
+      "left": {
+        "product_id": "B000ZECQ08",
+        "product_title": "Harry Potter and the Half-Blood Prince",
+        "imdb_id": "tt0417741",
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 105858,
+        "raw_record_sha256": "aed7425c2544ef6dbaeb1ef3c516b7fd0ae1ed4b1f8c1df9b7a279421359a896"
+      },
+      "right": {
+        "tconst": "tt0417741",
+        "titleType": "movie",
+        "primaryTitle": "Harry Potter and the Half-Blood Prince",
+        "originalTitle": "Harry Potter and the Half-Blood Prince",
+        "isAdult": "0",
+        "startYear": "2009",
+        "endYear": "\\N",
+        "runtimeMinutes": "153",
+        "genres": "Adventure,Family,Fantasy",
+        "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+        "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+        "record_number": 400199,
+        "raw_record_sha256": "3f48c6140b207d1e9da8cb51f8f532c61a5c8a205418039944962f2fb2d202f8",
+        "raw_tsv": "tt0417741\tmovie\tHarry Potter and the Half-Blood Prince\tHarry Potter and the Half-Blood Prince\t0\t2009\t\\N\t153\tAdventure,Family,Fantasy"
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "same_work",
+      "reason": "Explicit product IMDb link matches official movie tconst; cross-source identity, not a second product edition."
+    },
+    {
+      "left": {
+        "product_id": "B0013N7FZ6",
+        "product_title": "Gone with the Wind",
+        "imdb_id": "tt0031381",
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 109473,
+        "raw_record_sha256": "861c6d65732d3e22bc7b3e181cad08d008bb9408f1b4afa73896671911257239"
+      },
+      "right": {
+        "tconst": "tt0031381",
+        "titleType": "movie",
+        "primaryTitle": "Gone with the Wind",
+        "originalTitle": "Gone with the Wind",
+        "isAdult": "0",
+        "startYear": "1939",
+        "endYear": "\\N",
+        "runtimeMinutes": "238",
+        "genres": "Drama,Romance,War",
+        "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+        "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+        "record_number": 30818,
+        "raw_record_sha256": "8fe5fb9f818ccd8d4f1c85f8d9f75a291d2735c4bced4a8d47cfbad0d0aaab41",
+        "raw_tsv": "tt0031381\tmovie\tGone with the Wind\tGone with the Wind\t0\t1939\t\\N\t238\tDrama,Romance,War"
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "same_work",
+      "reason": "Explicit product IMDb link matches official movie tconst; cross-source identity, not a second product edition."
+    },
+    {
+      "left": {
+        "product_id": "B00195FU82",
+        "product_title": "The Year My Parents Went on Vacation",
+        "imdb_id": "tt0857355",
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 113620,
+        "raw_record_sha256": "406387bebaadb58dfd288e3f2a82474ed283124c70d3b644d23d0f17672c8042"
+      },
+      "right": {
+        "tconst": "tt0857355",
+        "titleType": "movie",
+        "primaryTitle": "The Year My Parents Went on Vacation",
+        "originalTitle": "O Ano em que Meus Pais Saíram de Férias",
+        "isAdult": "0",
+        "startYear": "2006",
+        "endYear": "\\N",
+        "runtimeMinutes": "110",
+        "genres": "Drama",
+        "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+        "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+        "record_number": 829635,
+        "raw_record_sha256": "e2febf55f00ad1fd1e79dbd7d5bedf96def807c97591b468d53ce185aaa1dfff",
+        "raw_tsv": "tt0857355\tmovie\tThe Year My Parents Went on Vacation\tO Ano em que Meus Pais Saíram de Férias\t0\t2006\t\\N\t110\tDrama"
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "same_work",
+      "reason": "Explicit product IMDb link matches official movie tconst; cross-source identity, not a second product edition."
+    }
+  ],
+  "movie_same_title_do_not_merge": [
+    {
+      "pair_id": "movie_ba9a1553e416be8ac91d",
+      "left": {
+        "title": "Max Headroom: The Complete Series",
+        "imdb_id": "tt0092402",
+        "product_id": "B00005JNU5",
+        "source_evidence": {
+          "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+          "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+          "record_number": 26986,
+          "raw_record_sha256": "457cfed0e89b91c92db1767551cc531412d8a8fb01947cc4f07d4debee5be83d",
+          "imdb_link": "https://www.imdb.com/title/tt0092402/?_encoding=UTF8&ref_=amzn_dp_dvd"
+        }
+      },
+      "right": {
+        "title": "Max Headroom",
+        "imdb_id": "tt0092402",
+        "release_year": 1987,
+        "source_evidence": {
+          "tconst": "tt0092402",
+          "titleType": "tvSeries",
+          "primaryTitle": "Max Headroom",
+          "originalTitle": "Max Headroom",
+          "isAdult": "0",
+          "startYear": "1987",
+          "endYear": "1988",
+          "runtimeMinutes": "60",
+          "genres": "Comedy,Sci-Fi",
+          "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+          "record_number": 90342,
+          "raw_record_sha256": "6a774a8a8eba9d765d517d84a7d675a656a7581c6a88800dea5a1a84f0222290",
+          "raw_tsv": "tt0092402\ttvSeries\tMax Headroom\tMax Headroom\t0\t1987\t1988\t60\tComedy,Sci-Fi"
+        }
+      },
+      "sampling_stratum": "explicit_product_work_id_but_collection_or_title_conflict",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "product_does_not_equal_single_work",
+      "reason": [
+        "imdb_type_tvSeries",
+        "collection_or_series_requires_component_evidence"
+      ]
+    },
+    {
+      "pair_id": "movie_ba9a1553e416be8ac91d",
+      "left": {
+        "title": "Max Headroom: The Complete Series",
+        "imdb_id": "tt0092402",
+        "product_id": "B00005JNU5",
+        "source_evidence": {
+          "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+          "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+          "record_number": 48913,
+          "raw_record_sha256": "457cfed0e89b91c92db1767551cc531412d8a8fb01947cc4f07d4debee5be83d",
+          "imdb_link": "https://www.imdb.com/title/tt0092402/?_encoding=UTF8&ref_=amzn_dp_dvd"
+        }
+      },
+      "right": {
+        "title": "Max Headroom",
+        "imdb_id": "tt0092402",
+        "release_year": 1987,
+        "source_evidence": {
+          "tconst": "tt0092402",
+          "titleType": "tvSeries",
+          "primaryTitle": "Max Headroom",
+          "originalTitle": "Max Headroom",
+          "isAdult": "0",
+          "startYear": "1987",
+          "endYear": "1988",
+          "runtimeMinutes": "60",
+          "genres": "Comedy,Sci-Fi",
+          "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+          "record_number": 90342,
+          "raw_record_sha256": "6a774a8a8eba9d765d517d84a7d675a656a7581c6a88800dea5a1a84f0222290",
+          "raw_tsv": "tt0092402\ttvSeries\tMax Headroom\tMax Headroom\t0\t1987\t1988\t60\tComedy,Sci-Fi"
+        }
+      },
+      "sampling_stratum": "explicit_product_work_id_but_collection_or_title_conflict",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "product_does_not_equal_single_work",
+      "reason": [
+        "imdb_type_tvSeries",
+        "collection_or_series_requires_component_evidence"
+      ]
+    },
+    {
+      "pair_id": "movie_0e932eec067a58ce698a",
+      "left": {
+        "title": "Combat - The Complete Series",
+        "imdb_id": "tt0055666",
+        "product_id": "B000BC8SXI",
+        "source_evidence": {
+          "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+          "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+          "record_number": 74946,
+          "raw_record_sha256": "2fdffd43bcc0dd90f18eb90fcd18ca96ba5ceea4605f033884ad097749a5a17e",
+          "imdb_link": "https://www.imdb.com/title/tt0055666/?_encoding=UTF8&ref_=amzn_dp_dvd"
+        }
+      },
+      "right": {
+        "title": "Combat!",
+        "imdb_id": "tt0055666",
+        "release_year": 1962,
+        "source_evidence": {
+          "tconst": "tt0055666",
+          "titleType": "tvSeries",
+          "primaryTitle": "Combat!",
+          "originalTitle": "Combat!",
+          "isAdult": "0",
+          "startYear": "1962",
+          "endYear": "1967",
+          "runtimeMinutes": "60",
+          "genres": "Action,Drama,War",
+          "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+          "record_number": 54597,
+          "raw_record_sha256": "2805465fddb1b49f65205afbfa77434ce99a3529712e32c8e924f3821c7f83fa",
+          "raw_tsv": "tt0055666\ttvSeries\tCombat!\tCombat!\t0\t1962\t1967\t60\tAction,Drama,War"
+        }
+      },
+      "sampling_stratum": "explicit_product_work_id_but_collection_or_title_conflict",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "product_does_not_equal_single_work",
+      "reason": [
+        "imdb_type_tvSeries",
+        "collection_or_series_requires_component_evidence"
+      ]
+    },
+    {
+      "pair_id": "movie_b1fbd4fcc40023421fd0",
+      "left": {
+        "title": "Mel Gibson Ultimate Collection: (Braveheart / Payback - The Director's Cut / We Were Soldiers)",
+        "imdb_id": "tt0277434",
+        "product_id": "B000M3439Y",
+        "source_evidence": {
+          "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+          "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+          "record_number": 91762,
+          "raw_record_sha256": "74556f1d16694781c1ab26f26f232dc6092a13d64481c96111f18654269c0bc2",
+          "imdb_link": "https://www.imdb.com/title/tt0277434/?_encoding=UTF8&ref_=amzn_dp_dvd"
+        }
+      },
+      "right": {
+        "title": "We Were Soldiers",
+        "imdb_id": "tt0277434",
+        "release_year": 2002,
+        "source_evidence": {
+          "tconst": "tt0277434",
+          "titleType": "movie",
+          "primaryTitle": "We Were Soldiers",
+          "originalTitle": "We Were Soldiers",
+          "isAdult": "0",
+          "startYear": "2002",
+          "endYear": "\\N",
+          "runtimeMinutes": "138",
+          "genres": "Action,Drama,History",
+          "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+          "record_number": 265338,
+          "raw_record_sha256": "7273ed1013f504804b727055ff075d4dabd49168710931e0071fb52c17af8fba",
+          "raw_tsv": "tt0277434\tmovie\tWe Were Soldiers\tWe Were Soldiers\t0\t2002\t\\N\t138\tAction,Drama,History"
+        }
+      },
+      "sampling_stratum": "explicit_product_work_id_but_collection_or_title_conflict",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "product_does_not_equal_single_work",
+      "reason": [
+        "product_title_does_not_equal_individual_linked_work_title_after_carrier_suffix_removal",
+        "collection_or_series_requires_component_evidence"
+      ]
+    },
+    {
+      "pair_id": "movie_ea3702b1c961b15a60bc",
+      "left": {
+        "title": "How I Met Your Mother: Season 2",
+        "imdb_id": "tt0873024",
+        "product_id": "B000TM1CKQ",
+        "source_evidence": {
+          "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+          "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+          "record_number": 100565,
+          "raw_record_sha256": "696949fc510aa146a8721cc319383bd82151793af4d75bd0ac93240b031074d4",
+          "imdb_link": "https://www.imdb.com/title/tt0873024/?_encoding=UTF8&ref_=amzn_dp_dvd"
+        }
+      },
+      "right": {
+        "title": "Brunch",
+        "imdb_id": "tt0873024",
+        "release_year": 2006,
+        "source_evidence": {
+          "tconst": "tt0873024",
+          "titleType": "tvEpisode",
+          "primaryTitle": "Brunch",
+          "originalTitle": "Brunch",
+          "isAdult": "0",
+          "startYear": "2006",
+          "endYear": "\\N",
+          "runtimeMinutes": "22",
+          "genres": "Comedy,Drama,Romance",
+          "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "source_file_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+          "record_number": 844765,
+          "raw_record_sha256": "a3676bf65a0e282c61cdccc491c9d1ec936b3133d467e1d27d19963141232246",
+          "raw_tsv": "tt0873024\ttvEpisode\tBrunch\tBrunch\t0\t2006\t\\N\t22\tComedy,Drama,Romance"
+        }
+      },
+      "sampling_stratum": "explicit_product_work_id_but_collection_or_title_conflict",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "product_does_not_equal_single_work",
+      "reason": [
+        "imdb_type_tvEpisode",
+        "collection_or_series_requires_component_evidence"
+      ]
+    }
+  ],
+  "person_cross_source_same_identity": [
+    {
+      "product_id": "B000PKG8TM",
+      "imdb_id": "tt0460740",
+      "source_name": "Sean Ellis",
+      "external_id": "nm1193346",
+      "canonical_name": "Sean Ellis",
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 96987,
+        "raw_record_sha256": "5816c123b1c9cc5fe60537adba3c39895e3e25ef4dabc17f432df71e9cc6749b",
+        "description_index": 3
+      },
+      "imdb_crew_evidence": {
+        "tconst": "tt0460740",
+        "directors": "nm1193346",
+        "writers": "nm1193346",
+        "source_url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+        "source_file_sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+        "record_number": 442046,
+        "raw_record_sha256": "6802f364345823628d2124de6ff83b1871d10142257ea0c0918cf1c90731138b",
+        "raw_tsv": "tt0460740\tnm1193346\tnm1193346"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm1193346",
+        "primaryName": "Sean Ellis",
+        "birthYear": "1970",
+        "deathYear": "\\N",
+        "primaryProfession": "director,writer,producer",
+        "knownForTitles": "tt1845838,tt4190530",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 2741442,
+        "raw_record_sha256": "6d3ee84550a04ad3b497bd986629935978906db9a8cb5513b8c78ec6a87f14e8",
+        "raw_tsv": "nm1193346\tSean Ellis\t1970\t\\N\tdirector,writer,producer\ttt1845838,tt4190530"
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "Explicit product IMDb work link + exact same director name within official work-director relation; name alone was not used."
+    },
+    {
+      "product_id": "B000YAA68C",
+      "imdb_id": "tt0431308",
+      "source_name": "Richard LaGravenese",
+      "external_id": "nm0481418",
+      "canonical_name": "Richard LaGravenese",
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 105076,
+        "raw_record_sha256": "4d25ce4a17e3ed7ce2ce64fbe415e8e23ed9e538c35364f5d7ab8eabe78f7c10",
+        "description_index": 6
+      },
+      "imdb_crew_evidence": {
+        "tconst": "tt0431308",
+        "directors": "nm0481418",
+        "writers": "nm0481418,nm0737216,nm1754499",
+        "source_url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+        "source_file_sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+        "record_number": 413419,
+        "raw_record_sha256": "02661a0e630faa801b12711041f7017e9a004c1289818c91e7970575d04dd2eb",
+        "raw_tsv": "tt0431308\tnm0481418\tnm0481418,nm0737216,nm1754499"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0481418",
+        "primaryName": "Richard LaGravenese",
+        "birthYear": "1959",
+        "deathYear": "\\N",
+        "primaryProfession": "writer,producer,director",
+        "knownForTitles": "tt0463998,tt1559547,tt1291580,tt0401711",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 454236,
+        "raw_record_sha256": "f77ea5f8091eb05ba1fba0a9d9ba4250ea42b08452bde465fa56fcad8dadc1dc",
+        "raw_tsv": "nm0481418\tRichard LaGravenese\t1959\t\\N\twriter,producer,director\ttt0463998,tt1559547,tt1291580,tt0401711"
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "Explicit product IMDb work link + exact same director name within official work-director relation; name alone was not used."
+    },
+    {
+      "product_id": "B000ZECQ08",
+      "imdb_id": "tt0417741",
+      "source_name": "David Yates",
+      "external_id": "nm0946734",
+      "canonical_name": "David Yates",
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 105858,
+        "raw_record_sha256": "aed7425c2544ef6dbaeb1ef3c516b7fd0ae1ed4b1f8c1df9b7a279421359a896",
+        "description_index": 10
+      },
+      "imdb_crew_evidence": {
+        "tconst": "tt0417741",
+        "directors": "nm0946734",
+        "writers": "nm0460141,nm0746830",
+        "source_url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+        "source_file_sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+        "record_number": 400199,
+        "raw_record_sha256": "8b24deab3b165d4bd4fa6448438eb25fb5cb3ae6e123dc5d9cc0b741106aa47a",
+        "raw_tsv": "tt0417741\tnm0946734\tnm0460141,nm0746830"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0946734",
+        "primaryName": "David Yates",
+        "birthYear": "1963",
+        "deathYear": "\\N",
+        "primaryProfession": "director,producer,writer",
+        "knownForTitles": "tt1201607,tt0918940,tt0373889,tt0926084",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 888881,
+        "raw_record_sha256": "7149d4e69cafae799ee05204698fbfca9d3bd8dda0ad4ce10cd4195263464610",
+        "raw_tsv": "nm0946734\tDavid Yates\t1963\t\\N\tdirector,producer,writer\ttt1201607,tt0918940,tt0373889,tt0926084"
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "Explicit product IMDb work link + exact same director name within official work-director relation; name alone was not used."
+    },
+    {
+      "product_id": "B0013N7FZ6",
+      "imdb_id": "tt0031381",
+      "source_name": "Victor Fleming",
+      "external_id": "nm0281808",
+      "canonical_name": "Victor Fleming",
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 109473,
+        "raw_record_sha256": "861c6d65732d3e22bc7b3e181cad08d008bb9408f1b4afa73896671911257239",
+        "description_index": 13
+      },
+      "imdb_crew_evidence": {
+        "tconst": "tt0031381",
+        "directors": "nm0281808",
+        "writers": "nm0593565,nm0397608,nm0308177,nm0372942,nm0842485,nm0886668",
+        "source_url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+        "source_file_sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+        "record_number": 30818,
+        "raw_record_sha256": "8c68bd290c8a3bd58d3b3b9b04f998758216473d3a599c3a0574d8e57b130ae3",
+        "raw_tsv": "tt0031381\tnm0281808\tnm0593565,nm0397608,nm0308177,nm0372942,nm0842485,nm0886668"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0281808",
+        "primaryName": "Victor Fleming",
+        "birthYear": "1889",
+        "deathYear": "1949",
+        "primaryProfession": "director,cinematographer,producer",
+        "knownForTitles": "tt0031381,tt0032138,tt0035959,tt0028691",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 266517,
+        "raw_record_sha256": "7dbbfdb103f9a16e8c29ce4c9579832e220df99bbcf8fdaf660f73c868d70241",
+        "raw_tsv": "nm0281808\tVictor Fleming\t1889\t1949\tdirector,cinematographer,producer\ttt0031381,tt0032138,tt0035959,tt0028691"
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "Explicit product IMDb work link + exact same director name within official work-director relation; name alone was not used."
+    },
+    {
+      "product_id": "B00195FU82",
+      "imdb_id": "tt0857355",
+      "source_name": "Cao Hamburger",
+      "external_id": "nm0357463",
+      "canonical_name": "Cao Hamburger",
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 113620,
+        "raw_record_sha256": "406387bebaadb58dfd288e3f2a82474ed283124c70d3b644d23d0f17672c8042",
+        "description_index": 5
+      },
+      "imdb_crew_evidence": {
+        "tconst": "tt0857355",
+        "directors": "nm0357463",
+        "writers": "nm0266045,nm1309984,nm0357463,nm1130251,nm1155957",
+        "source_url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+        "source_file_sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+        "record_number": 829635,
+        "raw_record_sha256": "1fd2a237e01346b9af943de764ceb721735d592347a7711604dbc3ac5c02c315",
+        "raw_tsv": "tt0857355\tnm0357463\tnm0266045,nm1309984,nm0357463,nm1130251,nm1155957"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0357463",
+        "primaryName": "Cao Hamburger",
+        "birthYear": "1962",
+        "deathYear": "\\N",
+        "primaryProfession": "writer,director,producer",
+        "knownForTitles": "tt0857355,tt0805401,tt2563912,tt2142055",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 337592,
+        "raw_record_sha256": "a6dd83be04536f1db8710655c5e536bff4c65fc01fe79cec78d36261f72c06d1",
+        "raw_tsv": "nm0357463\tCao Hamburger\t1962\t\\N\twriter,director,producer\ttt0857355,tt0805401,tt2563912,tt2142055"
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "Explicit product IMDb work link + exact same director name within official work-director relation; name alone was not used."
+    }
+  ],
+  "person_alias_merge_pairs": [
+    {
+      "product_id": "B000YAA68C",
+      "imdb_id": "tt0431308",
+      "source_name": "Jr. Harry Connick",
+      "external_id": "nm0001065",
+      "canonical_name": "Harry Connick Jr.",
+      "name_variant_type": "same_tokens_reordered",
+      "imdb_principal_evidence": {
+        "tconst": "tt0431308",
+        "ordering": "3",
+        "nconst": "nm0001065",
+        "category": "actor",
+        "job": "\\N",
+        "characters": "[\"Daniel\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 4758922,
+        "raw_record_sha256": "b5594f2bdafcb3c501873e609041d6021616f2b6787c395c43cca89f7952102d",
+        "raw_tsv": "tt0431308\t3\tnm0001065\tactor\t\\N\t[\"Daniel\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0001065",
+        "primaryName": "Harry Connick Jr.",
+        "birthYear": "1967",
+        "deathYear": "\\N",
+        "primaryProfession": "actor,music_department,producer",
+        "knownForTitles": "tt0119313,tt0116629,tt0129167,tt0112722",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 1065,
+        "raw_record_sha256": "b1199638e41efef1b66d11e8f92ff1c6ec5f45e5879d8facaafb088ec979d03e",
+        "raw_tsv": "nm0001065\tHarry Connick Jr.\t1967\t\\N\tactor,music_department,producer\ttt0119313,tt0116629,tt0129167,tt0112722"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 105076,
+        "raw_record_sha256": "4d25ce4a17e3ed7ce2ce64fbe415e8e23ed9e538c35364f5d7ab8eabe78f7c10",
+        "description_index": 6
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    },
+    {
+      "product_id": "B001AVCFJM",
+      "imdb_id": "tt0796366",
+      "source_name": "Zoe Saldana",
+      "external_id": "nm0757855",
+      "canonical_name": "Zoe Saldaña",
+      "name_variant_type": "diacritic_spelling_variant",
+      "imdb_principal_evidence": {
+        "tconst": "tt0796366",
+        "ordering": "8",
+        "nconst": "nm0757855",
+        "category": "actress",
+        "job": "\\N",
+        "characters": "[\"Uhura\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 9269706,
+        "raw_record_sha256": "e24c985fad6cb3f3e6aed1e2c3329e2128af75a442a2f38caf0e9476cc5b943c",
+        "raw_tsv": "tt0796366\t8\tnm0757855\tactress\t\\N\t[\"Uhura\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0757855",
+        "primaryName": "Zoe Saldaña",
+        "birthYear": "1978",
+        "deathYear": "\\N",
+        "primaryProfession": "actress,producer,writer",
+        "knownForTitles": "tt0499549,tt2015381,tt0796366,tt1757678",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 712926,
+        "raw_record_sha256": "04a29ae521ea915daa6f9189ba5d75e9012e6c8aa5da860f1bf543d5acd8ec64",
+        "raw_tsv": "nm0757855\tZoe Saldaña\t1978\t\\N\tactress,producer,writer\ttt0499549,tt2015381,tt0796366,tt1757678"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 115092,
+        "raw_record_sha256": "9bcaa890e3dcbcd880382ff1ec90399d6d70d5715e5202226cae80d739c140c7",
+        "description_index": 5
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    },
+    {
+      "product_id": "B001FB55YE",
+      "imdb_id": "tt1032755",
+      "source_name": "Thandie Newton",
+      "external_id": "nm0628601",
+      "canonical_name": "Thandiwe Newton",
+      "name_variant_type": "single_token_spelling_variant",
+      "imdb_principal_evidence": {
+        "tconst": "tt1032755",
+        "ordering": "4",
+        "nconst": "nm0628601",
+        "category": "actress",
+        "job": "\\N",
+        "characters": "[\"Stella\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 13267107,
+        "raw_record_sha256": "f94e672c977bf31f3c4f0596ba400eade90d9b11102755057ceb8118fbe1a99f",
+        "raw_tsv": "tt1032755\t4\tnm0628601\tactress\t\\N\t[\"Stella\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0628601",
+        "primaryName": "Thandiwe Newton",
+        "birthYear": "1972",
+        "deathYear": "\\N",
+        "primaryProfession": "actress,producer,soundtrack",
+        "knownForTitles": "tt0375679,tt0120755,tt0475784,tt0454921",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 591930,
+        "raw_record_sha256": "2e6042963cf067c2d4ba5b788325a5918b0b26dcf9c1d298cfd2c2a8e6ec3bdb",
+        "raw_tsv": "nm0628601\tThandiwe Newton\t1972\t\\N\tactress,producer,soundtrack\ttt0375679,tt0120755,tt0475784,tt0454921"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 119524,
+        "raw_record_sha256": "718033237ab6621129b609a4c9a57bbd540af30d9814cd3e327ce490f493548b",
+        "description_index": 6
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    },
+    {
+      "product_id": "B001MYIXAW",
+      "imdb_id": "tt1139797",
+      "source_name": "Kare Hedebrant",
+      "external_id": "nm2968765",
+      "canonical_name": "Kåre Hedebrant",
+      "name_variant_type": "diacritic_spelling_variant",
+      "imdb_principal_evidence": {
+        "tconst": "tt1139797",
+        "ordering": "1",
+        "nconst": "nm2968765",
+        "category": "actor",
+        "job": "\\N",
+        "characters": "[\"Oskar\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 18451602,
+        "raw_record_sha256": "135da6094c4b4143c5d4344d28d0220aeae158a5cef7319326ff3c4ff2d13305",
+        "raw_tsv": "tt1139797\t1\tnm2968765\tactor\t\\N\t[\"Oskar\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm2968765",
+        "primaryName": "Kåre Hedebrant",
+        "birthYear": "1995",
+        "deathYear": "\\N",
+        "primaryProfession": "actor,archive_footage",
+        "knownForTitles": "tt1139797,tt1695763,tt2180271,tt31414370",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 10019195,
+        "raw_record_sha256": "eb1381cb4895a002f5187f850def2d9a676b8035db7cce2c04c71d10be7475a0",
+        "raw_tsv": "nm2968765\tKåre Hedebrant\t1995\t\\N\tactor,archive_footage\ttt1139797,tt1695763,tt2180271,tt31414370"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 123549,
+        "raw_record_sha256": "427113d41f751c7fc6d5d8737291dd8ee52e0cacd37e74e6829926bba5fc5d78",
+        "description_index": 4
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    },
+    {
+      "product_id": "B004S801ZO",
+      "imdb_id": "tt0086242",
+      "source_name": "Yuko Kotegawa",
+      "external_id": "nm0467653",
+      "canonical_name": "Yûko Kotegawa",
+      "name_variant_type": "diacritic_spelling_variant",
+      "imdb_principal_evidence": {
+        "tconst": "tt0086242",
+        "ordering": "3",
+        "nconst": "nm0467653",
+        "category": "actress",
+        "job": "\\N",
+        "characters": "[\"Taeko Makioka\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 1209479,
+        "raw_record_sha256": "5f39af56bfa1beb674322fa4eb15fd8d1343266d368c4ae6b8b8e9f40c778d9f",
+        "raw_tsv": "tt0086242\t3\tnm0467653\tactress\t\\N\t[\"Taeko Makioka\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0467653",
+        "primaryName": "Yûko Kotegawa",
+        "birthYear": "1959",
+        "deathYear": "\\N",
+        "primaryProfession": "actress",
+        "knownForTitles": "tt0096771,tt0111170,tt0468846,tt0398521",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 441280,
+        "raw_record_sha256": "1b5f71193f67bddf81a53dd5ba3b7ad752d87d6b54bf7a0cbeb003971c6c461e",
+        "raw_tsv": "nm0467653\tYûko Kotegawa\t1959\t\\N\tactress\ttt0096771,tt0111170,tt0468846,tt0398521"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 146598,
+        "raw_record_sha256": "00ac66d70341d16a99bf3b162895cc30347a71e10a497f9482164ded7c6e958e",
+        "description_index": 3
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    },
+    {
+      "product_id": "B004S801ZO",
+      "imdb_id": "tt0086242",
+      "source_name": "Juzo Itami",
+      "external_id": "nm0411631",
+      "canonical_name": "Jūzō Itami",
+      "name_variant_type": "diacritic_spelling_variant",
+      "imdb_principal_evidence": {
+        "tconst": "tt0086242",
+        "ordering": "4",
+        "nconst": "nm0411631",
+        "category": "actor",
+        "job": "\\N",
+        "characters": "[\"Tatsuo Makioka, Tsuruko's husband\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 1209480,
+        "raw_record_sha256": "cd9468de7675db5b36253425c133ac846b421cdf7d2c254383f52c80fbf33524",
+        "raw_tsv": "tt0086242\t4\tnm0411631\tactor\t\\N\t[\"Tatsuo Makioka, Tsuruko's husband\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0411631",
+        "primaryName": "Jūzō Itami",
+        "birthYear": "1933",
+        "deathYear": "1997",
+        "primaryProfession": "actor,writer,director",
+        "knownForTitles": "tt0092048,tt0089746,tt0093502,tt0098972",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 388667,
+        "raw_record_sha256": "fb6f8ec30268bb219ae77a7a436e48e5b5213a1744a778e3791e798f990ee587",
+        "raw_tsv": "nm0411631\tJūzō Itami\t1933\t1997\tactor,writer,director\ttt0092048,tt0089746,tt0093502,tt0098972"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 146598,
+        "raw_record_sha256": "00ac66d70341d16a99bf3b162895cc30347a71e10a497f9482164ded7c6e958e",
+        "description_index": 3
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    },
+    {
+      "product_id": "B004WPYO38",
+      "imdb_id": "tt0808526",
+      "source_name": "Ciaran Hinds",
+      "external_id": "nm0001354",
+      "canonical_name": "Ciarán Hinds",
+      "name_variant_type": "diacritic_spelling_variant",
+      "imdb_principal_evidence": {
+        "tconst": "tt0808526",
+        "ordering": "8",
+        "nconst": "nm0001354",
+        "category": "actor",
+        "job": "\\N",
+        "characters": "[\"Bill\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 9406866,
+        "raw_record_sha256": "b12602d12fa7041480eba1eb296cb1e136081f90620231bed848ec3931570658",
+        "raw_tsv": "tt0808526\t8\tnm0001354\tactor\t\\N\t[\"Bill\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0001354",
+        "primaryName": "Ciarán Hinds",
+        "birthYear": "1953",
+        "deathYear": "\\N",
+        "primaryProfession": "actor,producer,soundtrack",
+        "knownForTitles": "tt12789558,tt1596365,tt1340800,tt2294629",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 1354,
+        "raw_record_sha256": "a0bab29238a9c7f54aa8e6929dc71d1d66b6f30a8d642eae86a6a8d2a705120d",
+        "raw_tsv": "nm0001354\tCiarán Hinds\t1953\t\\N\tactor,producer,soundtrack\ttt12789558,tt1596365,tt1340800,tt2294629"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 147849,
+        "raw_record_sha256": "7050ccacc583fadca5c654e6a0f4c68dabddf54b8dc8e36f5c0aa8038a84d20c",
+        "description_index": 5
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    },
+    {
+      "product_id": "B0055CP9BI",
+      "imdb_id": "tt1425257",
+      "source_name": "Zhou Xun",
+      "external_id": "nm0955782",
+      "canonical_name": "Xun Zhou",
+      "name_variant_type": "same_tokens_reordered",
+      "imdb_principal_evidence": {
+        "tconst": "tt1425257",
+        "ordering": "3",
+        "nconst": "nm0955782",
+        "category": "actress",
+        "job": "\\N",
+        "characters": "[\"Yuan Ying\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 29838373,
+        "raw_record_sha256": "2670134955867301699f1035cd6b8b32fe9915177ebcc23b1d164e2d72332d3c",
+        "raw_tsv": "tt1425257\t3\tnm0955782\tactress\t\\N\t[\"Yuan Ying\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0955782",
+        "primaryName": "Xun Zhou",
+        "birthYear": "1974",
+        "deathYear": "\\N",
+        "primaryProfession": "actress,producer,music_department",
+        "knownForTitles": "tt1299370,tt0465676,tt1371111,tt0454914",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 897223,
+        "raw_record_sha256": "5e2e10d3aa784e22630cabfda2959058a794a6289477a159eb933d91f5ee7511",
+        "raw_tsv": "nm0955782\tXun Zhou\t1974\t\\N\tactress,producer,music_department\ttt1299370,tt0465676,tt1371111,tt0454914"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 150079,
+        "raw_record_sha256": "9e1e23c1c72ff0bc501782fd8ca8b9a1f3086d5ea3f3be16fc06e47314da1dce",
+        "description_index": 3
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    },
+    {
+      "product_id": "B005LS4MW8",
+      "imdb_id": "tt1954498",
+      "source_name": "Carl Payne",
+      "external_id": "nm0668241",
+      "canonical_name": "Carl Anthony Payne II",
+      "name_variant_type": "canonical_name_adds_qualifier_tokens",
+      "imdb_principal_evidence": {
+        "tconst": "tt1954498",
+        "ordering": "4",
+        "nconst": "nm0668241",
+        "category": "actor",
+        "job": "\\N",
+        "characters": "[\"Doug\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 42608517,
+        "raw_record_sha256": "5f7ed99ff61bc4d1b62e0acacda8644f0592f5f6e76c41f156b843a67c7aa759",
+        "raw_tsv": "tt1954498\t4\tnm0668241\tactor\t\\N\t[\"Doug\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0668241",
+        "primaryName": "Carl Anthony Payne II",
+        "birthYear": "1969",
+        "deathYear": "\\N",
+        "primaryProfession": "actor,producer,director",
+        "knownForTitles": "tt0103488,tt0366082,tt0790712,tt1104835",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 629106,
+        "raw_record_sha256": "56d305db2ff8fb25dc8a4fc62ddafc9bbf83aeee32c893e01808273902d380a4",
+        "raw_tsv": "nm0668241\tCarl Anthony Payne II\t1969\t\\N\tactor,producer,director\ttt0103488,tt0366082,tt0790712,tt1104835"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 153549,
+        "raw_record_sha256": "2d0e808e2fad3676e18f36cff6eb59ad882a841cc321a0e2eb960bbb3ff8666d",
+        "description_index": 2
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    },
+    {
+      "product_id": "B006ML50YC",
+      "imdb_id": "tt0053106",
+      "source_name": "Tatyana Samojlova",
+      "external_id": "nm0759967",
+      "canonical_name": "Tatyana Samoylova",
+      "name_variant_type": "single_token_spelling_variant",
+      "imdb_principal_evidence": {
+        "tconst": "tt0053106",
+        "ordering": "2",
+        "nconst": "nm0759967",
+        "category": "actress",
+        "job": "\\N",
+        "characters": "[\"Tanya\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 692836,
+        "raw_record_sha256": "4a7383e84f510c099d19273e4774b656c8231cbf7c692d0601f28a8c590497f6",
+        "raw_tsv": "tt0053106\t2\tnm0759967\tactress\t\\N\t[\"Tanya\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0759967",
+        "primaryName": "Tatyana Samoylova",
+        "birthYear": "1934",
+        "deathYear": "2014",
+        "primaryProfession": "actress,archive_footage",
+        "knownForTitles": "tt0050634,tt0061359,tt0072740,tt0053106",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 714916,
+        "raw_record_sha256": "cc2733e218ad5074083802826000e342df9f7f8f98fac24bdf97cb28f6279c6b",
+        "raw_tsv": "nm0759967\tTatyana Samoylova\t1934\t2014\tactress,archive_footage\ttt0050634,tt0061359,tt0072740,tt0053106"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 157482,
+        "raw_record_sha256": "dcd9dbce0dd75381009982ec050937461d1a7683fc37727dfdf48c074a04ac25",
+        "description_index": 2
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    },
+    {
+      "product_id": "B006ML50YC",
+      "imdb_id": "tt0053106",
+      "source_name": "Vasili Livanov",
+      "external_id": "nm0515106",
+      "canonical_name": "Vasiliy Livanov",
+      "name_variant_type": "single_token_spelling_variant",
+      "imdb_principal_evidence": {
+        "tconst": "tt0053106",
+        "ordering": "3",
+        "nconst": "nm0515106",
+        "category": "actor",
+        "job": "\\N",
+        "characters": "[\"Andrey\"]",
+        "source_url": "https://datasets.imdbws.com/title.principals.tsv.gz",
+        "source_file_sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+        "record_number": 692837,
+        "raw_record_sha256": "777829d0997af364a0f57cb38bab4b681f7b5b1470240c7a766623498c28a6b4",
+        "raw_tsv": "tt0053106\t3\tnm0515106\tactor\t\\N\t[\"Andrey\"]"
+      },
+      "imdb_person_evidence": {
+        "nconst": "nm0515106",
+        "primaryName": "Vasiliy Livanov",
+        "birthYear": "1935",
+        "deathYear": "\\N",
+        "primaryProfession": "actor,writer,director",
+        "knownForTitles": "tt0116125,tt0053106,tt0073933,tt14197756",
+        "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "record_number": 485721,
+        "raw_record_sha256": "f104c8a0236a5dae35849b9e71f35dd662e5cd675aade64175eb9a05466f24a9",
+        "raw_tsv": "nm0515106\tVasiliy Livanov\t1935\t\\N\tactor,writer,director\ttt0116125,tt0053106,tt0073933,tt14197756"
+      },
+      "ucsd_evidence": {
+        "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+        "source_file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "record_number": 157482,
+        "raw_record_sha256": "dcd9dbce0dd75381009982ec050937461d1a7683fc37727dfdf48c074a04ac25",
+        "description_index": 2
+      },
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "reason": "The UCSD product record explicitly names this actor for the linked work; IMDb title.principals independently credits the same nconst as actor/actress for this tconst, and the source/canonical names meet the recorded conservative name-shape rule."
+    }
+  ],
+  "person_same_name_distinct_records": [
+    {
+      "pair_id": "person_a273029e68225d6245e8",
+      "left": {
+        "name": "A. Edward Sutherland",
+        "external_id": "nm0840042",
+        "source_evidence": {
+          "nconst": "nm0840042",
+          "primaryName": "A. Edward Sutherland",
+          "birthYear": "1895",
+          "deathYear": "1973",
+          "primaryProfession": "director,producer,actor",
+          "knownForTitles": "tt0023485,tt0020718,tt0034232,tt0021334",
+          "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+          "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+          "record_number": 789559,
+          "raw_record_sha256": "a49177ab525a7dcf44bbd39235d182204c20825288df147925d6edae5dadb157",
+          "raw_tsv": "nm0840042\tA. Edward Sutherland\t1895\t1973\tdirector,producer,actor\ttt0023485,tt0020718,tt0034232,tt0021334"
+        }
+      },
+      "right": {
+        "name": "A. Edward Sutherland",
+        "external_id": "nm17937857",
+        "source_evidence": {
+          "nconst": "nm17937857",
+          "primaryName": "A. Edward Sutherland",
+          "birthYear": "\\N",
+          "deathYear": "\\N",
+          "primaryProfession": "director",
+          "knownForTitles": "tt35721944",
+          "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+          "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+          "record_number": 8101517,
+          "raw_record_sha256": "fca37fd6e094762470c5d4d07224b4e6c251ac5f73b7bca89e3e9586ea86275b",
+          "raw_tsv": "nm17937857\tA. Edward Sutherland\t\\N\t\\N\tdirector\ttt35721944"
+        }
+      },
+      "sampling_stratum": "same_name_distinct_official_person_ids",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "different_person_records",
+      "reason": "Distinct official nconst records; requires human review for potential upstream IMDb duplicates, never merged by name."
+    },
+    {
+      "pair_id": "person_3b3b888a6711fe732f00",
+      "left": {
+        "name": "A.Hassan Keivan",
+        "external_id": "nm10039649",
+        "source_evidence": {
+          "nconst": "nm10039649",
+          "primaryName": "A.Hassan Keivan",
+          "birthYear": "\\N",
+          "deathYear": "\\N",
+          "primaryProfession": "director,writer,editor",
+          "knownForTitles": "tt15444310,tt16240222,tt8824518",
+          "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+          "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+          "record_number": 956003,
+          "raw_record_sha256": "0048d894df798109d6afd7c27a1dc36dc25c64c8ecb4ca73d1722233fab896ec",
+          "raw_tsv": "nm10039649\tA.Hassan Keivan\t\\N\t\\N\tdirector,writer,editor\ttt15444310,tt16240222,tt8824518"
+        }
+      },
+      "right": {
+        "name": "A. Hassan Keivan",
+        "external_id": "nm7685779",
+        "source_evidence": {
+          "nconst": "nm7685779",
+          "primaryName": "A. Hassan Keivan",
+          "birthYear": "\\N",
+          "deathYear": "\\N",
+          "primaryProfession": "director,writer,editor",
+          "knownForTitles": "tt6649532",
+          "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+          "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+          "record_number": 13910289,
+          "raw_record_sha256": "a0d89984207ce03b05fe071c297586da8fec2341e5ecc7007ab06bd6f47cd61f",
+          "raw_tsv": "nm7685779\tA. Hassan Keivan\t\\N\t\\N\tdirector,writer,editor\ttt6649532"
+        }
+      },
+      "sampling_stratum": "same_name_distinct_official_person_ids",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "different_person_records",
+      "reason": "Distinct official nconst records; requires human review for potential upstream IMDb duplicates, never merged by name."
+    },
+    {
+      "pair_id": "person_55880cb29170f5222fbb",
+      "left": {
+        "name": "A. Veerappan",
+        "external_id": "nm0891746",
+        "source_evidence": {
+          "nconst": "nm0891746",
+          "primaryName": "A. Veerappan",
+          "birthYear": "1933",
+          "deathYear": "2005",
+          "primaryProfession": "producer,director,actor",
+          "knownForTitles": "tt0069534,tt0148575,tt0318604,tt0443835",
+          "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+          "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+          "record_number": 837737,
+          "raw_record_sha256": "08c67137ad60da565d9a490ff0797aed4fc8ec42be597419d5528d8e9344780a",
+          "raw_tsv": "nm0891746\tA. Veerappan\t1933\t2005\tproducer,director,actor\ttt0069534,tt0148575,tt0318604,tt0443835"
+        }
+      },
+      "right": {
+        "name": "A. Veerappan",
+        "external_id": "nm10716248",
+        "source_evidence": {
+          "nconst": "nm10716248",
+          "primaryName": "A. Veerappan",
+          "birthYear": "\\N",
+          "deathYear": "\\N",
+          "primaryProfession": "director",
+          "knownForTitles": "tt2720480",
+          "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+          "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+          "record_number": 1582393,
+          "raw_record_sha256": "53c9fe2da64cee814e7fcec03192d526691062aed79569c7e148d129663edc8e",
+          "raw_tsv": "nm10716248\tA. Veerappan\t\\N\t\\N\tdirector\ttt2720480"
+        }
+      },
+      "sampling_stratum": "same_name_distinct_official_person_ids",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "different_person_records",
+      "reason": "Distinct official nconst records; requires human review for potential upstream IMDb duplicates, never merged by name."
+    },
+    {
+      "pair_id": "person_7ff2f6f3a3d5da473577",
+      "left": {
+        "name": "Aadish Keluskar",
+        "external_id": "nm10121744",
+        "source_evidence": {
+          "nconst": "nm10121744",
+          "primaryName": "Aadish Keluskar",
+          "birthYear": "\\N",
+          "deathYear": "\\N",
+          "primaryProfession": "writer,director",
+          "knownForTitles": "tt8998738,tt4054936,tt28289030,tt35090661",
+          "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+          "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+          "record_number": 1032846,
+          "raw_record_sha256": "b6f4a9e9d0ffe14a9f52491718d70947f794af80c39f583d0a7fbd1e79ae5ce2",
+          "raw_tsv": "nm10121744\tAadish Keluskar\t\\N\t\\N\twriter,director\ttt8998738,tt4054936,tt28289030,tt35090661"
+        }
+      },
+      "right": {
+        "name": "Aadish Keluskar",
+        "external_id": "nm6362233",
+        "source_evidence": {
+          "nconst": "nm6362233",
+          "primaryName": "Aadish Keluskar",
+          "birthYear": "\\N",
+          "deathYear": "\\N",
+          "primaryProfession": "director,editor,actor",
+          "knownForTitles": "tt3600732,tt4054936,tt35090661,tt34959069",
+          "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+          "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+          "record_number": 12910516,
+          "raw_record_sha256": "41d0ccf20506f839c841a9b413ff83075b23753719aefcd0ba05fd6ade5c9c0c",
+          "raw_tsv": "nm6362233\tAadish Keluskar\t\\N\t\\N\tdirector,editor,actor\ttt3600732,tt4054936,tt35090661,tt34959069"
+        }
+      },
+      "sampling_stratum": "same_name_distinct_official_person_ids",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "different_person_records",
+      "reason": "Distinct official nconst records; requires human review for potential upstream IMDb duplicates, never merged by name."
+    },
+    {
+      "pair_id": "person_bec98e793d00b2f9da5c",
+      "left": {
+        "name": "Aaron Black",
+        "external_id": "nm10061694",
+        "source_evidence": {
+          "nconst": "nm10061694",
+          "primaryName": "Aaron Black",
+          "birthYear": "\\N",
+          "deathYear": "\\N",
+          "primaryProfession": "producer,director,assistant_director",
+          "knownForTitles": "tt9826630,tt12895194,tt5226928,tt27837209",
+          "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+          "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+          "record_number": 976749,
+          "raw_record_sha256": "3c4784112209ffad921d9c211c58e6aaf54d7165de2d148e5e92ac259e108062",
+          "raw_tsv": "nm10061694\tAaron Black\t\\N\t\\N\tproducer,director,assistant_director\ttt9826630,tt12895194,tt5226928,tt27837209"
+        }
+      },
+      "right": {
+        "name": "Aaron Black",
+        "external_id": "nm2050545",
+        "source_evidence": {
+          "nconst": "nm2050545",
+          "primaryName": "Aaron Black",
+          "birthYear": "\\N",
+          "deathYear": "\\N",
+          "primaryProfession": "director,cinematographer,camera_department",
+          "knownForTitles": "tt0481989",
+          "source_url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+          "source_file_sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+          "record_number": 9216259,
+          "raw_record_sha256": "9fbbc6fb5e62c33a4af55624940315b09ed3ad2932646ea59c07ad9dbd407913",
+          "raw_tsv": "nm2050545\tAaron Black\t\\N\t\\N\tdirector,cinematographer,camera_department\ttt0481989"
+        }
+      },
+      "sampling_stratum": "same_name_distinct_official_person_ids",
+      "verification_origin": "agent_verified",
+      "human_annotation": false,
+      "expected_identity": "different_person_records",
+      "reason": "Distinct official nconst records; requires human review for potential upstream IMDb duplicates, never merged by name."
+    }
+  ],
+  "limitations": [
+    "This explicit-link evidence channel establishes 1 real movie cross-ASIN merge pair. Additional catalog-channel edition pairs and the combined requirement status are reported separately in reports/catalog_evidence and reports/review/assignment_review.json.",
+    "Cross-source work examples are not presented as cross-version examples.",
+    "Cast alias alignments require a unique same-work IMDb actor/actress nconst; fuzzy name candidates without that role/work link remain unresolved.",
+    "The queues are automatically assembled, unlabelled and require human independent annotation; no Precision/Recall/F1 is claimed."
+  ]
+}

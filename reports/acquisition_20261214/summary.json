@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-14T05:42:22.408168+00:00",
+  "inventory_products": 253059,
+  "baseline_manifest": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\acquisition\\all_products.csv",
+  "baseline_manifest_sha256": "b5c9c16392cc85e85106cf7f2f313003bc98daad5f08926a814af491afdecc7c",
+  "baseline_status_distribution": {
+    "blocked": 11,
+    "parse_failed": 90,
+    "not_collected": 252947,
+    "not_found": 11
+  },
+  "output_manifest": "D:\\数据存储与管理\\reports\\acquisition_20261214\\all_products.csv",
+  "output_manifest_sha256": "c6268e204914b5f16d9f213c10b867dd2fdbe73dc9eb9946f6581098e9bad453",
+  "status_distribution": {
+    "blocked": 12,
+    "parse_failed": 90,
+    "not_collected": 252946,
+    "not_found": 11
+  },
+  "updated_product_ids": [
+    "000504846X"
+  ],
+  "new_product_requests": 1,
+  "new_product_responses": 1,
+  "probe_evidence": "D:\\数据存储与管理\\reports\\scrapling_20261214\\summary.json",
+  "probe_evidence_sha256": "ec0f1dbe50676df2d680c9ad2f3a6d3e4ce93fa60dc2c9aa49e345528a330e6a",
+  "new_response_snapshot": "D:\\数据存储与管理\\reports\\scrapling_20261214\\product_response.html",
+  "new_response_sha256": "c19123cfe9995361d705c62d1462267309d415fd15faf0aca4b2a1e3c592e087",
+  "scope": "A derived inventory with one actual 2026-12-14 response. Unrequested records remain not_collected."
+}

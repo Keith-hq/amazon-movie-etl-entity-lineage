@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-11-07T09:59:37.548977+00:00",
+  "db": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+  "inventory_products": 253059,
+  "all_inventory_accounted_for": true,
+  "missing_failure_reasons": 0,
+  "status_distribution": {
+    "blocked": 11,
+    "not_collected": 252947,
+    "not_found": 11,
+    "parse_failed": 90
+  },
+  "deferred_products": 252947,
+  "requested_products_this_run": 3,
+  "domain_stop_reason": "domain_circuit_open_after_three_unusable_products",
+  "per_product_manifest": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\acquisition\\all_products.csv",
+  "per_product_manifest_sha256": "b5c9c16392cc85e85106cf7f2f313003bc98daad5f08926a814af491afdecc7c",
+  "evidence": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\acquisition\\run_evidence.json",
+  "evidence_sha256": "12e40130e06596982a6ba63308f7dff5163d6ea05404e18be74c1b72014f7e2c",
+  "all_product_pages_requested": false,
+  "scope": "Full inventory disposition, bounded real HTTP acquisition; deferred rows are not HTTP attempts."
+}

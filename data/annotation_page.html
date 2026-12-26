@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>电影与人物 AI 初评 · 人工审核</title>
+<style>
+body{font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;margin:24px auto;padding:0 22px;max-width:1200px;color:#172334;background:#f5f7fa}h1{font-size:27px}button,select,input,textarea{font:inherit;padding:8px;border:1px solid #b6c1ce;border-radius:5px}button{background:#fff;cursor:pointer}button.primary{background:#174c8c;color:white}label{display:block;margin:12px 0}textarea{box-sizing:border-box;width:100%;min-height:100px}.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card,fieldset{background:white;border:1px solid #d1d8e0;border-radius:8px;padding:18px;margin:16px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 Consolas,monospace}#status{padding:10px;font-weight:bold}a{color:#174c8c;overflow-wrap:anywhere}.note{color:#43546b}#evidenceLinks a{display:block}.hint{background:#fff8e1;border:1px solid #e3c98a;border-radius:6px;padding:12px;margin:12px 0;white-space:pre-wrap;font:13px/1.6 Consolas,monospace}@media(max-width:700px){.cards{grid-template-columns:1fr}}
+</style>
+<h1>电影与人物 AI 初评 · 人工审核</h1>
+<p id="batchApproval" class="card" hidden></p>
+<p>请你亲自核对来源后判断是否同一实体。电影判断创作作品身份，保留版本差异；人物判断现实中的同一个人，姓名相同不足以确认。不同外部编号也可能来自上游重复条目，需要结合生卒年、职业和作品核实。不要把程序的候选判断直接当作真值。</p>
+<p class="note">电影和人物各需至少 100 对经你审核的明确结论，分别包含正例与负例。AI 已提供初评、证据与疑点；你可以采纳或修改，并逐对确认。存疑项保持未确认。便利抽样不能代表全量准确率；已用于开发的版本、别名实例另列，不进入独立评价指标。</p>
+<div class="toolbar"><label>评价对象 <select id="kind"><option value="movie">电影作品</option><option value="person">人物</option></select></label><label>候选 <select id="pair"></select></label><button id="prev">上一对</button><button id="next">下一对</button></div>
+<label>查看范围 <select id="filter"><option value="ready">有明确 AI 建议的评价候选</option><option value="uncertain">AI 存疑的评价候选</option><option value="examples">跨版本／别名实例（指标外）</option><option value="all">全部候选与实例</option></select></label>
+<div id="progress"></div><div id="identity"></div>
+<section id="aiPanel" class="card"><h2>AI 初评记录</h2><p id="aiVerdict"></p><p id="aiReason"></p><details><summary>逐对证据与定位</summary><pre id="aiProof"></pre></details><button id="adoptAi">采纳本对 AI 建议并填写审核表</button><p class="note">采纳只填写表单。核对后勾选确认并保存，才会生成你的审核记录。</p></section>
+<details><summary>旧程序建议（仅供对照）</summary><pre id="hint" class="hint"></pre></details>
+<div class="cards"><section class="card"><h2>左侧候选</h2><p id="leftSummary"></p><details><summary>查看完整来源记录</summary><pre id="left"></pre></details></section><section class="card"><h2>右侧候选</h2><p id="rightSummary"></p><details><summary>查看完整来源记录</summary><pre id="right"></pre></details></section></div>
+<details class="card"><summary>打开候选中的来源链接</summary><div id="evidenceLinks"></div><p class="note">源文件链接可能下载大文件。可使用候选中的文件哈希、记录号和原始数据行，在本地源文件或证据快照中复核。只有外部 ID 一致仍需核对该 ID 是否确实属于对应商品或人物。</p></details>
+<fieldset><legend>你的审核结论</legend>
+<label>标注人 <input id="annotator" placeholder="姓名或固定标识"></label>
+<label>判断 <select id="label"><option value="">待确认／尚未标注</option><option value="true">是同一实体</option><option value="false">不是同一实体</option></select></label>
+<label>证据与理由 <textarea id="evidence" placeholder="记录实际核对的 URL、记录号、身份依据及结论。若两人复核有分歧，记录分歧和解决过程。"></textarea></label>
+<label><input id="confirmed" type="checkbox"> 我已逐对核对本页来源证据，确认以上结论；若修改 AI 建议，已补充原因。</label>
+<button id="save" class="primary">保存本对人工标注</button><button id="clear">清除本对标注</button><div id="status" role="status" aria-live="polite"></div>
+</fieldset>
+<div class="toolbar"><button id="export" class="primary">导出当前对象的 JSONL</button><label>载入先前导出的进度 <input id="import" type="file" accept=".jsonl,.json"></label></div>
+<p>浏览器保存仅作临时进度，请每次结束前导出备份。把导出的 <code>movie_pairs.jsonl</code> 和 <code>person_pairs.jsonl</code> 保存至本页面所在的 <code>evaluation</code> 文件夹，再从项目根目录执行：</p>
+<pre>.\.venv\Scripts\python.exe -m amazon_etl evaluate --input evaluation/movie_pairs.jsonl --entity-type movie
+.\.venv\Scripts\python.exe -m amazon_etl evaluate --input evaluation/person_pairs.jsonl --entity-type person</pre>
+<p class="note">导出不会自动写入项目或替换本地文件。未完成标注、缺少正负例或不足 100 对时，正式评价命令会拒绝计算。请保存原始候选，单独交付你的人工文件。</p>
+<script id="candidates" type="application/json">__CANDIDATE_DATA__</script>
+<script>
+'use strict';
+const payload=JSON.parse(document.getElementById('candidates').textContent);
+const queues=payload.queues||payload;
+const hints=payload.hints||{movie:{},person:{}};
+const $=id=>document.getElementById(id);let position=0,labels={movie:{},person:{}};
+const storageKey='amazon-etl-human-labels-v1:'+Object.values(queues).flat().map(r=>r.pair_id).join('|');
+function message(text){$('status').textContent=text;}
+try{const stored=JSON.parse(localStorage.getItem(storageKey)||'null');if(stored&&stored.movie&&stored.person)labels=stored;}catch(e){message('浏览器进度不可用，请使用导出和载入功能备份。');}
+if(payload.approved_batch){const a=payload.approved_batch,n=$('batchApproval');n.hidden=false;n.textContent=`正式批量确认已完成：电影 ${a.movie} 对、人物 ${a.person} 对。无需重复审核。下方进度仅表示此浏览器临时记录；需要查看已确认标签时，可下载并载入正式 JSONL。 `;for(const [file,title] of [['movie_pairs.jsonl','电影正式记录'],['person_pairs.jsonl','人物正式记录']]){const link=document.createElement('a');link.href=file;link.download=file;link.textContent=title;n.append(link,document.createTextNode(' '));}}
+const kind=()=>$('kind').value;
+const current=()=>queues[kind()][position];
+function visibleIndices(){return queues[kind()].flatMap((row,i)=>{const example=row.evaluation_role==='development_example',decided=typeof row.ai_review?.proposed_label==='boolean',f=$('filter').value;return f==='all'||f==='examples'&&example||!example&&(f==='ready'&&(decided||!row.ai_review)||f==='uncertain'&&!decided)?[i]:[];});}
+function persist(){try{localStorage.setItem(storageKey,JSON.stringify(labels));}catch(e){message('浏览器未能保存进度，请立即导出备份。');}}
+function collectLinks(value,links){if(typeof value==='string'&&/^https?:\/\//.test(value)){try{const u=new URL(value);links.add(u.href);}catch(e){}}else if(value&&typeof value==='object')Object.values(value).forEach(v=>collectLinks(v,links));}
+function render(){
+ const rows=queues[kind()];let indices=visibleIndices();if(!indices.length){$('filter').value='all';indices=visibleIndices();}if(!indices.includes(position))position=indices[0];const row=current(),annotation=labels[kind()][row.pair_id];
+ $('pair').replaceChildren(...indices.map((i,j)=>{const r=rows[i],o=document.createElement('option');o.value=i;o.textContent=`${j+1} / ${indices.length} ${r.left.title||r.left.name||r.pair_id} ${labels[kind()][r.pair_id]?'✓':''}`;return o;}));$('pair').value=position;
+ $('left').textContent=JSON.stringify(row.left,null,2);$('right').textContent=JSON.stringify(row.right,null,2);
+ for(const side of ['left','right']){const value=row[side];$(side+'Summary').textContent=[value.title||value.name||'名称未提供',value.release_year?'年份：'+value.release_year:'',value.imdb_id?'作品编号：'+value.imdb_id:'',value.external_id?'人物编号：'+value.external_id:'',value.product_id?'商品 ASIN：'+value.product_id:''].filter(Boolean).join('；');}
+ $('identity').textContent=`样本 ${row.pair_id}；抽样层：${row.sampling_stratum||'未记录'}${row.evaluation_role==='development_example'?'；已有开发实例：不计入独立评价指标':''}`;
+ const ai=row.ai_review;$('aiPanel').hidden=!ai;
+ if(ai){$('aiVerdict').textContent=`建议：${ai.proposed_label===true?'是同一实体':ai.proposed_label===false?'不是同一实体':'暂无法判断'}；证据强度：${{high:'较强',medium:'中等，需核实',insufficient:'不足'}[ai.confidence]||ai.confidence}；初评者：${ai.reviewer}。`;$('aiReason').textContent=ai.reason;$('aiProof').textContent=JSON.stringify(ai.evidence,null,2);$('adoptAi').disabled=typeof ai.proposed_label!=='boolean';}
+ const hint=hints[kind()]&&hints[kind()][row.pair_id];
+ $('hint').textContent=hint
+   ?`程序建议：${hint.label===true?'是同一实体':hint.label===false?'不是同一实体':'无法判定（建议保持待确认）'}；依据 ${hint.basis}；规则自身判断 ${hint.rule_decision}。\n理由：${hint.reason}\n需人工核对：${hint.reviewer_must_check}\n左侧定位：${hint.left_locator}\n右侧定位：${hint.right_locator}\n\n这只是提示，保存前必须由你本人核对来源。`
+   :'本对没有程序建议，请完全依据来源证据判断。';
+ $('label').value=annotation?String(annotation.label):'';$('evidence').value=annotation?.evidence||'';if(annotation)$('annotator').value=annotation.annotator;$('confirmed').checked=false;
+ const eligible=rows.filter(r=>r.evaluation_role!=='development_example'),done=eligible.filter(r=>labels[kind()][r.pair_id]),positive=done.filter(r=>labels[kind()][r.pair_id].label).length;
+ $('progress').textContent=`评价候选 ${eligible.length} 对；你已审核 ${done.length} 对（正例 ${positive}，负例 ${done.length-positive}），目标至少 100 对且含正负例。另有 ${rows.length-eligible.length} 对开发实例。`;
+ const links=new Set;collectLinks(row.left,links);collectLinks(row.right,links);$('evidenceLinks').replaceChildren(...[...links].map(url=>{const a=document.createElement('a');a.href=url;a.textContent=url;a.target='_blank';a.rel='noopener noreferrer';return a;}));for(const item of row.ai_review?.evidence?.reread_product_records||[]){if(/^evaluation\/ai_review\/[A-Z0-9]+\.source\.json$/.test(item.local_snapshot)){const a=document.createElement('a');a.href=item.local_snapshot.replace(/^evaluation\//,'');a.textContent=`本地商品原始记录：${item.product_id}（第 ${item.record_number} 行）`;a.target='_blank';a.rel='noopener noreferrer';$('evidenceLinks').append(a);}}
+ $('prev').disabled=position===indices[0];$('next').disabled=position===indices[indices.length-1];
+}
+$('adoptAi').onclick=()=>{const row=current(),ai=row.ai_review;if(typeof ai?.proposed_label!=='boolean')return;$('label').value=String(ai.proposed_label);$('evidence').value=`AI 初评依据（经本人核对后方可保存）：${ai.reason}\n左侧定位：${JSON.stringify(ai.evidence.left_locator)}\n右侧定位：${JSON.stringify(ai.evidence.right_locator)}`;$('confirmed').checked=false;message('已填写本对建议。请核对证据，必要时修改，再勾选确认并保存。');};
+$('save').onclick=()=>{const row=current(),author=$('annotator').value.trim(),reason=$('evidence').value.trim(),value=$('label').value;if(!author||!reason||value===''){message('请填写标注人、明确判断及实际核对证据；存疑项保持未标注。');return;}if(!$('confirmed').checked){message('请先逐对核对来源证据并勾选确认。');return;}labels[kind()][row.pair_id]={annotation_origin:'human',annotation_method:'manual_evidence_review',human_review_confirmed:true,review_workflow:row.ai_review?'ai_assisted_human_review':'manual_evidence_review',ai_reviewed_at:row.ai_review?.reviewed_at||null,ai_agreement:typeof row.ai_review?.proposed_label==='boolean'?(value==='true')===row.ai_review.proposed_label:null,annotator:author,annotated_at:new Date().toISOString(),evidence:reason,label:value==='true',review_status:'human_annotated'};persist();render();message('本对已保存。请定期导出备份。');};
+$('clear').onclick=()=>{delete labels[kind()][current().pair_id];persist();render();message('已恢复为未标注。');};
+function move(index){position=index;render();message('切换后只保留已点击保存的标注。');}
+$('kind').onchange=()=>move(0);$('filter').onchange=()=>move(0);$('pair').onchange=()=>move(Number($('pair').value));$('prev').onclick=()=>{const indices=visibleIndices();move(indices[Math.max(0,indices.indexOf(position)-1)]);};$('next').onclick=()=>{const indices=visibleIndices();move(indices[Math.min(indices.length-1,indices.indexOf(position)+1)]);};
+$('export').onclick=()=>{const data=queues[kind()].map(row=>({...row,...(labels[kind()][row.pair_id]||{})})).map(row=>JSON.stringify(row)).join('\n')+'\n';const url=URL.createObjectURL(new Blob([data],{type:'application/x-ndjson;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=kind()+'_pairs.jsonl';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);message('已发起下载。请确认文件保存至 evaluation 文件夹，并保留备份。');};
+$('import').onchange=async()=>{try{const file=$('import').files[0];if(!file)return;const incoming=(await file.text()).replace(/^\uFEFF/,'').split(/\r?\n/).filter(x=>x.trim()).map(x=>JSON.parse(x));const map=new Map(queues[kind()].map(r=>[r.pair_id,r])),seen=new Set,updates={};for(const row of incoming){const original=map.get(row.pair_id);if(!original||seen.has(row.pair_id)||JSON.stringify(row.left)!==JSON.stringify(original.left)||JSON.stringify(row.right)!==JSON.stringify(original.right)||row.split!=='evaluation')throw Error('候选身份或证据改变、重复或对象不符');seen.add(row.pair_id);if(row.label===null)continue;if(row.annotation_origin!=='human'||row.annotation_method!=='manual_evidence_review'||row.human_review_confirmed!==true||typeof row.label!=='boolean'||!row.annotator?.trim()||!row.evidence?.trim()||!row.annotated_at||!/(Z|[+-]\d{2}:\d{2})$/.test(row.annotated_at)||Number.isNaN(Date.parse(row.annotated_at)))throw Error('人工标签格式不完整');updates[row.pair_id]={annotation_origin:'human',annotation_method:'manual_evidence_review',human_review_confirmed:true,review_workflow:original.ai_review?'ai_assisted_human_review':row.review_workflow||'manual_evidence_review',ai_reviewed_at:original.ai_review?.reviewed_at||null,ai_agreement:typeof original.ai_review?.proposed_label==='boolean'?row.label===original.ai_review.proposed_label:null,label:row.label,annotator:row.annotator,annotated_at:row.annotated_at,evidence:row.evidence,review_status:'human_annotated'};for(const key of ['human_approval_id','human_approval_statement','review_confirmation_mode','annotation_entry_method','annotation_time_basis'])if(Object.hasOwn(row,key))updates[row.pair_id][key]=row[key];}Object.assign(labels[kind()],updates);persist();render();message(`已载入 ${Object.keys(updates).length} 对人工标注。`);}catch(e){message('未载入：'+e.message);}finally{$('import').value='';}};
+render();
+</script></html>

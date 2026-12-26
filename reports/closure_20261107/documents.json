@@ -1,0 +1,24 @@
+{
+  "version": "V1.4.0",
+  "outputs": [
+    {
+      "path": "D:\\数据存储与管理\\docs\\项目技术文档_V1.4.0.docx",
+      "sha256": "9d6e5906ea624ae4636960639083ac8e7cb8fb67c13079bb6f157e497106591e",
+      "paragraphs": 552,
+      "tables": 21
+    },
+    {
+      "path": "D:\\数据存储与管理\\docs\\Amazon电影评论ETL项目报告_V1.4.0.docx",
+      "sha256": "346f999e4ef1e480aec0884c0465b25bfd6d9a5ecd2bcb6a74513dbf16a8e0b5",
+      "paragraphs": 127,
+      "tables": 16
+    }
+  ],
+  "visual_qa": "passed",
+  "visual_qa_manifest": "D:\\数据存储与管理\\reports\\closure_20261107\\word_visual_qa.json",
+  "renderer": "Microsoft Word native Enhanced Metafile pages",
+  "page_counts": {
+    "D:\\数据存储与管理\\docs\\项目技术文档_V1.4.0.docx": 60,
+    "D:\\数据存储与管理\\docs\\Amazon电影评论ETL项目报告_V1.4.0.docx": 26
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "cast": [
+    {
+      "external_id": "nm9100002",
+      "name": "Performer 2"
+    }
+  ],
+  "classification": "movie",
+  "directors": [
+    {
+      "external_id": "nm9000002",
+      "name": "Director 2"
+    }
+  ],
+  "edition": {
+    "format": "Blu-ray",
+    "product_release_date": "2022-01-01"
+  },
+  "genres": [
+    "Drama"
+  ],
+  "imdb_id": "tt9000002",
+  "notice": "SYNTHETIC TEST ONLY; not crawled data or human evaluation",
+  "product_id": "SYNM00002B",
+  "synthetic": true,
+  "title": "Synthetic Work 2",
+  "year": 2002
+}

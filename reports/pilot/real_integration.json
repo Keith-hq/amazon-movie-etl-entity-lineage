@@ -1,0 +1,102 @@
+{
+  "sample_only": true,
+  "not_full_corpus": true,
+  "scope": "Full UCSD and IMDb source files scanned; matched against the first 1000 review records / 16 pilot ASINs only. IMDb title matches remain manual-review candidates, never confirmed entity links.",
+  "python_executable": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\.venv\\Scripts\\python.exe",
+  "elapsed_seconds": 41.191,
+  "metadata": {
+    "read_count": 203766,
+    "matched_count": 1,
+    "unmatched_count": 203765,
+    "invalid_count": 0,
+    "duplicate_asin_count": 0,
+    "duplicate_record_count": 0,
+    "classification_counts": {
+      "movie": 0,
+      "non_movie": 0,
+      "collection": 0,
+      "series": 0,
+      "concert_other": 0,
+      "uncertain": 1
+    },
+    "stale_prior_source_count": 0,
+    "feed_sync_required": false,
+    "source_membership_ready": true,
+    "file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+    "source_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\meta_Movies_and_TV.json.gz",
+    "output_path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\pilot\\metadata.jsonl",
+    "acquired_at": "2026-10-24T15:47:33+00:00",
+    "acquired_at_basis": "manifest:meta_Movies_and_TV.json.gz.manifest.json:acquired_at",
+    "gzip_verified": true,
+    "status": "complete",
+    "source_identity": "ucsd2018:ASIN:within-file-occurrence; raw evidence identity=filehash:line",
+    "feed_membership_table": "metadata_feed_member; filter file_sha256 to obtain the complete imported feed membership",
+    "source_identity_limit": "Occurrence numbers retain all duplicate-ASIN candidates. Across a later source edition, removed occurrence slots require explicit feed-level invalidation of prior source_record rows."
+  },
+  "integration": {
+    "run_id": "entity_e08f7726501b4a728afcf44c9e5a1673",
+    "status": "completed",
+    "input_sha256": "d33b4f802bb4ca102adbde9b238fe4e6390f13bd35d2ce786dd98ef6a131f910",
+    "inserted_count": 0,
+    "updated_count": 0,
+    "quarantined_count": 0,
+    "merged_count": 0
+  },
+  "imdb_candidates": {
+    "metadata_records": 1,
+    "metadata_title_keys": 1,
+    "imdb_records_read": 12893340,
+    "movie_records_in_year_scope": 493282,
+    "candidate_records": 0,
+    "inserted_candidates": 0,
+    "malformed_rows": 0,
+    "products_with_review_candidates": 0,
+    "auto_linked_products": 0,
+    "gzip_crc_valid": true,
+    "imdb_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+    "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+    "scope": "Review candidates only. Product classification and canonical movie/person tables are not changed."
+  },
+  "counts": {
+    "review": 1000,
+    "product": 16,
+    "metadata_product": 1,
+    "source_record": 1,
+    "field_assertion": 6,
+    "field_selection": 3,
+    "movie": 0,
+    "person": 0,
+    "imdb_candidate": 0
+  },
+  "feed_sync": {
+    "run_id": "entity_sync_0a307e539a3b400097254785c274001f",
+    "file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+    "member_count": 1,
+    "retired_count": 0,
+    "updated_fields": 0,
+    "status": "completed"
+  },
+  "independent_entity_audit": {
+    "passed": true,
+    "checks": {
+      "foreign_keys": true,
+      "selection_evidence": true,
+      "canonical_fields": true,
+      "member_evidence": true,
+      "date_consistency": true,
+      "production_sources": true
+    },
+    "counts": {
+      "movie": 0,
+      "person": 0,
+      "product_movie": 0,
+      "movie_person": 0,
+      "field_assertion": 6,
+      "field_selection": 3,
+      "source_record": 1,
+      "synthetic_source_records": 0
+    },
+    "errors": [],
+    "scope": "Canonical fields and current evidence; synthetic approval applies only to an isolated fixture database."
+  }
+}

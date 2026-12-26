@@ -1,0 +1,9 @@
+{
+  "completed_at": "2026-12-14T07:07:31.487468+00:00",
+  "database": "D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite",
+  "source_sha256": "c3f21ed369cf859c8f97c9249532a957a52e00101339077dd564eca51483c232",
+  "matches_sha256": "8517ad7df2a93151380c842740c33585e99fa13b37cd04c120114d0150212589",
+  "inserted": 5703,
+  "total_rows": 5703,
+  "scope": "Source product evidence only; no product-to-work relationship was inferred."
+}

@@ -1,0 +1,18 @@
+{
+  "data_root": "D:/datasets/amazon-movie-etl-entity-lineage",
+  "source_url": "https://snap.stanford.edu/data/movies.txt.gz",
+  "source": "D:/datasets/amazon-movie-etl-entity-lineage/raw/movies.txt.gz",
+  "db": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+  "snapshots": "D:/datasets/amazon-movie-etl-entity-lineage/acceptance_20261107/snapshots",
+  "metadata": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\combined_metadata.jsonl",
+  "ucsd_source": "D:/datasets/amazon-movie-etl-entity-lineage/raw/meta_Movies_and_TV.json.gz",
+  "reports": "D:\\数据存储与管理\\reports\\closure_20261107\\production",
+  "source_audit": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\source_audit.json",
+  "crawl_limit": 100,
+  "crawl_delay": 5,
+  "rule_version": "1.0.0",
+  "supplemental_evidence": [
+    "reports/real_evidence/normalized.real_evidence.jsonl",
+    "reports/catalog_evidence/normalized.catalog_evidence.jsonl"
+  ]
+}

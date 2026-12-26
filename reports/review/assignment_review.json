@@ -1,0 +1,955 @@
+{
+  "started_at": "2026-11-02T08:45:33.147907+00:00",
+  "assignment": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\数据存储与管理_ETL作业说明.docx",
+  "assignment_sha256": "bfdffff35a5328108de08e6147a2487d6e164b173150d91e97a0741f1e7adee0",
+  "scope": "Original assignment compliance review; read-only production census, integrity and foreign keys. Not a complete raw release certification.",
+  "overall_accepted": false,
+  "production": {
+    "database": "D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite",
+    "source_files": [
+      {
+        "file_id": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+        "sha256": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+        "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz",
+        "url": "https://snap.stanford.edu/data/movies.txt.gz",
+        "bytes": 3321791660,
+        "acquired_at": "2026-10-24T16:32:23+00:00",
+        "encoding": "latin-1",
+        "encoding_decision": "Strict UTF-8 fails at decompressed byte 446514; Latin-1 is a reversible byte-to-codepoint mapping. Original compressed bytes remain authoritative; no bytes discarded.",
+        "uncompressed_bytes": 9332887470,
+        "gzip_verified": 1,
+        "status": "complete",
+        "parser_version": "snap-stream-v1.0.1",
+        "record_count": 7911684,
+        "valid_count": 7911684,
+        "quarantine_count": 0,
+        "completed_at": "2026-10-25T16:34:36+00:00",
+        "error": null
+      }
+    ],
+    "count_review": [
+      {
+        "n": 7911684
+      }
+    ],
+    "count_product": [
+      {
+        "n": 253059
+      }
+    ],
+    "count_reviewer": [
+      {
+        "n": 889176
+      }
+    ],
+    "count_logical_review": [
+      {
+        "n": 7906538
+      }
+    ],
+    "count_review_mapping": [
+      {
+        "n": 7911684
+      }
+    ],
+    "count_quarantine": [
+      {
+        "n": 0
+      }
+    ],
+    "count_quality_issue": [
+      {
+        "n": 93
+      }
+    ],
+    "count_metadata_product": [
+      {
+        "n": 88660
+      }
+    ],
+    "count_metadata_feed_member": [
+      {
+        "n": 88660
+      }
+    ],
+    "count_source_record": [
+      {
+        "n": 137443
+      }
+    ],
+    "count_source_integration": [
+      {
+        "n": 106710
+      }
+    ],
+    "count_movie": [
+      {
+        "n": 8903
+      }
+    ],
+    "count_person": [
+      {
+        "n": 12647
+      }
+    ],
+    "count_product_movie": [
+      {
+        "n": 18050
+      }
+    ],
+    "count_movie_person": [
+      {
+        "n": 19066
+      }
+    ],
+    "count_field_assertion": [
+      {
+        "n": 1331484
+      }
+    ],
+    "count_field_selection": [
+      {
+        "n": 456016
+      }
+    ],
+    "crawl_states": [
+      {
+        "crawl_status": "not_collected",
+        "n": 252959
+      },
+      {
+        "crawl_status": "not_found",
+        "n": 11
+      },
+      {
+        "crawl_status": "parse_failed",
+        "n": 89
+      }
+    ],
+    "classifications": [
+      {
+        "classification": "collection",
+        "n": 788
+      },
+      {
+        "classification": "concert_other",
+        "n": 1426
+      },
+      {
+        "classification": "movie",
+        "n": 8983
+      },
+      {
+        "classification": "series",
+        "n": 2844
+      },
+      {
+        "classification": "uncertain",
+        "n": 239018
+      }
+    ],
+    "entity_runs": [
+      {
+        "run_id": "entity_86b927783470493b857f1358116c3b4a",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00000.jsonl",
+        "started_at": "2026-10-25T16:50:07.422017+00:00",
+        "finished_at": "2026-10-25T17:03:26.530503+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_2f273a9ad7fe407b88384427acacc7b0",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00001.jsonl",
+        "started_at": "2026-10-25T17:03:26.947544+00:00",
+        "finished_at": "2026-10-31T23:02:13.693611+00:00",
+        "status": "interrupted",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_57cdff6d31cf4644bbd48d2ba833c1ee",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00000.jsonl",
+        "started_at": "2026-10-31T22:44:34.440354+00:00",
+        "finished_at": "2026-10-31T23:02:11.478896+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_6e8b4e8aafd4498aa280c6aa248c68f7",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00001.jsonl",
+        "started_at": "2026-10-31T23:02:13.698224+00:00",
+        "finished_at": "2026-11-01T05:55:15.545034+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_157ee0f10d3c4ec5b26ff5b52a37e178",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00002.jsonl",
+        "started_at": "2026-11-01T05:55:16.146843+00:00",
+        "finished_at": "2026-11-01T06:06:24.441307+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_da8db35cb0474fc5b75463162edac175",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00003.jsonl",
+        "started_at": "2026-11-01T06:06:25.398386+00:00",
+        "finished_at": "2026-11-01T06:20:08.777164+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_a718bf86a2de4eb2978521f9c0eee56c",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00004.jsonl",
+        "started_at": "2026-11-01T06:20:09.831774+00:00",
+        "finished_at": "2026-11-01T06:34:08.480702+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_f74f321a97e3492aa570d62ed5f1053b",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00005.jsonl",
+        "started_at": "2026-11-01T06:34:09.899173+00:00",
+        "finished_at": "2026-11-01T06:49:53.279696+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 1595,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_7df3cf6d6efd4ca0ac80c89cf62c8447",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00006.jsonl",
+        "started_at": "2026-11-01T06:49:55.234975+00:00",
+        "finished_at": "2026-11-01T07:13:40.891854+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 7692,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_136d37bf8606426bbca5696a0b2554a0",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00007.jsonl",
+        "started_at": "2026-11-01T07:13:42.290757+00:00",
+        "finished_at": "2026-11-01T07:29:22.354367+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 8016,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_7a64e3a6f7904ba8bbffbba37ac7c222",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00008.jsonl",
+        "started_at": "2026-11-01T07:29:23.857464+00:00",
+        "finished_at": "2026-11-01T07:43:51.169889+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 5931,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_12d021b34cbf4b39bb235fc7ef82a866",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00009.jsonl",
+        "started_at": "2026-11-01T07:43:52.947666+00:00",
+        "finished_at": "2026-11-01T07:58:24.962672+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_c8a9777cd47141f09a28436e07d34c1a",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00010.jsonl",
+        "started_at": "2026-11-01T07:58:27.272224+00:00",
+        "finished_at": "2026-11-01T11:45:50.813736+00:00",
+        "status": "interrupted",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_a9c4045dde714b6294780d771e306d58",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00000.jsonl",
+        "started_at": "2026-11-01T11:45:16.743312+00:00",
+        "finished_at": "2026-11-01T11:45:19.940836+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_32d86475af974e34b285e14f734b194a",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00001.jsonl",
+        "started_at": "2026-11-01T11:45:20.048064+00:00",
+        "finished_at": "2026-11-01T11:45:22.643237+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_04d4204807b34160a1e4df42cf0b74a7",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00002.jsonl",
+        "started_at": "2026-11-01T11:45:22.767367+00:00",
+        "finished_at": "2026-11-01T11:45:26.115706+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_b3a8ef90f7994353a553dda848da0d4f",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00003.jsonl",
+        "started_at": "2026-11-01T11:45:26.264094+00:00",
+        "finished_at": "2026-11-01T11:45:30.773012+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_4020b73e8ca44c34b04af61da6a2773d",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00004.jsonl",
+        "started_at": "2026-11-01T11:45:30.949477+00:00",
+        "finished_at": "2026-11-01T11:45:35.445152+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_528012e758094eacbdb6d3f48a9dc170",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00005.jsonl",
+        "started_at": "2026-11-01T11:45:35.625489+00:00",
+        "finished_at": "2026-11-01T11:45:39.663656+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_54c92f32efc24796ad059b264c02118d",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00006.jsonl",
+        "started_at": "2026-11-01T11:45:39.845307+00:00",
+        "finished_at": "2026-11-01T11:45:42.123407+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_77642b2592e94b41b97310c56e9c7581",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00007.jsonl",
+        "started_at": "2026-11-01T11:45:42.316826+00:00",
+        "finished_at": "2026-11-01T11:45:44.683447+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_1a6331e97ce946f78690a458e93896ec",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00008.jsonl",
+        "started_at": "2026-11-01T11:45:44.880162+00:00",
+        "finished_at": "2026-11-01T11:45:47.448175+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_588e8c152ce148d186ba0a48aa7a4895",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00009.jsonl",
+        "started_at": "2026-11-01T11:45:47.629985+00:00",
+        "finished_at": "2026-11-01T11:45:50.670277+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_bf2091aa382e4798b9a65c8b29d3c0f2",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00010.jsonl",
+        "started_at": "2026-11-01T11:45:50.816571+00:00",
+        "finished_at": "2026-11-01T11:45:57.703861+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_ddf12add75f6467da8b98a6d575a1b7e",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00011.jsonl",
+        "started_at": "2026-11-01T11:45:59.681431+00:00",
+        "finished_at": "2026-11-01T11:46:03.877841+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_0b817f59c3354aea8e61a1163593dc03",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00012.jsonl",
+        "started_at": "2026-11-01T11:46:05.951855+00:00",
+        "finished_at": "2026-11-01T11:46:10.114804+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_f3770d9f85104c8fa3186b08002e88a9",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00013.jsonl",
+        "started_at": "2026-11-01T11:46:12.285372+00:00",
+        "finished_at": "2026-11-01T11:46:16.547806+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_bb6de9a5b3e047459b8168505c6aae58",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00014.jsonl",
+        "started_at": "2026-11-01T11:46:18.771553+00:00",
+        "finished_at": "2026-11-01T11:46:23.823389+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_083856b59e7949fe8a42af530eeea96e",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00015.jsonl",
+        "started_at": "2026-11-01T11:46:26.303172+00:00",
+        "finished_at": "2026-11-01T11:46:30.802502+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_3333ff0f11964f81802c7c08fe8cc1e0",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00016.jsonl",
+        "started_at": "2026-11-01T11:46:33.386814+00:00",
+        "finished_at": "2026-11-01T11:46:37.987628+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_f248e5b80ac4493196d18e3596d77fd8",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\normalized.batches.47c9725acc85\\00017.jsonl",
+        "started_at": "2026-11-01T11:46:40.819807+00:00",
+        "finished_at": "2026-11-01T11:46:44.286487+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_sync_f2c6f46974894a5da54b9f88e1cd39b5",
+        "input_path": "metadata_feed_member",
+        "started_at": "2026-11-01T11:46:56.559776+00:00",
+        "finished_at": "2026-11-01T11:46:56.560252+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_4198421591774de09a2bb099eb1dc312",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\real_evidence.in_inventory.jsonl",
+        "started_at": "2026-11-01T11:46:56.587392+00:00",
+        "finished_at": "2026-11-01T11:46:56.939060+00:00",
+        "status": "completed",
+        "inserted_count": 139,
+        "updated_count": 46,
+        "quarantined_count": 0,
+        "merged_count": 49
+      },
+      {
+        "run_id": "entity_a1b61330de3a452386c2582d006f9a19",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\real_evidence.in_inventory.jsonl",
+        "started_at": "2026-11-01T11:46:57.532308+00:00",
+        "finished_at": "2026-11-01T11:46:57.657528+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_e02d37b34b9249f181f3a6217b4ef2d8",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\real_evidence.in_inventory.jsonl",
+        "started_at": "2026-11-02T06:09:50.124935+00:00",
+        "finished_at": "2026-11-02T06:14:14.235932+00:00",
+        "status": "completed",
+        "inserted_count": 21400,
+        "updated_count": 18959,
+        "quarantined_count": 0,
+        "merged_count": 15920
+      },
+      {
+        "run_id": "entity_4323aa297db246d6bfb4650df33809e2",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\real_evidence.in_inventory.jsonl",
+        "started_at": "2026-11-02T06:14:36.569212+00:00",
+        "finished_at": "2026-11-02T06:15:25.279055+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      },
+      {
+        "run_id": "entity_19e9b513144340d9a3efe417eb7b0c70",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\real_evidence.in_inventory.jsonl",
+        "started_at": "2026-11-02T06:40:28.284348+00:00",
+        "finished_at": "2026-11-02T06:42:06.006101+00:00",
+        "status": "completed",
+        "inserted_count": 11,
+        "updated_count": 69,
+        "quarantined_count": 0,
+        "merged_count": 17
+      },
+      {
+        "run_id": "entity_bf16ff69e5f14612ae84eab75d17d641",
+        "input_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\real_evidence.in_inventory.jsonl",
+        "started_at": "2026-11-02T06:42:08.313070+00:00",
+        "finished_at": "2026-11-02T06:42:52.518392+00:00",
+        "status": "completed",
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      }
+    ],
+    "metadata_files": [
+      {
+        "file_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+        "status": "complete",
+        "read_count": 203766,
+        "matched_count": 88660,
+        "unmatched_count": 115106,
+        "invalid_count": 0,
+        "gzip_verified": 1
+      }
+    ],
+    "quality_issue_types": [
+      {
+        "field_name": "helpfulness",
+        "issue_code": "invalid_helpfulness",
+        "n": 43
+      },
+      {
+        "field_name": "summary",
+        "issue_code": "empty_field",
+        "n": 50
+      }
+    ],
+    "uncollected_without_reason": [
+      {
+        "n": 0
+      }
+    ],
+    "integrity": [
+      {
+        "integrity_check": "ok"
+      }
+    ],
+    "foreign_keys": []
+  },
+  "timings_seconds": {
+    "source_files": 0.0,
+    "count_review": 45.64,
+    "count_product": 0.49,
+    "count_reviewer": 1.23,
+    "count_logical_review": 45.85,
+    "count_review_mapping": 42.14,
+    "count_quarantine": 0.0,
+    "count_quality_issue": 0.0,
+    "count_metadata_product": 0.1,
+    "count_metadata_feed_member": 0.62,
+    "count_source_record": 0.43,
+    "count_source_integration": 0.25,
+    "count_movie": 0.01,
+    "count_person": 0.02,
+    "count_product_movie": 0.02,
+    "count_movie_person": 0.02,
+    "count_field_assertion": 2.27,
+    "count_field_selection": 1.48,
+    "crawl_states": 1.38,
+    "classifications": 0.14,
+    "entity_runs": 0.01,
+    "metadata_files": 0.0,
+    "quality_issue_types": 0.0,
+    "uncollected_without_reason": 0.07
+  },
+  "check_provenance": {
+    "method": "Fresh production full verification report reused",
+    "quality_generated_at": "2026-11-02T07:50:48.459272+00:00",
+    "quality_sha256": "14af04e8d6f9e32633a139561e60543cb220e89695cc5854b380ec7bbedbea1b"
+  },
+  "candidate_queues": {
+    "movie": {
+      "file": "evaluation\\movie_pairs.jsonl",
+      "pairs": 106,
+      "unique_ids": 106,
+      "claimed_human_labels": 106,
+      "human_labelled": 0,
+      "pending_human": 106,
+      "positive_labels": 0,
+      "negative_labels": 0,
+      "strata": {
+        "explicit_link_cross_source": 23,
+        "same_title_different_official_work_ids_and_years": 77,
+        "collection_multi_work_package": 4,
+        "same_work_multiple_asin": 2
+      },
+      "metrics": null,
+      "acceptance_blocker": "Line 1: explicit human review confirmation is required; programmatic suggestions are not human labels",
+      "scope": "Self-declared manual review cannot automatically prove independence or factual identity.",
+      "population_audit": {
+        "rows": 2,
+        "file": "evaluation\\populations\\movie_cross_version_population.jsonl",
+        "sha256": "47ff04144ef5e37eca7c0d603198d72d2488d4406a0e6b8fadc2fdab90e88edd",
+        "definition": "every pair of ASINs whose UCSD product description explicitly links the same imdb.com/title/ttNNNNNNN; full-file scan of all 203,766 records",
+        "summary_hash_matches": true,
+        "reported_unique_pairs": 2,
+        "reported_duplicate_pairs": null,
+        "unique_count_scope": "Bound to enumerator summary; this review verifies bytes and row count, not pair uniqueness",
+        "coverage": "Candidate enumeration does not constitute an independent labelled evaluation sample."
+      },
+      "population_file": "evaluation\\populations\\movie_cross_version_population.jsonl",
+      "population_sha256": "47ff04144ef5e37eca7c0d603198d72d2488d4406a0e6b8fadc2fdab90e88edd",
+      "population_definition": "every pair of ASINs whose UCSD product description explicitly links the same imdb.com/title/ttNNNNNNN; full-file scan of all 203,766 records",
+      "sample_only_queues": {
+        "file": "reports\\real_evidence\\movie_evaluation_queue.jsonl",
+        "pairs": 100,
+        "note": "Original convenience sample. Assignment requires at least 100 independently reviewed pairs per type; exhaustive enumeration is supplementary."
+      },
+      "hard_case_coverage": "Candidate enumeration does not constitute an independent labelled evaluation sample."
+    },
+    "person": {
+      "file": "evaluation\\person_pairs.jsonl",
+      "pairs": 100,
+      "unique_ids": 100,
+      "claimed_human_labels": 100,
+      "human_labelled": 0,
+      "pending_human": 100,
+      "positive_labels": 0,
+      "negative_labels": 0,
+      "strata": {
+        "explicit_work_link_director_role_and_name": 24,
+        "same_name_distinct_official_person_ids": 76
+      },
+      "metrics": null,
+      "acceptance_blocker": "Line 1: explicit human review confirmation is required; programmatic suggestions are not human labels",
+      "scope": "Self-declared manual review cannot automatically prove independence or factual identity.",
+      "population_audit": {
+        "rows": 41303578,
+        "file": "evaluation\\populations\\person_population.jsonl",
+        "sha256": "a40b789c5a1d06770e969faf5811761cb59a69d0ca2ce45443a020f623c0c18b",
+        "definition": "every pair of different nconst whose primaryName folds to the same token sequence (case/diacritic/whitespace folding); full scan of all 15,759,432 name.basics rows",
+        "summary_hash_matches": true,
+        "reported_unique_pairs": 36719099,
+        "reported_duplicate_pairs": 4584479,
+        "unique_count_scope": "Bound to enumerator summary; this review verifies bytes and row count, not pair uniqueness",
+        "coverage": "Candidate enumeration does not constitute an independent labelled evaluation sample."
+      },
+      "population_file": "evaluation\\populations\\person_population.jsonl",
+      "population_sha256": "a40b789c5a1d06770e969faf5811761cb59a69d0ca2ce45443a020f623c0c18b",
+      "population_definition": "every pair of different nconst whose primaryName folds to the same token sequence (case/diacritic/whitespace folding); full scan of all 15,759,432 name.basics rows",
+      "sample_only_queues": {
+        "file": "reports\\real_evidence\\person_evaluation_queue.jsonl",
+        "pairs": 100,
+        "note": "Original convenience sample. Assignment requires at least 100 independently reviewed pairs per type; exhaustive enumeration is supplementary."
+      },
+      "hard_case_coverage": "Candidate enumeration does not constitute an independent labelled evaluation sample."
+    }
+  },
+  "examples": {
+    "cross_version_movie_pairs": 36,
+    "cross_version_distinct_works": 33,
+    "movie_nonmerge_pairs": 5,
+    "person_cross_source_pairs": 5,
+    "actual_name_variant_pairs_in_cross_source_examples": 11,
+    "actual_name_variant_pairs_in_review_inventory": 8,
+    "supplemental_only_alias_examples": 3,
+    "example_sources": [
+      "reports/real_evidence/agent_verified_examples.json",
+      "reports/catalog_evidence/agent_verified_examples.json"
+    ],
+    "verification_origin": "agent_verified_not_independent_human_evaluation",
+    "person_nonmerge_candidate_pairs": 5,
+    "warning": "Different IMDb IDs establish different source records, not independently proven different real people. Upstream duplicates require human checking."
+  },
+  "field_coverage": {
+    "generated_at": "2026-11-02T08:36:33.870674+00:00",
+    "database": "D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite",
+    "products": 253059,
+    "classified_products": {
+      "collection": 788,
+      "concert_other": 1426,
+      "movie": 8983,
+      "series": 2844,
+      "uncertain": 239018
+    },
+    "products_with_confirmed_work": 8983,
+    "identified_works": 8903,
+    "product_identification_rate": 0.03549765074547833,
+    "fields": {
+      "title": {
+        "denominator": 8903,
+        "source_backed": 8903,
+        "inferred": 0,
+        "missing": 0,
+        "untraced": 0,
+        "nonmissing": 8903,
+        "coverage_rate": 1.0
+      },
+      "original_title": {
+        "denominator": 8903,
+        "source_backed": 8903,
+        "inferred": 0,
+        "missing": 0,
+        "untraced": 0,
+        "nonmissing": 8903,
+        "coverage_rate": 1.0
+      },
+      "release_year": {
+        "denominator": 8903,
+        "source_backed": 8903,
+        "inferred": 0,
+        "missing": 0,
+        "untraced": 0,
+        "nonmissing": 8903,
+        "coverage_rate": 1.0
+      },
+      "release_date": {
+        "denominator": 8903,
+        "source_backed": 0,
+        "inferred": 0,
+        "missing": 8903,
+        "untraced": 0,
+        "nonmissing": 0,
+        "coverage_rate": 0.0
+      },
+      "release_precision": {
+        "denominator": 8903,
+        "source_backed": 8903,
+        "inferred": 0,
+        "missing": 0,
+        "untraced": 0,
+        "nonmissing": 8903,
+        "coverage_rate": 1.0
+      },
+      "release_region": {
+        "denominator": 8903,
+        "source_backed": 0,
+        "inferred": 0,
+        "missing": 8903,
+        "untraced": 0,
+        "nonmissing": 0,
+        "coverage_rate": 0.0
+      },
+      "release_type": {
+        "denominator": 8903,
+        "source_backed": 0,
+        "inferred": 0,
+        "missing": 8903,
+        "untraced": 0,
+        "nonmissing": 0,
+        "coverage_rate": 0.0
+      },
+      "date_semantics": {
+        "denominator": 8903,
+        "source_backed": 0,
+        "inferred": 0,
+        "missing": 8903,
+        "untraced": 0,
+        "nonmissing": 0,
+        "coverage_rate": 0.0
+      },
+      "imdb_id": {
+        "denominator": 8903,
+        "source_backed": 8903,
+        "inferred": 0,
+        "missing": 0,
+        "untraced": 0,
+        "nonmissing": 8903,
+        "coverage_rate": 1.0
+      },
+      "genres": {
+        "denominator": 8903,
+        "source_backed": 8883,
+        "inferred": 0,
+        "missing": 20,
+        "untraced": 0,
+        "nonmissing": 8883,
+        "coverage_rate": 0.9977535662136359
+      },
+      "directors": {
+        "denominator": 8903,
+        "source_backed": 8889,
+        "inferred": 0,
+        "missing": 14,
+        "untraced": 0,
+        "nonmissing": 8889,
+        "coverage_rate": 0.9984274963495451
+      },
+      "cast": {
+        "denominator": 8903,
+        "source_backed": 8903,
+        "inferred": 0,
+        "missing": 0,
+        "untraced": 0,
+        "nonmissing": 8903,
+        "coverage_rate": 1.0
+      },
+      "starring": {
+        "denominator": 8903,
+        "source_backed": 0,
+        "inferred": 0,
+        "missing": 8903,
+        "untraced": 0,
+        "nonmissing": 0,
+        "coverage_rate": 0.0
+      }
+    },
+    "entity_accuracy_certified": false,
+    "definitions": {
+      "denominator": "Distinct works in current confirmed product mappings; retired sources excluded.",
+      "source_backed": "Nonempty selected field with current original-source evidence; not independent human verification.",
+      "inferred": "Only explicitly marked inference supports the selected field; counted separately.",
+      "missing": "No current nonempty value; a year-only release keeps full release_date missing.",
+      "zero_denominator": "Rate is null when no eligible entities exist."
+    }
+  },
+  "production_report_presence": {
+    "quality": true,
+    "metadata_integration": true,
+    "metadata_feed_sync": true,
+    "real_integration": true,
+    "entity_audit": true,
+    "idempotence": true,
+    "queries": true,
+    "verification": true,
+    "release": false
+  },
+  "requirements": [
+    {
+      "section": "四 任务1",
+      "status": "complete",
+      "finding": "全量数量、源审计和完整性质量门槛通过；不可变副本状态另见交付项。"
+    },
+    {
+      "section": "四 任务2/3",
+      "status": "complete_inventory_partial_acquisition",
+      "finding": "元数据产品 88660 条、feed 成员 88660 条；整合报告和产品采集状态已按批次写入。"
+    },
+    {
+      "section": "六 任务4",
+      "status": "complete_structural_pending_human",
+      "finding": "生产库已形成 8903 个电影实体，保守匹配、版本历史和非合并规则保留证据；准确率仍需独立人工评价。"
+    },
+    {
+      "section": "六 任务5",
+      "status": "complete_structural_pending_human",
+      "finding": "生产库已形成 12647 个人物实体并保留跨来源证据；别名、上游重复和非合并准确率仍需独立人工评价。"
+    },
+    {
+      "section": "七 任务6/7/8",
+      "status": "complete",
+      "finding": "年份/发售日期语义、缺失、冲突和八字段精确去重已通过生产质量与实体结构检查。"
+    },
+    {
+      "section": "八 ETL",
+      "status": "python_production_verified_pdi_isolated_only",
+      "finding": "PDI定义、隔离运行和生产整合幂等报告均已留存。"
+    },
+    {
+      "section": "九 血缘",
+      "status": "complete_structural_pending_human",
+      "finding": "生产字段断言、选择、影响查询和审计检查已形成；实体准确性仍受人工标注门槛约束。"
+    },
+    {
+      "section": "十 人工评价",
+      "status": "pending_human",
+      "finding": "电影已标注 0 对，人物已标注 0 对；程序不代填标签。"
+    },
+    {
+      "section": "十 可复现/结果查询",
+      "status": "complete",
+      "finding": "生产7条查询、重跑幂等和验证报告均已通过。"
+    },
+    {
+      "section": "十一 交付",
+      "status": "data_reference_delivered_entity_pending",
+      "finding": "数据已按发布副本或作业允许的大文件位置、校验值和恢复方法交接；电影/人物准确率仍等待人工评价。"
+    }
+  ],
+  "completed_at": "2026-11-02T08:48:13.371483+00:00",
+  "example_requirements_met": true,
+  "verification_summary": {
+    "official_counts_match": {
+      "reviews": true,
+      "products": true,
+      "users": true
+    },
+    "source_record_accounting": true,
+    "mapping_count_matches_raw": true,
+    "exact_duplicate_record_count": 5146,
+    "sqlite_integrity_passed": true,
+    "foreign_key_violation_count": 0,
+    "full_foreign_key_check_completed": true,
+    "raw_release_certified": false,
+    "large_data_handoff_current": true,
+    "entity_accuracy_certified": false,
+    "scope_note": "This review verifies census, complete SQLite integrity and foreign keys. Immutable releases require copied-database verification; the assignment also permits large-file handoff using verified locations, checksums and recovery instructions. Entity accuracy requires independent human evaluation."
+  }
+}

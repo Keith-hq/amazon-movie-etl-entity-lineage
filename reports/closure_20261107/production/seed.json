@@ -1,0 +1,8 @@
+{
+  "source": "D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite",
+  "target": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+  "bytes": 23990620160,
+  "source_mtime_ns": 1793601773759489600,
+  "mode": "Full-corpus seeded idempotence/resume acceptance; not a cold empty-database rebuild.",
+  "baseline_handoff": "D:\\数据存储与管理\\reports\\production\\data_handoff.json"
+}

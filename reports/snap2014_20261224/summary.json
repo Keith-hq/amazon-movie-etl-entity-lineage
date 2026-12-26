@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-12-24T09:08:03.620671+00:00",
+  "source_url": "https://snap.stanford.edu/data/amazon/productGraph/categoryFiles/meta_Movies_and_TV.json.gz",
+  "source_sha256": "8af9f02f7741a086ca1df60e17ea0277e8ef879ce3e0420f37d357b36a52fc0a",
+  "source_bytes": 99875519,
+  "gzip_crc_verified": true,
+  "target_products": 64536,
+  "matched_products": 9676,
+  "matched_with_title": 6511,
+  "still_uncovered_before_integration": 54860,
+  "counts": {
+    "source_records": 208321,
+    "parse_errors": 0,
+    "duplicate_asins": 0
+  },
+  "output_sha256": "85dacec9dd09e14547abc69f412144f7fcd27be2c18111dcc88e9e3cdae6fad3",
+  "inserted_products": 9676,
+  "covered_after": 198199,
+  "uncovered_after": 54860
+}

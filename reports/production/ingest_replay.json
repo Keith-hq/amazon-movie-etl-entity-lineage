@@ -1,0 +1,14 @@
+{
+  "file_id": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+  "run_id": "2e4ed515-4282-4bdb-bd18-8e746f93c45c",
+  "status": "noop",
+  "record_count": 7911684,
+  "valid_count": 7911684,
+  "quarantine_count": 0,
+  "duplicate_count": 5146,
+  "issue_count": 93,
+  "inserted_count": 0,
+  "encoding": "latin-1",
+  "gzip_verified": true,
+  "elapsed_seconds": 0.015
+}

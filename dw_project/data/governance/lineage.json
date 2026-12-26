@@ -1,0 +1,271 @@
+{
+  "nodes": [
+    {
+      "id": "ods.review",
+      "type": "ODS",
+      "desc": "SNAP movies.txt.gz 解析后的评论原表（7,911,684）"
+    },
+    {
+      "id": "ods.product",
+      "type": "ODS",
+      "desc": "评论商品清单（253,059）"
+    },
+    {
+      "id": "ods.movie",
+      "type": "ODS",
+      "desc": "实体消歧后的电影作品（8,903）"
+    },
+    {
+      "id": "ods.person",
+      "type": "ODS",
+      "desc": "人物实体（12,647）"
+    },
+    {
+      "id": "ods.movie_person",
+      "type": "ODS",
+      "desc": "电影-人物关系（导演/演员）"
+    },
+    {
+      "id": "ods.movie_genre",
+      "type": "ODS",
+      "desc": "电影-类型关系"
+    },
+    {
+      "id": "ods.product_movie",
+      "type": "ODS",
+      "desc": "商品-作品确认映射（18,050 行 / 8,983 对）"
+    },
+    {
+      "id": "ods.sup_*",
+      "type": "ODS",
+      "desc": "第三方补充来源：UCSD 元数据、SNAP 2014/2006、IMDb、页面快照、Reader"
+    },
+    {
+      "id": "dw.dim_movie",
+      "type": "DWD",
+      "desc": "电影维表"
+    },
+    {
+      "id": "dw.dim_person",
+      "type": "DWD",
+      "desc": "人物维表"
+    },
+    {
+      "id": "dw.dim_genre",
+      "type": "DWD",
+      "desc": "类型维表"
+    },
+    {
+      "id": "dw.dim_product",
+      "type": "DWD",
+      "desc": "商品维表"
+    },
+    {
+      "id": "dw.dim_date",
+      "type": "DWD",
+      "desc": "日期维表"
+    },
+    {
+      "id": "dw.bridge_movie_genre",
+      "type": "DWD",
+      "desc": "电影-类型桥"
+    },
+    {
+      "id": "dw.bridge_movie_person",
+      "type": "DWD",
+      "desc": "电影-人物桥"
+    },
+    {
+      "id": "dw.bridge_product_movie",
+      "type": "DWD",
+      "desc": "商品-电影桥"
+    },
+    {
+      "id": "dw.fact_review",
+      "type": "DWS",
+      "desc": "评论事实表（movie_id 由 product_movie 解析）"
+    },
+    {
+      "id": "file.parquet",
+      "type": "DWD/DWS",
+      "desc": "Parquet 文件仓库（fact_review 按 review_year 分区）"
+    },
+    {
+      "id": "graph.neo4j",
+      "type": "DWD/DWS",
+      "desc": "Neo4j 属性图（Movie/Person/Genre/Product/Review）"
+    },
+    {
+      "id": "app.queries",
+      "type": "ADS",
+      "desc": "22 条统一查询目录（dwlib/queries.py）"
+    },
+    {
+      "id": "app.web",
+      "type": "ADS",
+      "desc": "Flask Web 展现：查询、计时、图表"
+    }
+  ],
+  "edges": [
+    [
+      "ods.review",
+      "dw.fact_review",
+      "清洗/抽取日期、评分、用户"
+    ],
+    [
+      "ods.product",
+      "dw.dim_product",
+      "直接装载"
+    ],
+    [
+      "ods.movie",
+      "dw.dim_movie",
+      "直接装载"
+    ],
+    [
+      "ods.person",
+      "dw.dim_person",
+      "姓名缺失以 person_id 兜底"
+    ],
+    [
+      "ods.movie_person",
+      "dw.bridge_movie_person",
+      "去重 (movie,person,role)"
+    ],
+    [
+      "ods.movie_genre",
+      "dw.bridge_movie_genre",
+      "去重 (movie,genre)"
+    ],
+    [
+      "ods.product_movie",
+      "dw.bridge_product_movie",
+      "仅 confirmed，去重后 8,983 对"
+    ],
+    [
+      "ods.sup_*",
+      "dw.dim_movie",
+      "标题/年份/类型/演职员/IMDb ID 的补充证据"
+    ],
+    [
+      "ods.sup_*",
+      "dw.dim_person",
+      "人物外部 ID 补充"
+    ],
+    [
+      "ods.sup_*",
+      "dw.dim_product",
+      "分类证据（movie/series/uncertain…）"
+    ],
+    [
+      "dw.dim_movie",
+      "dw.fact_review",
+      "movie_id 左连接解析"
+    ],
+    [
+      "dw.bridge_product_movie",
+      "dw.fact_review",
+      "movie_id 来源"
+    ],
+    [
+      "dw.fact_review",
+      "file.parquet",
+      "PyArrow 导出，按 review_year 分区"
+    ],
+    [
+      "dw.dim_movie",
+      "file.parquet",
+      "Parquet 导出"
+    ],
+    [
+      "dw.dim_person",
+      "file.parquet",
+      "Parquet 导出"
+    ],
+    [
+      "dw.dim_genre",
+      "file.parquet",
+      "Parquet 导出"
+    ],
+    [
+      "dw.dim_product",
+      "file.parquet",
+      "Parquet 导出"
+    ],
+    [
+      "dw.bridge_movie_genre",
+      "file.parquet",
+      "Parquet 导出"
+    ],
+    [
+      "dw.bridge_movie_person",
+      "file.parquet",
+      "Parquet 导出"
+    ],
+    [
+      "dw.bridge_product_movie",
+      "file.parquet",
+      "Parquet 导出"
+    ],
+    [
+      "dw.fact_review",
+      "graph.neo4j",
+      "每条电影关联评论 → (:Movie)-[:HAS_REVIEW]->(:Review)"
+    ],
+    [
+      "dw.dim_movie",
+      "graph.neo4j",
+      "(:Movie) 节点（含 review_count/avg_score 聚合属性）"
+    ],
+    [
+      "dw.dim_person",
+      "graph.neo4j",
+      "(:Person) 节点"
+    ],
+    [
+      "dw.dim_genre",
+      "graph.neo4j",
+      "(:Genre) 节点"
+    ],
+    [
+      "dw.dim_product",
+      "graph.neo4j",
+      "(:Product) 节点"
+    ],
+    [
+      "dw.bridge_movie_person",
+      "graph.neo4j",
+      "[:DIRECTED] / [:ACTED_IN]"
+    ],
+    [
+      "dw.bridge_movie_genre",
+      "graph.neo4j",
+      "[:HAS_GENRE]"
+    ],
+    [
+      "dw.bridge_product_movie",
+      "graph.neo4j",
+      "[:EDITION_OF]"
+    ],
+    [
+      "file.parquet",
+      "app.queries",
+      "Spark SQL"
+    ],
+    [
+      "graph.neo4j",
+      "app.queries",
+      "Cypher"
+    ],
+    [
+      "dw.fact_review",
+      "app.queries",
+      "SQLite SQL"
+    ],
+    [
+      "app.queries",
+      "app.web",
+      "Flask API"
+    ]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "raw_review_release": {
+    "requires_full_gzip_crc": true,
+    "requires_independent_census": true,
+    "official_reviews": 7911684,
+    "official_products": 253059,
+    "official_users": 889176,
+    "requires_foreign_keys": true,
+    "requires_every_review_mapped_to_logical_review": true,
+    "requires_no_cross_product_deduplication": true,
+    "requires_explained_quarantine": true
+  },
+  "entity_release": {
+    "requires_field_evidence": true,
+    "requires_current_source_selection": true,
+    "requires_no_synthetic_sources": true,
+    "requires_movie_human_evaluation_pairs": 100,
+    "requires_person_human_evaluation_pairs": 100,
+    "requires_independent_development_evaluation_split": true,
+    "requires_verified_merge_and_nonmerge_examples": 5,
+    "requires_zero_unresolved_critical_quality_issues": true,
+    "status": "pending_human_acceptance"
+  }
+}

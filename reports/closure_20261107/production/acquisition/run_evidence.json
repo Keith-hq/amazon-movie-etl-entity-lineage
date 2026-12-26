@@ -1,0 +1,45 @@
+{
+  "started_at": "2026-11-07T09:58:49.761419+00:00",
+  "finished_at": "2026-11-07T09:59:04.433686+00:00",
+  "reason": "domain_circuit_open_after_three_unusable_products",
+  "probes": [
+    {
+      "result": {
+        "session_id": "a1ff396e-950a-4e3e-8fb1-1931658cc875",
+        "selected_products": 3,
+        "network_requests_including_robots_retries_redirects": 3,
+        "attempt_status_distribution": {
+          "blocked": 2,
+          "parse_failed": 1
+        },
+        "elapsed_seconds": 13.193,
+        "delay_seconds": 5,
+        "concurrency": 1,
+        "robots_obey": true,
+        "retry_cap": 1,
+        "scope": "bounded_live_trial",
+        "rule_version": "product-page-v1.0.0"
+      },
+      "log": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\acquisition\\probe-001.log",
+      "product_outcomes": [
+        [
+          "0005019281",
+          "blocked",
+          "verification_or_robot_page"
+        ],
+        [
+          "0005019486",
+          "blocked",
+          "verification_or_robot_page"
+        ],
+        [
+          "0005041104",
+          "parse_failed",
+          "missing_product_title"
+        ]
+      ]
+    }
+  ],
+  "network_product_budget": 100,
+  "interpretation": "Shared run deferral evidence only; does not prove unrequested pages inaccessible."
+}

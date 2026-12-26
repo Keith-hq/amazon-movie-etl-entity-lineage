@@ -1,0 +1,43 @@
+.venv/
+.work/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.sqlite*
+*.db
+*.gz
+*.part
+*.log
+data/raw/
+data/snapshots/
+reports/internal/
+config/local.json
+!data/fixtures/**
+
+# ---- large local artefacts (not pushed to GitHub) ----
+# Python environments / downloaded tools / wheels
+dw_project/.venv/
+dw_project/tools/
+dw_project/_wheels/
+# File warehouse (Parquet) and other binary data products
+*.parquet
+dw_project/data/file_dw/warehouse/
+# Archives & handover zips
+*.zip
+delivery/*.zip
+# Large evaluation populations / hard-case dumps
+evaluation/populations/
+evaluation/hard_cases/
+evaluation/backups/
+evaluation/backup/
+# Large JSONL/CSV/TSV evidence dumps under reports (kept locally, described in reports/*.md)
+reports/**/*.jsonl
+reports/**/*.csv
+reports/**/*.tsv
+reports/**/*.html
+# handover copies / duplicated delivery snapshots (kept on disk only)
+delivery/
+reports/delivery_zip_check*/
+reports/delivery_reproduction_20261214/
+reports/catalog_evidence/
+reports/assignment_completion_20261214/

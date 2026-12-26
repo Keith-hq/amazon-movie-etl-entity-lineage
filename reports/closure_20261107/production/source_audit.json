@@ -1,0 +1,35 @@
+{
+  "method": "Independent streaming line-prefix/order and record-boundary census; does not import ETL record parser",
+  "source": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz",
+  "sha256": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+  "bytes": 3321791660,
+  "gzip_crc_verified": true,
+  "counts": {
+    "reviews": 7911684,
+    "products": 253059,
+    "users": 889176
+  },
+  "field_counts": {
+    "product/productId": 7911684,
+    "review/userId": 7911684,
+    "review/profileName": 7911684,
+    "review/helpfulness": 7911684,
+    "review/score": 7911684,
+    "review/time": 7911684,
+    "review/summary": 7911684,
+    "review/text": 7911684
+  },
+  "malformed_blocks": 0,
+  "malformed_examples": [],
+  "malformed_example_limit": 100,
+  "blank_product_ids": false,
+  "blank_user_ids": false,
+  "official_baseline": {
+    "reviews": 7911684,
+    "products": 253059,
+    "users": 889176
+  },
+  "official_baseline_matches": true,
+  "certification_ready": true,
+  "elapsed_s": 314.55
+}

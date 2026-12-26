@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "generated_at": "2026-11-07T11:21:20.916642+00:00",
+  "db": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+  "db_mtime_ns": 1794046361919683500,
+  "raw_roundtrip": true,
+  "raw_quality": true,
+  "entity_structure": true,
+  "queries": true,
+  "checks": {
+    "raw_roundtrip": true,
+    "entity_audit": true,
+    "coverage": true,
+    "queries": true,
+    "production_examples": true,
+    "offline": true,
+    "export": true
+  },
+  "entity_human_approved": false,
+  "execution": "PDI J00 / T12 full integrity + J03 independent read-only verification",
+  "report_sha256": {
+    "quality": "3a20771fb86bcfea94d6fdf2b538cde27849a4f860806d35019468cb5b7f2928",
+    "raw_roundtrip": "8d21f79bdb2ad30ddd2e8285d1bee48407bab6c133006df239d32ec3a1886ca0",
+    "entity_audit": "a3518312455d754e20ecbbc80b0ea0bf8e89b9864428de215b3902fcb12f21b7",
+    "queries": "da7d78abb94c3eaf316ecb6b6149dec0d0855bac34af26df88b506e0b769a965"
+  },
+  "scope": "Full-corpus structural acceptance; matching accuracy reported separately on reviewed samples."
+}

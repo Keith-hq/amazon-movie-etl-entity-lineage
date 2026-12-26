@@ -1,0 +1,28 @@
+{
+  "cast": [
+    {
+      "external_id": "nm9100004",
+      "name": "Performer 4"
+    }
+  ],
+  "classification": "movie",
+  "directors": [
+    {
+      "external_id": "nm9000004",
+      "name": "Director 4"
+    }
+  ],
+  "edition": {
+    "format": "Blu-ray",
+    "product_release_date": "2024-01-01"
+  },
+  "genres": [
+    "Drama"
+  ],
+  "imdb_id": "tt9000004",
+  "notice": "SYNTHETIC TEST ONLY; not crawled data or human evaluation",
+  "product_id": "SYNM00004B",
+  "synthetic": true,
+  "title": "Synthetic Work 4",
+  "year": 2004
+}

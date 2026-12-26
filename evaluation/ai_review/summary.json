@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-11-04T11:56:30.226201+00:00",
+  "workflow": "AI evidence review -> human evidence approval",
+  "ai_tool": "Codex",
+  "human_labels_written": 0,
+  "acceptance_metrics": null,
+  "scope": "AI pre-review only; not independent human labels or population accuracy. No matcher used to choose AI verdicts.",
+  "additional_person_sample": {
+    "records_scanned": 74463,
+    "pairs": 80,
+    "method": "File-order convenience sample: exact case-insensitive name; both birth and death years known; birth difference >=15 years and death difference >=10 years; no shared knownForTitles; deduplicate unordered external IDs; stop after 80. Not a random or performance-selected sample."
+  },
+  "input_sha256": {
+    "reports\\real_evidence\\movie_evaluation_queue.jsonl": "15e44fec8700a1a5c90850175d55a14811426c787b9b0f733875b12c74210844",
+    "evaluation\\hard_cases\\movie_hard_cases.jsonl": "86f66ae712f836bceffd6e9323f519c9338b852d0070561ace15257d87e82654",
+    "reports\\real_evidence\\person_evaluation_queue.jsonl": "8bcb307e92e79c0da500362021241aa5db484baa5236c15fdb6c08168e78031b",
+    "evaluation\\hard_cases\\person_hard_cases.jsonl": "75065e9d6f3b051bbfb9783cf3383e3d3e2f87a14c577c84fa531f78957b10da",
+    "reports/real_evidence/explicit_product_work_links.json": "3024121c8cd57b4ce92a66449a3690798aef2b7a3376ed5dc6761f6af45b1543",
+    "reports/real_evidence/agent_verified_examples.json": "cebd171761720f23e47762e13013266ce943d1f201bb94e8fa765e9858fabd10",
+    "reports/catalog_evidence/agent_verified_examples.json": "6b2c1c190aaf579e541ee7ef0514e9ed8be22ee66e186ea4a570105f8e630291"
+  },
+  "entities": {
+    "movie": {
+      "total_pairs": 144,
+      "original_pairs": 108,
+      "evaluation_candidates": 106,
+      "example_only": 38,
+      "ai_positive": 24,
+      "ai_negative": 77,
+      "ai_uncertain": 5,
+      "human_reviewed": 0,
+      "file": "evaluation\\ai_review\\movie_pairs.ai_reviewed.jsonl",
+      "sha256": "004fbe713f60cbb19a16d001e033866b66e091a340f10854321aa4c6d837e3bf"
+    },
+    "person": {
+      "total_pairs": 211,
+      "original_pairs": 120,
+      "evaluation_candidates": 200,
+      "example_only": 11,
+      "ai_positive": 24,
+      "ai_negative": 83,
+      "ai_uncertain": 93,
+      "human_reviewed": 0,
+      "file": "evaluation\\ai_review\\person_pairs.ai_reviewed.jsonl",
+      "sha256": "5f8952a0d5ae0877646816329e5a61a8e90fdba9e36129fffce51c56e00b00fb"
+    }
+  },
+  "reread_product_records": 96,
+  "frozen_source_manifests": "reports/real_evidence/source_manifests.json",
+  "matching_code_sha256": "3e9ba34b3a601234f9f497a735ea6253483b4e640a558cba96a4fd23f04c9563",
+  "held_out_status": "New biography sample not used for rule development; prior queues held-out independence not certified; development examples excluded.",
+  "priority_findings": [
+    "共用 tt0094517 的 MST3K 分卷是电视剧合集，旧同片多版本建议不成立；保持待确认。",
+    "原人物同名负例层大多数缺少排除同一人的证据，改为存疑；新增80对生平对照候选供人工审核。",
+    "跨版本36对和人物别名11组为已有开发实例；2对标题缺陷重复身份另列审核，均排除独立评价指标。",
+    "少数同名电影年份仅差1年，需补充演职员资料排除重复/重映记年。"
+  ]
+}

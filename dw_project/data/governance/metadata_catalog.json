@@ -1,0 +1,65 @@
+[
+  {
+    "table": "dim_movie",
+    "layer": "DWD",
+    "grain": "one row per movie work (movie_id)",
+    "rows": 8903,
+    "description": "电影作品维表：标题、原片名、上映年份、IMDb ID"
+  },
+  {
+    "table": "dim_person",
+    "layer": "DWD",
+    "grain": "one row per person (person_id)",
+    "rows": 12647,
+    "description": "人物维表：规范姓名、IMDb 人物 ID"
+  },
+  {
+    "table": "dim_genre",
+    "layer": "DWD",
+    "grain": "one row per genre",
+    "rows": 22,
+    "description": "类型维表"
+  },
+  {
+    "table": "dim_product",
+    "layer": "DWD",
+    "grain": "one row per ASIN product",
+    "rows": 253059,
+    "description": "商品维表：分类、采集状态"
+  },
+  {
+    "table": "dim_date",
+    "layer": "DWD",
+    "grain": "one row per calendar day",
+    "rows": 6209,
+    "description": "日期维表 1997-01-01..2013-12-31"
+  },
+  {
+    "table": "bridge_movie_genre",
+    "layer": "DWD",
+    "grain": "movie x genre",
+    "rows": 19595,
+    "description": "电影-类型多对多桥表"
+  },
+  {
+    "table": "bridge_movie_person",
+    "layer": "DWD",
+    "grain": "movie x person x role",
+    "rows": 18804,
+    "description": "电影-人物桥表（director/cast）"
+  },
+  {
+    "table": "bridge_product_movie",
+    "layer": "DWD",
+    "grain": "product x movie",
+    "rows": 8983,
+    "description": "商品-电影版本映射（confirmed）"
+  },
+  {
+    "table": "fact_review",
+    "layer": "DWS",
+    "grain": "one row per review",
+    "rows": 7911684,
+    "description": "评论事实表（7.9M），含 movie_id（仅 252,525 条电影关联评论有值）"
+  }
+]

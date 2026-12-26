@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "generated_at": "2026-11-05T09:01:01.905940+00:00",
+  "approval_id": "user_batch_20261105T084142552886Z",
+  "approved_pairs": 208,
+  "pending_uncertain_pairs": 98,
+  "excluded_development_examples": 49,
+  "unit_tests": {
+    "passed": 174,
+    "subtests_passed": 21
+  },
+  "metrics_recomputed": true,
+  "browser_download_import_export": {
+    "passed": true,
+    "generated_at": "2026-11-05T08:53:00.147Z",
+    "approval_id": "user_batch_20261105T084142552886Z",
+    "checks": [
+      {
+        "entity": "movie",
+        "approved": 101,
+        "served_hash_matches": true,
+        "provenance_roundtrip": true
+      },
+      {
+        "entity": "person",
+        "approved": 107,
+        "served_hash_matches": true,
+        "provenance_roundtrip": true
+      }
+    ],
+    "project_labels_written": false,
+    "site_http_status": 200
+  },
+  "formal_documents": [
+    {
+      "source": "D:\\数据存储与管理\\docs\\项目技术文档_V1.2.0.docx",
+      "output": "D:\\数据存储与管理\\docs\\项目技术文档_V1.3.0.docx",
+      "sha256": "203de0474b8dcab8815c45660a41af17b11f6b69ba8d7db49d8d3445c7c64ad5",
+      "paragraphs": 525,
+      "tables": 21,
+      "page_count": 57
+    },
+    {
+      "source": "D:\\数据存储与管理\\docs\\Amazon电影评论ETL项目报告_V1.2.0.docx",
+      "output": "D:\\数据存储与管理\\docs\\Amazon电影评论ETL项目报告_V1.3.0.docx",
+      "sha256": "d1bf2ac99a5c82fb28a4516d6eb1eb553db0423630fef992006f22021a355cca",
+      "paragraphs": 97,
+      "tables": 16,
+      "page_count": 22
+    }
+  ],
+  "matching_code_sha256": "3e9ba34b3a601234f9f497a735ea6253483b4e640a558cba96a4fd23f04c9563",
+  "blind_independent_evaluation": false,
+  "population_accuracy_certified": false,
+  "full_pdi_acceptance_completed": false,
+  "scope": "Current user-authorized batch transcription and verification only; no production database mutation."
+}

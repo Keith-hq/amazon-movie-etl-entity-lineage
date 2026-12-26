@@ -1,0 +1,24 @@
+{
+  "sample_only": true,
+  "not_full_corpus": true,
+  "original_full_gzip_verified": false,
+  "source_url": "https://snap.stanford.edu/data/movies.txt.gz",
+  "original_prefix_path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz.chunks\\00000.bin",
+  "original_prefix_sha256": "2edf072e63abe825248637b27f0ecf0b0db4e33f57e9e5fa65387e9c409ac188",
+  "original_prefix_content_range": "bytes 0-33554431/3321791660",
+  "compressed_prefix_bytes_used_at_extraction": 524288,
+  "original_gzip_stream_eof_reached": false,
+  "original_record_range": [
+    1,
+    1000
+  ],
+  "original_line_range": [
+    1,
+    8999
+  ],
+  "complete_record_count": 1000,
+  "sample_gzip_path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\pilot\\reviews_1000.txt.gz",
+  "sample_gzip_sha256": "2aa2a6e44d625514a477bcdd3dcf7a19554b4729c969a373e273c1d11fae1230",
+  "sample_uncompressed_bytes": 1226460,
+  "description": "A newly complete sample gzip containing only the first 1000 complete records; source compressed prefix is not a complete gzip and has no full-file CRC verification."
+}

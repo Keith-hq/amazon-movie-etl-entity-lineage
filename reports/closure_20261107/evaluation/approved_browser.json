@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "kind": "movie",
+      "pairs": 134,
+      "provenance": true
+    },
+    {
+      "kind": "person",
+      "pairs": 120,
+      "provenance": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,36 @@
+{
+  "completed_at": "2026-12-14T06:26:37.729410+00:00",
+  "database": "D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite",
+  "input_sha256": [
+    "95c96ce281898de263cabe3398381152479c3fdd3befd0e07271adf845c1870c",
+    "b73d52559662b2ac3adb7a351b193c69fd2b09a6b461ef304d633d282e314c94",
+    "65fe049ce2c293ed445f91dbfd2734f9724ba8e6167d0c0c04abe68d177f41d6",
+    "7e8e6c4fecbddd342925878520e90e4475abfda71d840aba83e78f9513cca7d8"
+  ],
+  "inserted": {
+    "sup_source_file": 1,
+    "sup_parent_record": 170162,
+    "sup_inventory_candidate": 170162,
+    "sup_parent_field": 2652438,
+    "sup_credit_work": 6025,
+    "sup_credit_person": 12767,
+    "sup_credit_source": 30484,
+    "sup_credit_assertion": 17717,
+    "sup_historical_source": 1,
+    "sup_historical_record": 88660
+  },
+  "counts": {
+    "sup_source_file": 1,
+    "sup_parent_record": 170162,
+    "sup_inventory_candidate": 170162,
+    "sup_parent_field": 2652438,
+    "sup_credit_work": 6025,
+    "sup_credit_person": 12767,
+    "sup_credit_source": 30484,
+    "sup_credit_assertion": 17717,
+    "sup_historical_source": 1,
+    "sup_historical_record": 88660,
+    "sup_edition_review": 34439
+  },
+  "scope": "Parent records and pending edition candidates remain evidence, not confirmed product mappings. IMDb credits remain source-backed assertions and are exposed by combined_current_cast."
+}

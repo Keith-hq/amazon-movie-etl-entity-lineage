@@ -1,0 +1,37 @@
+{
+  "method": "Independent streaming line-prefix/order and record-boundary census; does not import ETL record parser",
+  "source": "C:\\Users\\34894\\OneDrive\\\u684c\u9762\\\u6570\u636e\u5b58\u50a8\u4e0e\u7ba1\u7406\\reports\\pilot\\reviews_1000.txt.gz",
+  "sha256": "2aa2a6e44d625514a477bcdd3dcf7a19554b4729c969a373e273c1d11fae1230",
+  "bytes": 434359,
+  "gzip_crc_verified": true,
+  "counts": {
+    "reviews": 1000,
+    "products": 16,
+    "users": 982
+  },
+  "field_counts": {
+    "product/productId": 1000,
+    "review/userId": 1000,
+    "review/profileName": 1000,
+    "review/helpfulness": 1000,
+    "review/score": 1000,
+    "review/time": 1000,
+    "review/summary": 1000,
+    "review/text": 1000
+  },
+  "malformed_blocks": 0,
+  "malformed_examples": [],
+  "malformed_example_limit": 100,
+  "blank_product_ids": false,
+  "blank_user_ids": false,
+  "official_baseline": {
+    "reviews": 7911684,
+    "products": 253059,
+    "users": 889176
+  },
+  "official_baseline_matches": false,
+  "certification_ready": false,
+  "elapsed_s": 0.04,
+  "sample_only": true,
+  "not_full_corpus": true
+}

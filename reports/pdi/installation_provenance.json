@@ -1,0 +1,49 @@
+{
+  "scope": "Portable validation runtime, no system-wide installation or environment changes",
+  "pdi": {
+    "version": "9.4.0.0-343",
+    "home": "D:/tools/amazon-etl/pdi/9.4.0.0-343/data-integration",
+    "archive": "D:/tools/amazon-etl/downloads/pdi-ce-9.4.0.0-343.zip",
+    "bytes": 385517733,
+    "sha256": "e6804fae1a9aa66b92e781e9b2e835d72d56a6adc53dc03e429a847991a334e8",
+    "archive_source_kind": "Community preservation of the legacy Pentaho CE release; not an official Hitachi distribution endpoint",
+    "release_api": "https://api.github.com/repos/ambientelivre/legacy-pentaho-ce/releases/tags/pdi-ce-9.4.0.0-343",
+    "release_published_at": "2024-01-29T12:22:39Z",
+    "download_url": "https://github.com/ambientelivre/legacy-pentaho-ce/releases/download/pdi-ce-9.4.0.0-343/pdi-ce-9.4.0.0-343.zip",
+    "github_asset_digest": null,
+    "official_checksum_verified": false,
+    "checksum_limit": "The SHA256 above identifies the downloaded archive locally. The preservation asset exposes no publisher checksum, so it is not an official authenticity attestation.",
+    "zip_integrity": {"entries": 1241, "crc_bad_entry": null, "unsafe_paths": [], "top_level": "data-integration"},
+    "engine_jar_manifest": {
+      "Implementation-Version": "9.4.0.0-343",
+      "Implementation-Vendor": "Hitachi Vantara",
+      "Compile-Timestamp": "2022-11-08 07.50.27",
+      "Build-Jdk-Spec": "11"
+    },
+    "legacy_official_url": "https://privatefilesbucket-community-edition.s3.us-west-2.amazonaws.com/9.4.0.0-343/ce/client-tools/pdi-ce-9.4.0.0-343.zip",
+    "legacy_official_url_observation": "HTTP 404 during this verification session",
+    "official_launcher_reference": "https://github.com/pentaho/pentaho-kettle/blob/9.4/assemblies/static/src/main/resources-filtered/Spoon.bat",
+    "official_java_compatibility_reference": "https://pentaho.com/wp-content/uploads/2024/04/three-steps-to-install-pentaho-data-integration-ce_2.pdf"
+  },
+  "java": {
+    "version": "Temurin 11.0.32.1+1, Windows x64 JRE",
+    "home": "D:/tools/amazon-etl/java/temurin-11.0.32.1/jdk-11.0.32.1+1-jre",
+    "archive": "D:/tools/amazon-etl/downloads/OpenJDK11U-jre_x64_windows_hotspot_11.0.32.1_1.zip",
+    "bytes": 43578373,
+    "sha256": "f8c7da672f5dba36b6f870608820b6b598cfae91296929f1b8f21ef2f1e8a0dd",
+    "official_checksum_verified": true,
+    "official_api": "https://api.adoptium.net/v3/assets/latest/11/hotspot?architecture=x64&image_type=jre&os=windows&vendor=eclipse",
+    "download_url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.32.1%2B1/OpenJDK11U-jre_x64_windows_hotspot_11.0.32.1_1.zip",
+    "checksum_url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.32.1%2B1/OpenJDK11U-jre_x64_windows_hotspot_11.0.32.1_1.zip.sha256.txt",
+    "version_check_exit_code": 0
+  },
+  "reproduction": {
+    "verify_downloads": "Get-FileHash -Algorithm SHA256 -LiteralPath <archive-path>",
+    "extract": "Expand-Archive -LiteralPath <archive-path> -DestinationPath <new-version-specific-directory>",
+    "run_sample": "./scripts/verify_pdi_runtime.ps1 -PdiHome D:/tools/amazon-etl/pdi/9.4.0.0-343/data-integration -JavaHome D:/tools/amazon-etl/java/temurin-11.0.32.1/jdk-11.0.32.1+1-jre -EvidencePath reports/pdi/runtime_validation.json",
+    "refresh_manifest": ".venv/Scripts/python.exe pdi/build_artifacts.py",
+    "check_static": ".venv/Scripts/python.exe pdi/validate_artifacts.py"
+  },
+  "full_production_pipeline_executed": false,
+  "amazon_network_requests": 0
+}

@@ -1,0 +1,48 @@
+{
+  "source": "D:\\数据存储与管理\\reports\\ucsd2023_20261214\\inventory_matches.jsonl",
+  "source_sha256": "6f91f97b19a8ed89f48d8b513d96d0bc2dd4a7e0dfee423226e30d91d28daffd",
+  "policy": "Existing catalog exact-title and same-work credits rule; 2023 details Actors/Starring and Director/Directors are the only credit inputs. Existing movie mapping is never changed. Exact parent_asin equality requires independent product identity review.",
+  "eligible_products": 101278,
+  "counts": {
+    "missing_people": 31327,
+    "missing_title_year_or_excluded_product": 37557,
+    "no_independent_credit": 57661,
+    "supported_work_is_not_movie": 7927,
+    "ambiguous_credits": 1037,
+    "historical_year_conflict": 214
+  },
+  "candidate_statuses": {
+    "no_existing_work_mapping": 28004,
+    "consistent_with_existing_mapping": 6432,
+    "conflicts_with_existing_mapping": 3
+  },
+  "candidates": 34439,
+  "imdb_source_manifests": {
+    "title.basics.tsv.gz": {
+      "sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+      "bytes": 229134012,
+      "records": 12893340,
+      "gzip_crc_valid": true
+    },
+    "title.crew.tsv.gz": {
+      "sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+      "bytes": 83745626,
+      "records": 12893340,
+      "gzip_crc_valid": true
+    },
+    "name.basics.tsv.gz": {
+      "sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+      "bytes": 311847608,
+      "records": 15759432,
+      "gzip_crc_valid": true
+    },
+    "title.principals.tsv.gz": {
+      "sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+      "bytes": 789409421,
+      "records": 102643351,
+      "gzip_crc_valid": true
+    }
+  },
+  "output": "D:\\数据存储与管理\\reports\\ucsd2023_20261214\\imdb_work_candidates.jsonl",
+  "output_sha256": "c11edeba31f0179972bfd41721466759b4267a8aaf6d1e9a58d1a0c5fbd5e108"
+}

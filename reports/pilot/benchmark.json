@@ -1,0 +1,42 @@
+{
+  "sample_only": true,
+  "not_full_corpus": true,
+  "input_manifest": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\pilot\\sample.manifest.json",
+  "ingest": {
+    "file_id": "2aa2a6e44d625514a477bcdd3dcf7a19554b4729c969a373e273c1d11fae1230",
+    "run_id": "17a4b536-9928-44a7-b260-09d5585f84e6",
+    "status": "complete",
+    "record_count": 1000,
+    "valid_count": 1000,
+    "quarantine_count": 0,
+    "duplicate_count": 0,
+    "issue_count": 0,
+    "inserted_count": 1000,
+    "encoding": "latin-1",
+    "gzip_verified": true,
+    "elapsed_seconds": 0.083
+  },
+  "counts": {
+    "review": 1000,
+    "product": 16,
+    "reviewer": 982,
+    "quarantine": 0,
+    "logical_review": 1000,
+    "quality_issue": 0
+  },
+  "elapsed_seconds": 0.1401,
+  "reviews_per_second": 7135.8,
+  "rss_baseline_bytes": 28737536,
+  "rss_peak_bytes": 33484800,
+  "rss_increase_bytes": 4747264,
+  "sqlite_database_bytes": 2793472,
+  "sample_gzip_bytes": 434359,
+  "foreign_key_violations": [],
+  "python_version": "3.13.5",
+  "sqlite_version": "3.49.1",
+  "psutil_version": "7.2.2",
+  "extrapolation_is_estimate": true,
+  "linear_7911684_record_time_seconds_estimate": 1108.7,
+  "linear_database_bytes_estimate": 22101067727,
+  "extrapolation_caveat": "First 1000 records on a small fresh index are not representative of full-corpus throughput, size, or crawl success."
+}

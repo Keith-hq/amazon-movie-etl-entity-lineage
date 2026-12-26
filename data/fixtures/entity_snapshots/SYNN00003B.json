@@ -1,0 +1,15 @@
+{
+  "classification": "movie",
+  "directors": [
+    {
+      "external_id": "nm9300003",
+      "name": "Same Printed Name"
+    }
+  ],
+  "imdb_id": "tt9300003",
+  "notice": "SYNTHETIC TEST ONLY; not crawled data or human evaluation",
+  "product_id": "SYNN00003B",
+  "synthetic": true,
+  "title": "Synthetic Same Title 3",
+  "year": 2023
+}

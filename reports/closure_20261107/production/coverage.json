@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-11-07T11:14:17.885357+00:00",
+  "database": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+  "products": 253059,
+  "classified_products": {
+    "collection": 788,
+    "concert_other": 1426,
+    "movie": 8983,
+    "series": 2844,
+    "uncertain": 239018
+  },
+  "products_with_confirmed_work": 8983,
+  "identified_works": 8903,
+  "product_identification_rate": 0.03549765074547833,
+  "fields": {
+    "title": {
+      "denominator": 8903,
+      "source_backed": 8903,
+      "inferred": 0,
+      "missing": 0,
+      "untraced": 0,
+      "nonmissing": 8903,
+      "coverage_rate": 1.0
+    },
+    "original_title": {
+      "denominator": 8903,
+      "source_backed": 8903,
+      "inferred": 0,
+      "missing": 0,
+      "untraced": 0,
+      "nonmissing": 8903,
+      "coverage_rate": 1.0
+    },
+    "release_year": {
+      "denominator": 8903,
+      "source_backed": 8903,
+      "inferred": 0,
+      "missing": 0,
+      "untraced": 0,
+      "nonmissing": 8903,
+      "coverage_rate": 1.0
+    },
+    "release_date": {
+      "denominator": 8903,
+      "source_backed": 0,
+      "inferred": 0,
+      "missing": 8903,
+      "untraced": 0,
+      "nonmissing": 0,
+      "coverage_rate": 0.0
+    },
+    "release_precision": {
+      "denominator": 8903,
+      "source_backed": 8903,
+      "inferred": 0,
+      "missing": 0,
+      "untraced": 0,
+      "nonmissing": 8903,
+      "coverage_rate": 1.0
+    },
+    "release_region": {
+      "denominator": 8903,
+      "source_backed": 0,
+      "inferred": 0,
+      "missing": 8903,
+      "untraced": 0,
+      "nonmissing": 0,
+      "coverage_rate": 0.0
+    },
+    "release_type": {
+      "denominator": 8903,
+      "source_backed": 0,
+      "inferred": 0,
+      "missing": 8903,
+      "untraced": 0,
+      "nonmissing": 0,
+      "coverage_rate": 0.0
+    },
+    "date_semantics": {
+      "denominator": 8903,
+      "source_backed": 0,
+      "inferred": 0,
+      "missing": 8903,
+      "untraced": 0,
+      "nonmissing": 0,
+      "coverage_rate": 0.0
+    },
+    "imdb_id": {
+      "denominator": 8903,
+      "source_backed": 8903,
+      "inferred": 0,
+      "missing": 0,
+      "untraced": 0,
+      "nonmissing": 8903,
+      "coverage_rate": 1.0
+    },
+    "genres": {
+      "denominator": 8903,
+      "source_backed": 8883,
+      "inferred": 0,
+      "missing": 20,
+      "untraced": 0,
+      "nonmissing": 8883,
+      "coverage_rate": 0.9977535662136359
+    },
+    "directors": {
+      "denominator": 8903,
+      "source_backed": 8889,
+      "inferred": 0,
+      "missing": 14,
+      "untraced": 0,
+      "nonmissing": 8889,
+      "coverage_rate": 0.9984274963495451
+    },
+    "cast": {
+      "denominator": 8903,
+      "source_backed": 8903,
+      "inferred": 0,
+      "missing": 0,
+      "untraced": 0,
+      "nonmissing": 8903,
+      "coverage_rate": 1.0
+    },
+    "starring": {
+      "denominator": 8903,
+      "source_backed": 0,
+      "inferred": 0,
+      "missing": 8903,
+      "untraced": 0,
+      "nonmissing": 0,
+      "coverage_rate": 0.0
+    }
+  },
+  "entity_accuracy_certified": false,
+  "definitions": {
+    "denominator": "Distinct works in current confirmed product mappings; retired sources excluded.",
+    "source_backed": "Nonempty selected field with current original-source evidence; not independent human verification.",
+    "inferred": "Only explicitly marked inference supports the selected field; counted separately.",
+    "missing": "No current nonempty value; a year-only release keeps full release_date missing.",
+    "zero_denominator": "Rate is null when no eligible entities exist."
+  }
+}

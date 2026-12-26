@@ -1,0 +1,216 @@
+{
+  "updated_at": "2026-12-24T18:21:06.430758+00:00",
+  "final": true,
+  "target": 54164,
+  "already_done": 0,
+  "pending_at_start": 6,
+  "processed": 6,
+  "counts": {
+    "success": 3,
+    "not_found": 0,
+    "parse_failed": 0,
+    "blocked": 3,
+    "skipped": 0
+  },
+  "hosts": {
+    "www.amazon.com": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.co.uk": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.de": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.fr": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.it": {
+      "requests": 5,
+      "success": 2,
+      "blocked": 2,
+      "not_found": 1,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 1
+    },
+    "www.amazon.es": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.ca": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.com.au": {
+      "requests": 4,
+      "success": 0,
+      "blocked": 4,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 4
+    },
+    "www.amazon.co.jp": {
+      "requests": 4,
+      "success": 1,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.nl": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.se": {
+      "requests": 4,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 1,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.pl": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.com.be": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.in": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.com.mx": {
+      "requests": 4,
+      "success": 0,
+      "blocked": 4,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 4
+    },
+    "www.amazon.com.br": {
+      "requests": 4,
+      "success": 0,
+      "blocked": 4,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 4
+    },
+    "www.amazon.sg": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.ae": {
+      "requests": 4,
+      "success": 0,
+      "blocked": 4,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 4
+    },
+    "www.amazon.com.tr": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.sa": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.eg": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 3,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 3
+    },
+    "www.amazon.ie": {
+      "requests": 4,
+      "success": 0,
+      "blocked": 4,
+      "not_found": 0,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 4
+    }
+  },
+  "elapsed_seconds": 140.1
+}

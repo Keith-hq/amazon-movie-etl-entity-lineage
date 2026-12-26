@@ -1,0 +1,151 @@
+{
+  "notice": "All examples are synthetic development cases, not independent human evaluation. No acceptance metrics can be derived.",
+  "movie_merge_pairs": [
+    [
+      "SYNM00001A",
+      "SYNM00001B"
+    ],
+    [
+      "SYNM00002A",
+      "SYNM00002B"
+    ],
+    [
+      "SYNM00003A",
+      "SYNM00003B"
+    ],
+    [
+      "SYNM00004A",
+      "SYNM00004B"
+    ],
+    [
+      "SYNM00005A",
+      "SYNM00005B"
+    ]
+  ],
+  "movie_do_not_merge_pairs": [
+    [
+      "SYNN00001A",
+      "SYNN00001B"
+    ],
+    [
+      "SYNN00002A",
+      "SYNN00002B"
+    ],
+    [
+      "SYNN00003A",
+      "SYNN00003B"
+    ],
+    [
+      "SYNN00004A",
+      "SYNN00004B"
+    ],
+    [
+      "SYNN00005A",
+      "SYNN00005B"
+    ]
+  ],
+  "person_alias_merge_pairs": [
+    {
+      "left": {
+        "name": "Director 1",
+        "external_id": "nm9000001"
+      },
+      "right": {
+        "name": "D. 1",
+        "external_id": "nm9000001"
+      }
+    },
+    {
+      "left": {
+        "name": "Director 2",
+        "external_id": "nm9000002"
+      },
+      "right": {
+        "name": "D. 2",
+        "external_id": "nm9000002"
+      }
+    },
+    {
+      "left": {
+        "name": "Director 3",
+        "external_id": "nm9000003"
+      },
+      "right": {
+        "name": "D. 3",
+        "external_id": "nm9000003"
+      }
+    },
+    {
+      "left": {
+        "name": "Director 4",
+        "external_id": "nm9000004"
+      },
+      "right": {
+        "name": "D. 4",
+        "external_id": "nm9000004"
+      }
+    },
+    {
+      "left": {
+        "name": "Director 5",
+        "external_id": "nm9000005"
+      },
+      "right": {
+        "name": "D. 5",
+        "external_id": "nm9000005"
+      }
+    }
+  ],
+  "person_do_not_merge_pairs": [
+    {
+      "left": {
+        "name": "Same Printed Name",
+        "external_id": "nm9200001"
+      },
+      "right": {
+        "name": "Same Printed Name",
+        "external_id": "nm9300001"
+      }
+    },
+    {
+      "left": {
+        "name": "Same Printed Name",
+        "external_id": "nm9200002"
+      },
+      "right": {
+        "name": "Same Printed Name",
+        "external_id": "nm9300002"
+      }
+    },
+    {
+      "left": {
+        "name": "Same Printed Name",
+        "external_id": "nm9200003"
+      },
+      "right": {
+        "name": "Same Printed Name",
+        "external_id": "nm9300003"
+      }
+    },
+    {
+      "left": {
+        "name": "Same Printed Name",
+        "external_id": "nm9200004"
+      },
+      "right": {
+        "name": "Same Printed Name",
+        "external_id": "nm9300004"
+      }
+    },
+    {
+      "left": {
+        "name": "Same Printed Name",
+        "external_id": "nm9200005"
+      },
+      "right": {
+        "name": "Same Printed Name",
+        "external_id": "nm9300005"
+      }
+    }
+  ]
+}

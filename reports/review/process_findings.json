@@ -1,0 +1,41 @@
+{
+  "review_date": "2026-10-26",
+  "scope": "Code and observed-run review; these issues have not been repaired in this review",
+  "findings": [
+    {
+      "priority": "P1",
+      "file": "amazon_etl/entities.py",
+      "line": 566,
+      "title": "Interrupted integration leaves stale running audit state",
+      "evidence": "integrate commits a running entity_run before entering the batch and catches Exception only. KeyboardInterrupt/process termination does not reach the failed-state update. Production retains the second batch as running with no finished_at although its process is no longer active.",
+      "impact": "Operators cannot distinguish live processing from an interrupted batch using stored status alone. The first batch is committed; the second batch facts were rolled back.",
+      "next_action": "Handle graceful interruption and record interrupted state; add run ownership/heartbeat and reconcile abandoned runs on restart without changing committed evidence."
+    },
+    {
+      "priority": "P2",
+      "file": "amazon_etl/entities.py",
+      "line": 559,
+      "title": "Every metadata batch rechecks all warehouse foreign keys",
+      "evidence": "Each integrate call executes unscoped PRAGMA foreign_key_check. With 18 metadata batches this revisits the full raw-review warehouse repeatedly. Direct sqlite3.connect also uses the default small connection cache. This review confirmed the source lookup already uses ix_source_current and ix_assertion_source, so a missing lookup index has not been established as the cause.",
+      "impact": "Large repeated validation work can dominate integration time. Current runtime is insufficiently instrumented to separate row processing, selections, foreign keys and commit costs.",
+      "next_action": "Measure each phase, use table-scoped checks for changed entity relationships plus one mandatory full-warehouse acceptance check, and tune a bounded connection cache. Preserve correctness gates."
+    },
+    {
+      "priority": "P2",
+      "file": "scripts/run_production.ps1",
+      "line": 48,
+      "title": "Capture helper deletes diagnostic output on a failed stage",
+      "evidence": "Invoke-PythonCapture joins stdout/stderr into a temporary capture, then removes that capture when the process exit code is nonzero before throwing an exception.",
+      "impact": "A failed processing stage may lose the detailed evidence needed to reproduce and diagnose the failure.",
+      "next_action": "Keep uniquely named failure logs and record their location and hash before exiting."
+    },
+    {
+      "priority": "P1",
+      "file": "reports/real_evidence/agent_verified_examples.json",
+      "title": "Source identity examples do not establish all required semantic cases",
+      "evidence": "Only one movie cross-ASIN pair is present. The five person cross-source examples all have source_name equal to canonical_name, so they do not demonstrate alias resolution. Distinct IMDb person records can include upstream duplicates.",
+      "impact": "The assignment's five cross-version cases, five alias cases and independent semantic evaluation remain unsatisfied.",
+      "next_action": "Collect source-evidenced name variants and additional editions, independently label the candidates and verify hard-case coverage and actual merged clusters."
+    }
+  ]
+}

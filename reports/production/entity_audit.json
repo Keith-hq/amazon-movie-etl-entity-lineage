@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": {
+    "foreign_keys": true,
+    "selection_evidence": true,
+    "canonical_fields": true,
+    "member_evidence": true,
+    "date_consistency": true,
+    "production_sources": true
+  },
+  "counts": {
+    "movie": 8903,
+    "person": 12647,
+    "product_movie": 18050,
+    "movie_person": 19066,
+    "product_edition": 53550,
+    "field_assertion": 1331484,
+    "field_selection": 456016,
+    "source_record": 137443,
+    "synthetic_source_records": 0
+  },
+  "errors": [],
+  "scope": "Canonical fields and current evidence; synthetic approval applies only to an isolated fixture database."
+}

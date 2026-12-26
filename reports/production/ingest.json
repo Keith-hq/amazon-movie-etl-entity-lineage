@@ -1,0 +1,19 @@
+{
+  "file_id": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+  "sha256": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+  "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz",
+  "url": "https://snap.stanford.edu/data/movies.txt.gz",
+  "bytes": 3321791660,
+  "acquired_at": "2026-10-24T16:32:23+00:00",
+  "encoding": "latin-1",
+  "encoding_decision": "Strict UTF-8 fails at decompressed byte 446514; Latin-1 is a reversible byte-to-codepoint mapping. Original compressed bytes remain authoritative; no bytes discarded.",
+  "uncompressed_bytes": 9332887470,
+  "gzip_verified": 1,
+  "status": "complete",
+  "parser_version": "snap-stream-v1.0.1",
+  "record_count": 7911684,
+  "valid_count": 7911684,
+  "quarantine_count": 0,
+  "completed_at": "2026-10-25T16:34:36+00:00",
+  "error": null
+}

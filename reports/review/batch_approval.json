@@ -1,0 +1,73 @@
+{
+  "approval_id": "user_batch_20261105T084142552886Z",
+  "recorded_at": "2026-11-05T08:41:42.552886+00:00",
+  "reviewer": "用户（本会话明确批量确认）",
+  "statement": "我已完成人工复核，我对你的初评没有意见，初评完全可以接受，你批量处理吧",
+  "authorization_source": "direct_user_message_in_current_conversation",
+  "workflow": "ai_assisted_human_review",
+  "confirmation_mode": "explicit_batch_acceptance",
+  "ai_summary_sha256": "32dd948d8317c8ade50450f816f043b162fc8d8906c93dee366c2077cac87f84",
+  "entities": {
+    "movie": {
+      "file": "evaluation/movie_pairs.jsonl",
+      "sha256": "c339213dde0fa59d03f46c6646fd75430046f508154dc6a2b98f105c0fa7d07b",
+      "ai_source_sha256": "004fbe713f60cbb19a16d001e033866b66e091a340f10854321aa4c6d837e3bf",
+      "positive_labels": 24,
+      "negative_labels": 77,
+      "metrics": {
+        "entity_type": "movie",
+        "pairs": 101,
+        "pending_pairs": 5,
+        "excluded_development_examples": 38,
+        "ai_assisted_human_reviewed_pairs": 101,
+        "tp": 23,
+        "fp": 0,
+        "fn": 1,
+        "tn": 77,
+        "precision": 1.0,
+        "recall": 0.9583333333333334,
+        "f1": 0.9787234042553191,
+        "review_rate": 0.009900990099009901,
+        "zero_denominator_policy": "undefined metrics are null",
+        "errors": [
+          {
+            "pair_id": "movie_c03a5d01b644d47731f8",
+            "predicted": "review",
+            "label": true
+          }
+        ],
+        "scope": "Human-reviewed sample only; AI suggestions were visible for the reported AI-assisted pairs. Not a blind independent assessment; does not establish population accuracy, held-out status or human provenance automatically."
+      }
+    },
+    "person": {
+      "file": "evaluation/person_pairs.jsonl",
+      "sha256": "4d4ec47bc0374b69817960d05fa6cbda411941360bb53615c2f6ce93eb5fd9d3",
+      "ai_source_sha256": "5f8952a0d5ae0877646816329e5a61a8e90fdba9e36129fffce51c56e00b00fb",
+      "positive_labels": 24,
+      "negative_labels": 83,
+      "metrics": {
+        "entity_type": "person",
+        "pairs": 107,
+        "pending_pairs": 93,
+        "excluded_development_examples": 11,
+        "ai_assisted_human_reviewed_pairs": 107,
+        "tp": 24,
+        "fp": 0,
+        "fn": 0,
+        "tn": 83,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "review_rate": 0.0,
+        "zero_denominator_policy": "undefined metrics are null",
+        "errors": [],
+        "scope": "Human-reviewed sample only; AI suggestions were visible for the reported AI-assisted pairs. Not a blind independent assessment; does not establish population accuracy, held-out status or human provenance automatically."
+      }
+    }
+  },
+  "blind_independent_evaluation": false,
+  "population_accuracy_certified": false,
+  "held_out_status": "New biography sample not used for rule development; prior queues held-out independence not certified; development examples excluded.",
+  "scope": "User explicitly reported completing review and accepted AI first-pass verdicts. Only determinate evaluation candidates receive labels. Development examples excluded; uncertain pairs retain null labels. Consent is transcribed, not a per-pair UI event. No new production/PDI verification or matcher tuning is implied.",
+  "backup_directory": "evaluation/backups/user_batch_20261105T084142552886Z"
+}

@@ -1,0 +1,1013 @@
+{
+  "passed": true,
+  "identity": {
+    "db": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+    "inputs": {
+      "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\combined_metadata.jsonl": "abff1dc5a9d351c8985dcc5e464f96b9855e8e1c75aaa8a66b0a369189e68513",
+      "D:\\数据存储与管理\\reports\\closure_20261107\\production\\live_metadata.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "matcher_sha256": "3e9ba34b3a601234f9f497a735ea6253483b4e640a558cba96a4fd23f04c9563"
+  },
+  "completed_by": "T04",
+  "db_mtime_ns": 1794046361919683500,
+  "database_state": {
+    "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite": [
+      26206371840,
+      1794046361919683500
+    ],
+    "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite-wal": [
+      541174392,
+      1794046359021089100
+    ]
+  },
+  "result": {
+    "batches": [
+      {
+        "status": "completed",
+        "input": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\combined_metadata.jsonl",
+        "records": 106658,
+        "batches": 107,
+        "batch_results": [
+          {
+            "run_id": "entity_9f0e34ee4223438eaed4f0b32f3032e0",
+            "status": "completed",
+            "input_sha256": "e15586471056281fa1931baa4c51bf680202f0c7c3f2f5309fbc4d126dd6d7c0",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_f5eb591af44642c8a64ed8a8bf9a1da4",
+            "status": "completed",
+            "input_sha256": "efa7f268d8c7fca088a6097d31536338ac1cd5a94e3c177dd61db07644d1db24",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_4a870b82b61542dbb63d5071326318be",
+            "status": "completed",
+            "input_sha256": "9f630031d3b6a91020ed335492c8efb0d4221c7d04eb43dfecb9817f35c3a456",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_300c9e256bc74a79957e4550ef79636e",
+            "status": "completed",
+            "input_sha256": "053fc1bfbf235b290c084a4a1983b7c60c714964ea5af0a67c798c58776bc29d",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_443b0b8fb7de41d5b47844289eada68b",
+            "status": "completed",
+            "input_sha256": "070e2c597b88b7d7e60f24637d83aa0c5db741b11403262585be3bd802601d23",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_47a2800ee6db4c8aa478fd5e0b181f33",
+            "status": "completed",
+            "input_sha256": "89006e4ecf68035387b272268319d4c08ca1a7673db101bb7313656000d4f279",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_3d832f86b7f6462ea25cef9b3ad7243d",
+            "status": "completed",
+            "input_sha256": "710eec34f3194c2cb6858275424a04039f3da55a027c7610aea92666022d5cd7",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_135e05eef5fa41ada2961af45933876e",
+            "status": "completed",
+            "input_sha256": "d5c5bb65181e6178f69d6433517b3461ffe1910f15d7339ead2691fd9b7b8e75",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_bf298f58eb294d78a9e7daee313285a8",
+            "status": "completed",
+            "input_sha256": "fed6aa68266b9c7f84a9842356ddd29ac65d380c05bff84c3498623ab87e60e3",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_62dc74eb36e248ba9910fe431340dab0",
+            "status": "completed",
+            "input_sha256": "e2ad3aeca19df866e9d843bc9816f30df9d2c7e30b21a34ee4ae7ee28e3797d0",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_b47b98ecc19740bcbd3645809ae45080",
+            "status": "completed",
+            "input_sha256": "08b3a70da617dc45bec6390dbe552814fbe1ad8f20bb0a4331a45d82382293fe",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_4eb3bd88e0f64b5f90a57c9bf58be89a",
+            "status": "completed",
+            "input_sha256": "928a116d9321612c4bdd07b0f2cde7544126a613b40f96bc61b622a30c3499f8",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_eb676c7051d144a8a104861bf0be7ebb",
+            "status": "completed",
+            "input_sha256": "414b7a1c638d14576aa406f8c736674ff281c20a5a634136f82e0dbd60a04cf2",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_1b406bcfdcd94cb18055c95e52911f94",
+            "status": "completed",
+            "input_sha256": "371fa970c613b1c4c9580c667a986d6b3238de4f80f4ea3b68d9489e8a28a3a8",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_17bdb73ef00c45cd97421d78dd7721df",
+            "status": "completed",
+            "input_sha256": "b53c3842ac52687a39b4155aa1be94caa4933113deeb66d1da99fa41c332cc2d",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_1dad21a97ae3489ea13e1d1a6a0e30a4",
+            "status": "completed",
+            "input_sha256": "9e639b882ce018453aa33b5d21a88d22d9936ea9e41368caadbf79fc1d8f135f",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_31accc6320d1457fad3a6093a924f4b0",
+            "status": "completed",
+            "input_sha256": "26c3004d78364d2e6452aa3ce6c64fe1a7b48810cd6e2390535f66813d11d4d5",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_30811073562e47c9bf14e8a5b768179a",
+            "status": "completed",
+            "input_sha256": "f7f75f0a6e0680d0f2c2d86ce11c800e7166cc52b34d0a45e6cbcdca5d40988f",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_7646f28cf8eb4438a95c33729310886a",
+            "status": "completed",
+            "input_sha256": "3323c3535c9a23f9bfc410cfa3c0d8206230659a7d4c270961143df4d7ed8780",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_f2ad40fb7f3b463493470b51038b8d9e",
+            "status": "completed",
+            "input_sha256": "b37f4ea0d58bca5bf1a84abbfc1fb98fcbee55e7d9a917a3e61f0401e454bce6",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_777ff1b2ceef4b27aa22baca90d47fa2",
+            "status": "completed",
+            "input_sha256": "125fbab9e87a9b3d30b564b7f96c3324e9cef4aa33ec07431395439f50ca1b82",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_8af3360d3cc04d70b120a5289411f4b3",
+            "status": "completed",
+            "input_sha256": "018beb98c306df5a99c085ddb08301419b379b909cfc5174c305435b55c25570",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_3d2d028e9fee4e26bb1b2d5fc85cad60",
+            "status": "completed",
+            "input_sha256": "7e50e8563babd0ddc13612d49aea25ae635d0b4415cfd3513e0e0671a916824b",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_64cd84a3b5934753b420a9d22ed965e9",
+            "status": "completed",
+            "input_sha256": "7207a8ca5904753c49cf843d14e312c93b851c4e0a9cd148f21357eebd7468ff",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_abb842c8809847c5be7dcad60da6ad91",
+            "status": "completed",
+            "input_sha256": "e3c1b5fcde1f7753cb5dbd9d974046a85cb2cb9104f1913c843b7f727a97398b",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_822f82e0b6f64ea1af458940ddbfc647",
+            "status": "completed",
+            "input_sha256": "a3cdcdba0ecaa7b6d76e282ac6a4a3c4adc8359abf979ce62a6e30a336aa87d4",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_01f81fcc19c548eeb6b941685960f8cf",
+            "status": "completed",
+            "input_sha256": "3e161a22df3af00969eaf73747723017ac831e64a57b255d26a252f5b05b6997",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_6c3f968606d2491082a22b916ce969f5",
+            "status": "completed",
+            "input_sha256": "7853d59b9470adda8b6f40f5b0e2dd6beef85a1390effec937f6933537d83d3b",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_41e5b64d5df640a2bf3b4dbe02a00fc5",
+            "status": "completed",
+            "input_sha256": "f5e42b76891f7f83ef8aef07d23d7cc4372d038498b4f89b633ad4adaeb07231",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_bdc9009e7bc54da19ca9f0219c55fc31",
+            "status": "completed",
+            "input_sha256": "62d5a48e0d790b30475fc681cf739806b42f4b8dc1a9572ff219b29fa5d585c2",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_887d99d425184b099db6c2ee9acd9500",
+            "status": "completed",
+            "input_sha256": "55f0ddecadcd94781933ed765e637ddb5cae47090ec6511b45731645d254f774",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_50caf543237b46e99000e41f35924209",
+            "status": "completed",
+            "input_sha256": "fd2a5a328899dd6173d60dc48a4c5f611b61b8fdd244b5bb173bd200f7296aae",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_3b0a178e4a6548cdbe763b164b7edece",
+            "status": "completed",
+            "input_sha256": "788ceaa98d113ad13bdecdd994653d218fedb4d1eafc79ccb682074b4b338230",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_9df9189a142f46bfaf6e8e57fee0c7c0",
+            "status": "completed",
+            "input_sha256": "62f3a688ca39de7f8e58bd0fe4dad06d1e99fc1d0601d0fca5b471f4a5a657d3",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_9ff065a0670a45238eadd62b205c827c",
+            "status": "completed",
+            "input_sha256": "30370be290868841edffde830c4c0b09944411092044db6b768b729fdf8cbd92",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_ca155353adb44598a7fe99eb2e847db9",
+            "status": "completed",
+            "input_sha256": "7c19f5fa20e89d6c063d367471c344a730e235871bef9199293b776842608c6d",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_4e18989038794d7898e5682d90d94e77",
+            "status": "completed",
+            "input_sha256": "5298f454bb84f5644443b1a38497d94975be14061bd7c39878e3bf16fb521e3e",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_bed4cc3d23e749088ce16d01e4421210",
+            "status": "completed",
+            "input_sha256": "08835ed25539e9b591cf0fd169b7e66b0203ccba89b23998bd03b9eec282bfbe",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_d676ef545fed4a8c832929bc165093f4",
+            "status": "completed",
+            "input_sha256": "4fbf03cfb204f332c9b959737c14226beb3af3a2d1d0f82ea12b8580bc35896a",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_62a59d19e9ae48bab4b6fdad23612ec7",
+            "status": "completed",
+            "input_sha256": "08d9a666f0743dc88230ff46ba5ee8661b42b0594deab856bdfdd74c9162a97b",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_e95723bb928a4c2aa2c69130decaee7d",
+            "status": "completed",
+            "input_sha256": "54a30216fa7525de039f02429cb8928c75fa30f088668543f71c37862a7ab0e6",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_77fd6f7f09ac41cfb495a3c027f40911",
+            "status": "completed",
+            "input_sha256": "2d6b0e8fe82b3a243cf270f99c7a10e11a0127f1b0516d5f4b56a1e1e1ed4e03",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_502b94a5c8de49489dce3081186d3ec9",
+            "status": "completed",
+            "input_sha256": "bc5e7d57fa026912c42d9a4507c4a13a10e027a0998bf40aa5a05ce247d5107a",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_b271522322064305961930ac4d301996",
+            "status": "completed",
+            "input_sha256": "ffedb58ae91eb3a45f6c419471f1e86f952b044ec21ac9f68fe8b1c42c5b5c1a",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_86a42b436d9340b7b667546bc352b314",
+            "status": "completed",
+            "input_sha256": "66bcd3c987e72a25c90dca75981502b4e5a9afa1e78974696481784a0e232cb2",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_1a5d6cce78234d8f997499ffaf3fc7fa",
+            "status": "completed",
+            "input_sha256": "d6d573f9956ec1000c8030d04970c79d65ce9a44ede1ec17f2f4a32b604283ef",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_82f20e50198b46bd8649a4ae7f13c46e",
+            "status": "completed",
+            "input_sha256": "71c0fbf598532395eb8b17c0c7b964b7c991cd4438f3d176538afb4dd574dac2",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_0f70a6c41c9643a2853add7a8549cf47",
+            "status": "completed",
+            "input_sha256": "d1969c9471eb3a0db6edbba19c801b3bb5bc2db87c6d8b917a8ef5cff4766d4b",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_b151d3c9c71a4e928202ed92ecf68217",
+            "status": "completed",
+            "input_sha256": "c70de509c5f5cb357df101834c81504bcdf67e56d219d62c590e030409c6be4d",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_8781ae31c5f948aeba377ec031d5ece9",
+            "status": "completed",
+            "input_sha256": "15f5dc34deaaf9d0e55bf31dc007d09857739daaee27b2acceed375b5244e058",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_a2a7c072f35f461ea626cc89264b5412",
+            "status": "completed",
+            "input_sha256": "55eda6ffbe71b4c31eebc3047b138a890d0108fb4892e8364b2e4d9a8dc29388",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_d911be94e6fc4b9ebcfaf5d6783c552d",
+            "status": "completed",
+            "input_sha256": "4d56147d3230ac2c2ee1f455590752aecf10953d5030a58257316ee684af4bcb",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_3abcbd8e2f7244e7a83f06caf3ea109f",
+            "status": "completed",
+            "input_sha256": "97f81de57cbc5ac4f3145bce426bc367440cce459e4ca30c60121fe3bcc78148",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_74fab4da8515426da8e1eb49e924f3e6",
+            "status": "completed",
+            "input_sha256": "fb2dab50c86778f1f69e6fff1e122721e0cc204dc9689a852ff81074f97421e2",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_541ebd10912f4867a6805eb49da4e3ea",
+            "status": "completed",
+            "input_sha256": "91931ef7b4f5d70390f074410d04fde645a6438f8ff616c923b1af91741588d9",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_b2a1f79409fe4c9b90c916c82f0765f2",
+            "status": "completed",
+            "input_sha256": "5e1dd1773e743227ca4663a66ccfca681acf5e7a239f460cc1cd097d51eb0d10",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_8b48b6050419403fb96e61a4a95497ff",
+            "status": "completed",
+            "input_sha256": "92f1fc7e13e9f1dc1b4a5d1bc3f335b08bd302a98c4d9f1b49a0f8a9c451bda5",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_90b198659215418b8afc6ef125369899",
+            "status": "completed",
+            "input_sha256": "f8f09be40f6e071b0c497998c3a5f73c4d86728cd90860cb6ce125aacd7bb60c",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_0002031f627c4ea2ab004575221c9ce7",
+            "status": "completed",
+            "input_sha256": "54fb4901a772e7e6d41f2e1ac34019201bcfb2c301be8e2d768578750c32fff7",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_7f5210ab8f4b4d5d9416dfc4e15f6837",
+            "status": "completed",
+            "input_sha256": "ae28c7bb943c6201bf095dae242dc1d68440780f4a39b1a1f87fe14de5258dd1",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_ea3426f217df4c968ee5efa0c5ba08c4",
+            "status": "completed",
+            "input_sha256": "7e5f7ac5daceb0628bd916033b5f304d2412638724627aca8616f5155e720b8f",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_33a5b2aa9e0142ce9167cd8853500f39",
+            "status": "completed",
+            "input_sha256": "2061a0eab6d2e3936149fd295652e94512751fc4f2172dbbada62bb52348b725",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_46de2604aea54fb38eb41741ff2bc1da",
+            "status": "completed",
+            "input_sha256": "8b04a2f806b9c41622b21ce387440f95f6eb2d4c468d2ad56793efeefa3e1565",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_729a6fb6ba49453eb14275d757809453",
+            "status": "completed",
+            "input_sha256": "6b7f9eef927e5f61b75d23f432fe1a0c63b5f78329cbe9c0885bd8bad441b291",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_993dff87d0044a47944400fea3bf9304",
+            "status": "completed",
+            "input_sha256": "8d487656af369058d0c851c9a5facb73276d2ed03c09f04845be88b03b25a11e",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_3a19d71ea4074fd8adea2ad89a789cb9",
+            "status": "completed",
+            "input_sha256": "075d77ad0ea8cf78e00bf69e47aede387a6b02b6ccb3834ebad3ff3521c99765",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_0ecb4d63d8a1448898e94797bfd72b80",
+            "status": "completed",
+            "input_sha256": "4a8d4c7fcc2374c1b8d55e06aa19151a25b7f30053245b38e4820ade6f9ed82a",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_441c92033c7a4ac1b22e5c25ceb2e05e",
+            "status": "completed",
+            "input_sha256": "5008fc089aac45abf8ed8839f944a2da847b34e5821989d386ee6fd9787c1fea",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_4aded2a7b67c4cdd92b9210658177c76",
+            "status": "completed",
+            "input_sha256": "ac8a693bba5156abb66c61373bcb43193ac1ae9e52b22e1339ac932af03e046c",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_66f85f702fe54338b0c248e4429b8670",
+            "status": "completed",
+            "input_sha256": "0399321510a6436ca077e6ec1442181c18f7877a4dd172f642d7a7e354d66bde",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_699d236969d04397a7e4478e844b21a1",
+            "status": "completed",
+            "input_sha256": "e618f5277a4b153c8289b4be41bce96cd467d5039e662691171b6444603b248c",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_e85ee5ea1f8a445baad0fe5b0a4eb201",
+            "status": "completed",
+            "input_sha256": "16fcd3398ebe00c2315645374ca370e030048e5307b697ce479ee60d8f8b635d",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_a7725b775b6d4c1aa4acb5de6b4a5b80",
+            "status": "completed",
+            "input_sha256": "417f68618db73c12e9fb64f3154fac7b6f714ccd71bed648f99b5bd172cc7139",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_f65853a70a7847478522debe61bfb5fa",
+            "status": "completed",
+            "input_sha256": "435545d60707806b54bc564b00c22cf5ad117fbc17033ee4ea36684ce4d87f40",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_0563e7ef35514877bc1be6996e71d5c5",
+            "status": "completed",
+            "input_sha256": "41de2f05583f85483dbe88fd26c2891d39518b59ed0eaaf8d0b64b4872af1873",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_afe6dafe46cd461496a49fd576567236",
+            "status": "completed",
+            "input_sha256": "a0b32917c6be9a19f1b7272c2fa81268e6e7dcb3d7c43f30c6f1052adb59f5ab",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_f8b10ac895de4cd78ca6ea5e2062ef4d",
+            "status": "completed",
+            "input_sha256": "50b5e766527b2c6b0cc6670a9fb9cca0aca1e9ef1d9bef4c666711895f57b83a",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_0140e961b79b4f8583fa7b7db1774599",
+            "status": "completed",
+            "input_sha256": "955c577ecac57a711c0b7b44c9b49247ca29779c9c2188dae48eeba162b83730",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_2a995dc009af47f49b83ef43e5dafd49",
+            "status": "completed",
+            "input_sha256": "19ceb1268df9a0bc2e5ea076f391d5434a42fac8003a7b6bce3feaed83ed0ef5",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_4585e0f5ea224e98b6ddfcbaca074210",
+            "status": "completed",
+            "input_sha256": "aa53fddebb85bafc262a67202a805f05163c1eae7e8884facf2f6cf2b768d51e",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_2b86abbb7fc446248400bf03de110e07",
+            "status": "completed",
+            "input_sha256": "6ff67ec95bc218a88e7988e8a15e2afe791ad354114199366a3955e2b5903cb8",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_c9c4136fddb246508d4ed44c6e1b3524",
+            "status": "completed",
+            "input_sha256": "593e4d212c35953b38ff8cafda30592f12e9ceaec6f22065bc22534a4bee312b",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_8989cbacf7fa4bb5b05c4f8711f7f9b1",
+            "status": "completed",
+            "input_sha256": "b88b5b2b336ab963d17e2f8731646ce717f43c5acc8c8a70dfaef8f157adcd1b",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_eea27ba4ac944b73a70bd5240f0d8979",
+            "status": "completed",
+            "input_sha256": "8ed80b8b10bd64abe6ef9ae1e275d67eb8dd8764a168a06237a1c53fcc03d28c",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_dc8e76c52f3247cf8b379a369db4f8bf",
+            "status": "completed",
+            "input_sha256": "5cead22b5fb659868ddb5ca5181a10e4716c9756063c7a4d431b77833fb1f585",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_04838d58cb484206aca7128158dbc08a",
+            "status": "completed",
+            "input_sha256": "dc83ab4b2ab156dba0a52f25dbb768a3ebc2de9712cb6a885cb4889baeb5ac5d",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_673f61455a3045fcaefcc1c5acece046",
+            "status": "completed",
+            "input_sha256": "0569068e68d22aaf8314b4de5fc3a012b84e6a26d2a7132860d10b6342a99d8d",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_86b967b5b1674243b7e6d3d5d7070315",
+            "status": "completed",
+            "input_sha256": "8b985daa0c5bea3bbd45e9c7d5213a362adc5204a541079b3d8d566076a28c65",
+            "inserted_count": 0,
+            "updated_count": 0,
+            "quarantined_count": 0,
+            "merged_count": 0
+          },
+          {
+            "run_id": "entity_5edffbf0594e42fcbda58c68c1ecae8e",
+            "status": "completed",
+            "input_sha256": "a8c1531c5701f75644a53228759a56bb7ce8c5af21eda19f6a23a8e9364a1957",
+            "inserted_count": 86,
+            "updated_count": 2397,
+            "quarantined_count": 0,
+            "merged_count": 715
+          },
+          {
+            "run_id": "entity_ae054f91292f496d98ef647724558e36",
+            "status": "completed",
+            "input_sha256": "cac7641f0da3811abd5b4aeb0defab122be8b324954c8716d88cf08bd497c054",
+            "inserted_count": 0,
+            "updated_count": 7101,
+            "quarantined_count": 0,
+            "merged_count": 2084
+          },
+          {
+            "run_id": "entity_40d11b46b6a745c28c39175de4da87ef",
+            "status": "completed",
+            "input_sha256": "3f25591bb3b9f0949fe5bb3b887953d0315b320924b257ad2fbfd34497e79220",
+            "inserted_count": 0,
+            "updated_count": 6983,
+            "quarantined_count": 0,
+            "merged_count": 2073
+          },
+          {
+            "run_id": "entity_42f4ee046641474889fa1c7d4a9d6624",
+            "status": "completed",
+            "input_sha256": "e3ec3215a7eb07a9fc6d3779735553945841dac18b16524fe0515545282fa7a2",
+            "inserted_count": 0,
+            "updated_count": 7023,
+            "quarantined_count": 0,
+            "merged_count": 2043
+          },
+          {
+            "run_id": "entity_e75d178d47f64238a41954232aee52b3",
+            "status": "completed",
+            "input_sha256": "f9edd1843c6679707159ba553f27df1e5e1bc4a12d32c052257e6f5ddd181819",
+            "inserted_count": 0,
+            "updated_count": 7043,
+            "quarantined_count": 0,
+            "merged_count": 2067
+          },
+          {
+            "run_id": "entity_a70d468adedb42b185f47aee3e25dc9a",
+            "status": "completed",
+            "input_sha256": "702773680d1f214e789921a1335316215787b92984c7898ef6e7f488035becdf",
+            "inserted_count": 0,
+            "updated_count": 7110,
+            "quarantined_count": 0,
+            "merged_count": 2064
+          },
+          {
+            "run_id": "entity_e2d74865317d4ce898ee230913bb1124",
+            "status": "completed",
+            "input_sha256": "cfe6bbfb85e96f6c81956788c3f8db838a897ad1ffd5a4f17df85c836caa2630",
+            "inserted_count": 0,
+            "updated_count": 7083,
+            "quarantined_count": 0,
+            "merged_count": 2069
+          },
+          {
+            "run_id": "entity_47a724ce96884ffcbb7a7637c9e64bb6",
+            "status": "completed",
+            "input_sha256": "3aa0e61e6759ba239c982b0a1ab3b5518b78b102527b698ba44b57bd91f117b2",
+            "inserted_count": 0,
+            "updated_count": 7291,
+            "quarantined_count": 0,
+            "merged_count": 2051
+          },
+          {
+            "run_id": "entity_a52c268be52c40c2abe24344476efbaa",
+            "status": "completed",
+            "input_sha256": "59b3a13c0a6d5d38930be7f098a64e213b3494e1f4707b968711c62173decf7e",
+            "inserted_count": 0,
+            "updated_count": 7291,
+            "quarantined_count": 0,
+            "merged_count": 2051
+          },
+          {
+            "run_id": "entity_14c139ebb0c54299a57fa8de66355c82",
+            "status": "completed",
+            "input_sha256": "826245624ebf0c1a096d5ee4fb415d44310beba264ec02ad88f2cd529e8d421c",
+            "inserted_count": 0,
+            "updated_count": 7376,
+            "quarantined_count": 0,
+            "merged_count": 2089
+          },
+          {
+            "run_id": "entity_4b13cbcbb7c04154b7a3cb4162bb3d4d",
+            "status": "completed",
+            "input_sha256": "3baabfe9dce08a166c9bfdf9517754d6fffd3ff75037658c551aeafaf576076f",
+            "inserted_count": 0,
+            "updated_count": 7324,
+            "quarantined_count": 0,
+            "merged_count": 2056
+          },
+          {
+            "run_id": "entity_18881d7ce88e46d5b9de16d58afafb30",
+            "status": "completed",
+            "input_sha256": "dbcbb6839debe29be73d6de92b0234b21f732b60dade18cb36e5583f3253c9f5",
+            "inserted_count": 0,
+            "updated_count": 7342,
+            "quarantined_count": 0,
+            "merged_count": 2049
+          },
+          {
+            "run_id": "entity_2a45046e3ae64a5a91a56bd257e616a3",
+            "status": "completed",
+            "input_sha256": "9bc98d442a575e8b8fbc38da720bbbf91cd7b6a728610063428a81c17f9bb48c",
+            "inserted_count": 0,
+            "updated_count": 7401,
+            "quarantined_count": 0,
+            "merged_count": 2086
+          },
+          {
+            "run_id": "entity_163c8ae06d47440da2e70e6dfee4c31e",
+            "status": "completed",
+            "input_sha256": "1e80281524c546cb3d3fbe398e8f698e45ebc1fad39c6acf43d2d71e6e379d83",
+            "inserted_count": 0,
+            "updated_count": 7398,
+            "quarantined_count": 0,
+            "merged_count": 2059
+          },
+          {
+            "run_id": "entity_49961e7910e144ee9095dd520c102c2f",
+            "status": "completed",
+            "input_sha256": "640d2256e660d78d50d908bccaee0816bbae393c8cc39e15dc5276581c0346b6",
+            "inserted_count": 0,
+            "updated_count": 7338,
+            "quarantined_count": 0,
+            "merged_count": 2058
+          },
+          {
+            "run_id": "entity_ff04e75464e94bf89e445ef2e2af8795",
+            "status": "completed",
+            "input_sha256": "3b508f8292852dc66e726073ba1e0e42ac4ba535a49cf99dbbbbdae9ced059b6",
+            "inserted_count": 0,
+            "updated_count": 7282,
+            "quarantined_count": 0,
+            "merged_count": 2088
+          },
+          {
+            "run_id": "entity_a637d2268028460184d6a81ea10ceac6",
+            "status": "completed",
+            "input_sha256": "be815b22351f016a6988ca65f523627657e86a92ce7448de5624875b4a4345b3",
+            "inserted_count": 0,
+            "updated_count": 7165,
+            "quarantined_count": 0,
+            "merged_count": 2066
+          },
+          {
+            "run_id": "entity_4a2b633e9aea4113a09a3fd3dda6019b",
+            "status": "completed",
+            "input_sha256": "1ca43a3b4b8b4eb3004a1db2ee3b0a4b2a0c3688ae12bbf8211bc7c507c8b9bf",
+            "inserted_count": 0,
+            "updated_count": 7476,
+            "quarantined_count": 0,
+            "merged_count": 2108
+          },
+          {
+            "run_id": "entity_378fca0af365440586936104fb11f7c7",
+            "status": "completed",
+            "input_sha256": "abd6613a35d64382e8d48ce6a2f3e73a9e6fec77a1f2d40f5dac0c2545a1405b",
+            "inserted_count": 0,
+            "updated_count": 4794,
+            "quarantined_count": 0,
+            "merged_count": 1362
+          }
+        ],
+        "inserted_count": 86,
+        "updated_count": 130218,
+        "quarantined_count": 0,
+        "merged_count": 37238
+      },
+      {
+        "status": "completed",
+        "input": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\live_metadata.jsonl",
+        "records": 0,
+        "batches": 0,
+        "batch_results": [],
+        "inserted_count": 0,
+        "updated_count": 0,
+        "quarantined_count": 0,
+        "merged_count": 0
+      }
+    ]
+  }
+}

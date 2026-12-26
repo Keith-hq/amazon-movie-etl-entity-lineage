@@ -1,0 +1,19 @@
+{
+  "updated_at": "2026-12-25T06:21:01.744325+00:00",
+  "final": true,
+  "target": 53756,
+  "already_done": 0,
+  "pending_at_start": 20,
+  "processed": 20,
+  "counts": {
+    "success": 14,
+    "not_found": 5,
+    "parse_failed": 1,
+    "blocked": 0
+  },
+  "elapsed_seconds": 34.0,
+  "hosts": [
+    "www.amazon.co.jp",
+    "www.amazon.com.au"
+  ]
+}

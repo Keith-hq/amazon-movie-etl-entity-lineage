@@ -1,0 +1,44 @@
+{
+  "metrics": {
+    "entity_type": "person",
+    "pairs": 120,
+    "pending_pairs": 0,
+    "excluded_development_examples": 0,
+    "ai_assisted_human_reviewed_pairs": 120,
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "review_rate": 0.0,
+    "zero_denominator_policy": "undefined metrics are null",
+    "errors": [],
+    "scope": "Human-reviewed sample only; AI suggestions were visible for the reported AI-assisted pairs. Not a blind independent assessment; does not establish population accuracy, held-out status or human provenance automatically."
+  },
+  "strata": {
+    "documented_typographic_alias": {
+      "pairs": 53,
+      "positive": 53,
+      "decisions": {
+        "auto_merge": 53
+      }
+    },
+    "initials_punctuation_alias": {
+      "pairs": 7,
+      "positive": 7,
+      "decisions": {
+        "auto_merge": 7
+      }
+    },
+    "same_name_incompatible_biographies": {
+      "pairs": 60,
+      "positive": 0,
+      "decisions": {
+        "do_not_merge": 60
+      }
+    }
+  },
+  "errors": []
+}

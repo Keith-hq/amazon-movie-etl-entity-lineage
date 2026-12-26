@@ -1,0 +1,15 @@
+{
+  "classification": "movie",
+  "directors": [
+    {
+      "external_id": "nm9200003",
+      "name": "Same Printed Name"
+    }
+  ],
+  "imdb_id": "tt9200003",
+  "notice": "SYNTHETIC TEST ONLY; not crawled data or human evaluation",
+  "product_id": "SYNN00003A",
+  "synthetic": true,
+  "title": "Synthetic Same Title 3",
+  "year": 1983
+}

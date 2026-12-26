@@ -1,0 +1,513 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<transformation>
+  <info>
+    <name>AUDIT</name>
+    <description>独立全源统计审计与gzip校验</description>
+    <extended_description>Adapter invokes the versioned Python stage with a single control row; no full dataset is cached in PDI</extended_description>
+    <trans_version>1.0.0</trans_version>
+    <trans_type>Normal</trans_type>
+    <directory>/</directory>
+    <size_rowset>1000</size_rowset>
+    <sleep_time_empty>50</sleep_time_empty>
+    <sleep_time_full>50</sleep_time_full>
+    <unique_connections>N</unique_connections>
+    <feedback_shown>Y</feedback_shown>
+    <feedback_size>50000</feedback_size>
+    <using_thread_priorities>N</using_thread_priorities>
+    <parameters>
+      <parameter>
+        <name>PROJECT_ROOT</name>
+        <default_value />
+        <description>Required absolute path</description>
+      </parameter>
+      <parameter>
+        <name>PYTHON_EXE</name>
+        <default_value />
+        <description>Required absolute path</description>
+      </parameter>
+      <parameter>
+        <name>POWERSHELL_EXE</name>
+        <default_value>powershell.exe</default_value>
+        <description>Execution setting</description>
+      </parameter>
+      <parameter>
+        <name>DB_PATH</name>
+        <default_value />
+        <description>Required absolute path</description>
+      </parameter>
+      <parameter>
+        <name>SOURCE_PATH</name>
+        <default_value />
+        <description>Required absolute path</description>
+      </parameter>
+      <parameter>
+        <name>SNAPSHOT_DIR</name>
+        <default_value />
+        <description>Required absolute path</description>
+      </parameter>
+      <parameter>
+        <name>METADATA_PATH</name>
+        <default_value />
+        <description>Required absolute path</description>
+      </parameter>
+      <parameter>
+        <name>REPORT_DIR</name>
+        <default_value />
+        <description>Required absolute path</description>
+      </parameter>
+      <parameter>
+        <name>CRAWL_LIMIT</name>
+        <default_value>100</default_value>
+        <description>Execution setting</description>
+      </parameter>
+    </parameters>
+  </info>
+  <notepads />
+  <order>
+    <hop>
+      <from>Resolve parameters</from>
+      <to>Execute Python stage</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Execute Python stage</from>
+      <to>Stage completed</to>
+      <enabled>Y</enabled>
+    </hop>
+  </order>
+  <step>
+    <name>Resolve parameters</name>
+    <type>GetVariable</type>
+    <description>Python adapter; see manifest.json</description>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <GUI>
+      <xloc>100</xloc>
+      <yloc>120</yloc>
+      <draw>Y</draw>
+    </GUI>
+    <fields>
+      <field>
+        <name>process</name>
+        <variable>${POWERSHELL_EXE}</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg0</name>
+        <variable>-NoProfile</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg1</name>
+        <variable>-NonInteractive</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg2</name>
+        <variable>-ExecutionPolicy</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg3</name>
+        <variable>Bypass</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg4</name>
+        <variable>-File</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg5</name>
+        <variable>${PROJECT_ROOT}/pdi/invoke_stage.ps1</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg6</name>
+        <variable>-Stage</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg7</name>
+        <variable>AUDIT</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg8</name>
+        <variable>-ProjectRoot</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg9</name>
+        <variable>${PROJECT_ROOT}</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg10</name>
+        <variable>-PythonExe</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg11</name>
+        <variable>${PYTHON_EXE}</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg12</name>
+        <variable>-DbPath</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg13</name>
+        <variable>${DB_PATH}</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg14</name>
+        <variable>-SourcePath</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg15</name>
+        <variable>${SOURCE_PATH}</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg16</name>
+        <variable>-SnapshotDir</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg17</name>
+        <variable>${SNAPSHOT_DIR}</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg18</name>
+        <variable>-MetadataPath</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg19</name>
+        <variable>${METADATA_PATH}</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg20</name>
+        <variable>-ReportDir</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg21</name>
+        <variable>${REPORT_DIR}</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg22</name>
+        <variable>-CrawlLimit</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+      <field>
+        <name>arg23</name>
+        <variable>${CRAWL_LIMIT}</variable>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal />
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+    </fields>
+  </step>
+  <step>
+    <name>Execute Python stage</name>
+    <type>ExecProcess</type>
+    <description>Python adapter; see manifest.json</description>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <GUI>
+      <xloc>340</xloc>
+      <yloc>120</yloc>
+      <draw>Y</draw>
+    </GUI>
+    <processfield>process</processfield>
+    <resultfieldname>stdout</resultfieldname>
+    <errorfieldname>stderr</errorfieldname>
+    <exitvaluefieldname>exit_code</exitvaluefieldname>
+    <failwhennotsuccess>Y</failwhennotsuccess>
+    <outputlinedelimiter>
+</outputlinedelimiter>
+    <argumentsInFields>Y</argumentsInFields>
+    <argumentFields>
+      <argumentField>
+        <argumentFieldName>arg0</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg1</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg2</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg3</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg4</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg5</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg6</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg7</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg8</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg9</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg10</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg11</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg12</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg13</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg14</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg15</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg16</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg17</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg18</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg19</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg20</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg21</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg22</argumentFieldName>
+      </argumentField>
+      <argumentField>
+        <argumentFieldName>arg23</argumentFieldName>
+      </argumentField>
+    </argumentFields>
+  </step>
+  <step>
+    <name>Stage completed</name>
+    <type>Dummy</type>
+    <description>Python adapter; see manifest.json</description>
+    <distribute>Y</distribute>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <GUI>
+      <xloc>580</xloc>
+      <yloc>120</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step_error_handling />
+  <slave-step-copy-partition-distribution />
+  <slave_transformation>N</slave_transformation>
+</transformation>

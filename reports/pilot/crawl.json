@@ -1,0 +1,53 @@
+{
+  "sample_only": true,
+  "not_full_corpus": true,
+  "selected_asins": 100,
+  "database": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\pilot\\crawl.sqlite",
+  "snapshot_directory": "D:\\datasets\\amazon-movie-etl-entity-lineage\\pilot_snapshots",
+  "command": [
+    "D:\\python\\program\\python.exe",
+    "-m",
+    "amazon_etl",
+    "crawl",
+    "--db",
+    "reports\\pilot\\crawl.sqlite",
+    "--snapshots",
+    "D:\\datasets\\amazon-movie-etl-entity-lineage\\pilot_snapshots",
+    "--limit",
+    "100",
+    "--delay",
+    "5"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 505.418,
+  "result": {
+    "session_id": "e47c26c6-df87-4132-866b-c0495932efcf",
+    "selected_products": 100,
+    "network_requests_including_robots_retries_redirects": 101,
+    "attempt_status_distribution": {
+      "blocked": 93,
+      "parse_failed": 7
+    },
+    "elapsed_seconds": 504.225,
+    "delay_seconds": 5.0,
+    "concurrency": 1,
+    "robots_obey": true,
+    "retry_cap": 1,
+    "scope": "bounded_live_trial",
+    "rule_version": "product-page-v1.0.0"
+  },
+  "stdout_path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\pilot\\crawl.stdout.log",
+  "stderr_path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\pilot\\crawl.stderr.log",
+  "inventory_manifest": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\pilot\\crawl_inventory.json",
+  "runtime_versions": {
+    "python": "3.13.5",
+    "scrapy": "2.13.4",
+    "twisted": "25.5.0",
+    "environment": "System Python; this first real pilot predates the pinned project venv Scrapy 2.19.0. Retained as actual evidence, not silently relabeled."
+  },
+  "success_count": 0,
+  "success_rate_all_selected_products": 0.0,
+  "classification_note": "93 verification/robot pages and 7 parse failures; none falsely recorded as a successful product page. This bounded pilot does not estimate success for every historical ASIN.",
+  "linear_full_attempt_time_hours_estimate": 355.28,
+  "extrapolation_note": "Mathematical extrapolation at this pilot throughput only; excludes different network behavior, retries, backoff, page parsing and policy changes; not a collection commitment."
+}

@@ -1,0 +1,36 @@
+{
+  "updated_at": "2026-12-25T15:42:41.230489+00:00",
+  "final": true,
+  "target": 51045,
+  "already_done": 0,
+  "pending_at_start": 3,
+  "processed": 3,
+  "counts": {
+    "success": 0,
+    "not_found": 3,
+    "parse_failed": 0,
+    "blocked": 0,
+    "skipped": 0
+  },
+  "hosts": {
+    "www.amazon.com": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 0,
+      "not_found": 3,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 0
+    },
+    "www.amazon.co.jp": {
+      "requests": 3,
+      "success": 0,
+      "blocked": 0,
+      "not_found": 3,
+      "parse_failed": 0,
+      "error": 0,
+      "level": 0
+    }
+  },
+  "elapsed_seconds": 10.0
+}

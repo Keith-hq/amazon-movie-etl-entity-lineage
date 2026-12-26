@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-14T05:44:58.525402+00:00",
+  "input_sha256": "c11edeba31f0179972bfd41721466759b4267a8aaf6d1e9a58d1a0c5fbd5e108",
+  "source_database": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+  "consistent_product_candidates": 6432,
+  "already_present_credit_occurrences": 12384,
+  "duplicate_new_credit_occurrences": 448,
+  "new_unique_credits": 17717,
+  "new_cast_credits": 17717,
+  "new_director_credits": 0,
+  "works_with_new_credits": 6025,
+  "existing_mapping_conflicts": [
+    {
+      "product_id": "B000AYQO1U",
+      "imdb_id": "tt0276053",
+      "existing_mapping_imdb_ids": [
+        "tt0325056"
+      ],
+      "metadata_record_number": 67322,
+      "metadata_raw_record_sha256": "be0fae6d240f49e6083a3cc34eee3e1bd4bca7c67807f78ccc8c853839edc33b"
+    },
+    {
+      "product_id": "B00009KNX1",
+      "imdb_id": "tt0492492",
+      "existing_mapping_imdb_ids": [
+        "tt0164895"
+      ],
+      "metadata_record_number": 283911,
+      "metadata_raw_record_sha256": "c0beb7ed660d316c642a01ef14d86a94151f429a3ccb1043b2c6baf327b7dba8"
+    },
+    {
+      "product_id": "B00008V2UR",
+      "imdb_id": "tt0093115",
+      "existing_mapping_imdb_ids": [
+        "tt0099697"
+      ],
+      "metadata_record_number": 717866,
+      "metadata_raw_record_sha256": "25206c5323b40909d75b14a109085e1d6ec7f74420303b3fac2ba380a56d1caa"
+    }
+  ],
+  "output": "D:\\数据存储与管理\\reports\\ucsd2023_20261214\\existing_work_new_credits.jsonl",
+  "output_sha256": "10bb8fecf24225ebf24480d1de532376abd654a5a175f14ee325593646d4d80d",
+  "scope": "Evidence for credits of already mapped IMDb works; not yet integrated into the production database and not independently human reviewed."
+}

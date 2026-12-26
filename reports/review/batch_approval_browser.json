@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "generated_at": "2026-11-05T08:53:00.147Z",
+  "approval_id": "user_batch_20261105T084142552886Z",
+  "checks": [
+    {
+      "entity": "movie",
+      "approved": 101,
+      "served_hash_matches": true,
+      "provenance_roundtrip": true
+    },
+    {
+      "entity": "person",
+      "approved": 107,
+      "served_hash_matches": true,
+      "provenance_roundtrip": true
+    }
+  ],
+  "project_labels_written": false,
+  "site_http_status": 200
+}

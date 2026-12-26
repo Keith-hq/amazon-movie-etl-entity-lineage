@@ -1,0 +1,911 @@
+{
+  "sample_only": true,
+  "not_full_corpus": true,
+  "full_original_gzip_verified": false,
+  "source_url": "https://snap.stanford.edu/data/movies.txt.gz",
+  "original_prefix_sha256": "2edf072e63abe825248637b27f0ecf0b0db4e33f57e9e5fa65387e9c409ac188",
+  "source_prefix": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz.chunks\\00000.bin",
+  "selection": "First 100 distinct ASINs in complete source records from first gzip chunk; distinct from review-1000 benchmark database",
+  "selected_products": [
+    {
+      "product_id": "B003AI2VGA",
+      "source_record_number": 1,
+      "raw_start_line": 1,
+      "raw_end_line": 8,
+      "raw_start_offset": 0,
+      "raw_end_offset": 2106,
+      "raw_record_sha256": "f1bfc43aaa9ba5646d56c165c5115b7d787b6978fe5665ad8f9774644a684dd5"
+    },
+    {
+      "product_id": "B00006HAXW",
+      "source_record_number": 8,
+      "raw_start_line": 64,
+      "raw_end_line": 71,
+      "raw_start_offset": 11087,
+      "raw_end_offset": 13021,
+      "raw_record_sha256": "450a5616eb348dad7189df811f9d62f31e97edfce363180113b456ce0718d690"
+    },
+    {
+      "product_id": "B00004CQT3",
+      "source_record_number": 21,
+      "raw_start_line": 181,
+      "raw_end_line": 188,
+      "raw_start_offset": 25129,
+      "raw_end_offset": 26066,
+      "raw_record_sha256": "6bfa276645923eb9ed8f26c3ee61e412cba7507b4940a802794f38277b7fb1c1"
+    },
+    {
+      "product_id": "B00004CQT4",
+      "source_record_number": 45,
+      "raw_start_line": 397,
+      "raw_end_line": 404,
+      "raw_start_offset": 45716,
+      "raw_end_offset": 46016,
+      "raw_record_sha256": "5fbfff707e744f2da2d79d4a20a97b8973c5ab479ddf9950d2f61aecda7c12a8"
+    },
+    {
+      "product_id": "B006JIUN2W",
+      "source_record_number": 50,
+      "raw_start_line": 442,
+      "raw_end_line": 449,
+      "raw_start_offset": 47830,
+      "raw_end_offset": 48430,
+      "raw_record_sha256": "cbe14e07ea8a9748dd5a08b5e7feee69e105c0052832d23cbf4ffe1a08b3a3e9"
+    },
+    {
+      "product_id": "B0078V2LCY",
+      "source_record_number": 51,
+      "raw_start_line": 451,
+      "raw_end_line": 458,
+      "raw_start_offset": 48431,
+      "raw_end_offset": 51885,
+      "raw_record_sha256": "332b2b6de91691ea0821aa3f1e321ed6db5788577350f37fe3ad9c87308ec6e1"
+    },
+    {
+      "product_id": "B003ZG3GAM",
+      "source_record_number": 53,
+      "raw_start_line": 469,
+      "raw_end_line": 476,
+      "raw_start_offset": 52227,
+      "raw_end_offset": 52955,
+      "raw_record_sha256": "486eada024e5e30a2f3de61218c1b3d2b72b33464517676232072da653cf5153"
+    },
+    {
+      "product_id": "B004BH1TN0",
+      "source_record_number": 54,
+      "raw_start_line": 478,
+      "raw_end_line": 485,
+      "raw_start_offset": 52956,
+      "raw_end_offset": 54283,
+      "raw_record_sha256": "7c7b1738aab50d7e7e81dccb3f0d4efa234bbedfe834471e0e58ab2853aaec9b"
+    },
+    {
+      "product_id": "B0071AD95K",
+      "source_record_number": 63,
+      "raw_start_line": 559,
+      "raw_end_line": 566,
+      "raw_start_offset": 58924,
+      "raw_end_offset": 59496,
+      "raw_record_sha256": "09c3f3b33f6ebd9ff7a80b91190363156200913835a7d8a03a1dba3bad31b995"
+    },
+    {
+      "product_id": "B000063W1R",
+      "source_record_number": 72,
+      "raw_start_line": 640,
+      "raw_end_line": 647,
+      "raw_start_offset": 66303,
+      "raw_end_offset": 66873,
+      "raw_record_sha256": "452b66de26fa1d58f985a62066701db01337b31339da894bdac52ebd3096108f"
+    },
+    {
+      "product_id": "B000NDFLWG",
+      "source_record_number": 382,
+      "raw_start_line": 3430,
+      "raw_end_line": 3437,
+      "raw_start_offset": 390921,
+      "raw_end_offset": 393593,
+      "raw_record_sha256": "9003bddc7de11d055635bd2d4dbe3f6091df02cd6a3414ec53b3b7eda619f40d"
+    },
+    {
+      "product_id": "B000WI23KA",
+      "source_record_number": 399,
+      "raw_start_line": 3583,
+      "raw_end_line": 3590,
+      "raw_start_offset": 411977,
+      "raw_end_offset": 413074,
+      "raw_record_sha256": "d21dadf9edf1357462876e36e86cb636425cbec2ecc22ebe7d99299b237398a9"
+    },
+    {
+      "product_id": "B008FPU7AA",
+      "source_record_number": 405,
+      "raw_start_line": 3637,
+      "raw_end_line": 3644,
+      "raw_start_offset": 430929,
+      "raw_end_offset": 432606,
+      "raw_record_sha256": "0d1ff69db9db8530bd870e8197d206d6007535e0ae8e4eed4d5b0427843103a7"
+    },
+    {
+      "product_id": "0790747324",
+      "source_record_number": 417,
+      "raw_start_line": 3745,
+      "raw_end_line": 3752,
+      "raw_start_offset": 451047,
+      "raw_end_offset": 451562,
+      "raw_record_sha256": "1b0ee9d17cf7de4331c2347350f2619d05e58303c9c59cdc284bf5d8b5b35904"
+    },
+    {
+      "product_id": "B007NF02Q2",
+      "source_record_number": 606,
+      "raw_start_line": 5446,
+      "raw_end_line": 5453,
+      "raw_start_offset": 668330,
+      "raw_end_offset": 671989,
+      "raw_record_sha256": "30b3b04f2897e7375432b58399f12e14a3e4ed83398d8dbb8b6440e574dcc576"
+    },
+    {
+      "product_id": "B0001G6PZC",
+      "source_record_number": 607,
+      "raw_start_line": 5455,
+      "raw_end_line": 5462,
+      "raw_start_offset": 671990,
+      "raw_end_offset": 675842,
+      "raw_record_sha256": "f8ca78a647c51ba984931cad9a8abe11424f7e2518e7bc0591af30047c62ff40"
+    },
+    {
+      "product_id": "B000IZJR3I",
+      "source_record_number": 1152,
+      "raw_start_line": 10360,
+      "raw_end_line": 10367,
+      "raw_start_offset": 1446998,
+      "raw_end_offset": 1448077,
+      "raw_record_sha256": "627f2fee8a986c56d2e7ca8638a53ee2b848bd5625279733a50fe8b18b98b62d"
+    },
+    {
+      "product_id": "B0023S4A12",
+      "source_record_number": 1158,
+      "raw_start_line": 10414,
+      "raw_end_line": 10421,
+      "raw_start_offset": 1456065,
+      "raw_end_offset": 1460623,
+      "raw_record_sha256": "07a1eef515db401764ff7f6474ec95c013f74f931ecd73522828ab466a024092"
+    },
+    {
+      "product_id": "B0070225F4",
+      "source_record_number": 1168,
+      "raw_start_line": 10504,
+      "raw_end_line": 10511,
+      "raw_start_offset": 1469081,
+      "raw_end_offset": 1469499,
+      "raw_record_sha256": "2bbf462a09961feea9fcdd36e716fcebd03b9972e5c4e1aaf7d87b6e7f0c7e76"
+    },
+    {
+      "product_id": "6300157423",
+      "source_record_number": 1169,
+      "raw_start_line": 10513,
+      "raw_end_line": 10520,
+      "raw_start_offset": 1469500,
+      "raw_end_offset": 1470121,
+      "raw_record_sha256": "93ed5040e790e8965856520e34c2982181b78e8290b48195872ee0d8ef9885d6"
+    },
+    {
+      "product_id": "B000OIOSF6",
+      "source_record_number": 1171,
+      "raw_start_line": 10531,
+      "raw_end_line": 10538,
+      "raw_start_offset": 1472103,
+      "raw_end_offset": 1472483,
+      "raw_record_sha256": "522fef03448b623cb297431fc09bdc261831495b50b6b6d5524532b2daa39ab8"
+    },
+    {
+      "product_id": "1562229567",
+      "source_record_number": 1172,
+      "raw_start_line": 10540,
+      "raw_end_line": 10547,
+      "raw_start_offset": 1472484,
+      "raw_end_offset": 1473043,
+      "raw_record_sha256": "81e4880f9e9bd6a078a38f5aaaca20fe00e8a4a594f1a2b6d68b034e6f0e21e5"
+    },
+    {
+      "product_id": "1888617047",
+      "source_record_number": 1173,
+      "raw_start_line": 10549,
+      "raw_end_line": 10556,
+      "raw_start_offset": 1473044,
+      "raw_end_offset": 1475014,
+      "raw_record_sha256": "19f44b4b66f18cac755b184391b68ae9a943cf176ff3a70c1ce80112113ca1f7"
+    },
+    {
+      "product_id": "B002OHDRF2",
+      "source_record_number": 1176,
+      "raw_start_line": 10576,
+      "raw_end_line": 10583,
+      "raw_start_offset": 1476478,
+      "raw_end_offset": 1476946,
+      "raw_record_sha256": "f443b79ffcc90bc5f4fac2e821e61568664c814704aa9a22a53f025ac1dcee2e"
+    },
+    {
+      "product_id": "B000OIOSFG",
+      "source_record_number": 1580,
+      "raw_start_line": 14212,
+      "raw_end_line": 14219,
+      "raw_start_offset": 2020406,
+      "raw_end_offset": 2021040,
+      "raw_record_sha256": "ddcc149e31b21d23682ff8ea89aeff99633f3c01914fd77ad2af15799ac06e71"
+    },
+    {
+      "product_id": "B004TWOX26",
+      "source_record_number": 1581,
+      "raw_start_line": 14221,
+      "raw_end_line": 14228,
+      "raw_start_offset": 2021041,
+      "raw_end_offset": 2022733,
+      "raw_record_sha256": "95fdd33543383f9b21dea629200fb4a38451947f2ead30c51d3212350525ec68"
+    },
+    {
+      "product_id": "B004XSUBE0",
+      "source_record_number": 1586,
+      "raw_start_line": 14266,
+      "raw_end_line": 14273,
+      "raw_start_offset": 2030815,
+      "raw_end_offset": 2031215,
+      "raw_record_sha256": "67e41a76b23a6bd09de8702dfb540f5288b3fe5f062693b8abcb6690a42a928a"
+    },
+    {
+      "product_id": "B004ZWHZUC",
+      "source_record_number": 1587,
+      "raw_start_line": 14275,
+      "raw_end_line": 14282,
+      "raw_start_offset": 2031216,
+      "raw_end_offset": 2031654,
+      "raw_record_sha256": "e155b108842c599f183bd5576f66d26ee0ef2d1390ae6e8b6ca7b40b6ce29b66"
+    },
+    {
+      "product_id": "B001CCMLR0",
+      "source_record_number": 1589,
+      "raw_start_line": 14293,
+      "raw_end_line": 14300,
+      "raw_start_offset": 2032140,
+      "raw_end_offset": 2032632,
+      "raw_record_sha256": "2083da58611de47184376dacc707358dd11c926b7504d645647f21fae98534a7"
+    },
+    {
+      "product_id": "6300147967",
+      "source_record_number": 1590,
+      "raw_start_line": 14302,
+      "raw_end_line": 14309,
+      "raw_start_offset": 2032633,
+      "raw_end_offset": 2037310,
+      "raw_record_sha256": "56457f0e155e88516a24cb8ca6ac81ac078cc3db03cfeabbe4c832218b27f02a"
+    },
+    {
+      "product_id": "B00004CQTP",
+      "source_record_number": 1628,
+      "raw_start_line": 14644,
+      "raw_end_line": 14651,
+      "raw_start_offset": 2065109,
+      "raw_end_offset": 2065824,
+      "raw_record_sha256": "b32ffd4ffdc3b35affd2db579673a15d2395e3bc9828d5369cedd7a5b9409406"
+    },
+    {
+      "product_id": "630436119X",
+      "source_record_number": 1654,
+      "raw_start_line": 14878,
+      "raw_end_line": 14885,
+      "raw_start_offset": 2083656,
+      "raw_end_offset": 2084516,
+      "raw_record_sha256": "b96018c7aa93c1ed9ef1898aae60630c0e967087afd6311425622adf8a130526"
+    },
+    {
+      "product_id": "B001GBPZRU",
+      "source_record_number": 1672,
+      "raw_start_line": 15040,
+      "raw_end_line": 15047,
+      "raw_start_offset": 2095487,
+      "raw_end_offset": 2097149,
+      "raw_record_sha256": "2d658f54a53a370fe681b751864c806c7045c97216220b60204353b61872847e"
+    },
+    {
+      "product_id": "B0050QNO2K",
+      "source_record_number": 1699,
+      "raw_start_line": 15283,
+      "raw_end_line": 15290,
+      "raw_start_offset": 2121253,
+      "raw_end_offset": 2121620,
+      "raw_record_sha256": "f6e29ba067b553d5db0bfe08dc20598ead1a11aaed6040fbd393074ce9b4f4ee"
+    },
+    {
+      "product_id": "6305508569",
+      "source_record_number": 1701,
+      "raw_start_line": 15301,
+      "raw_end_line": 15308,
+      "raw_start_offset": 2121950,
+      "raw_end_offset": 2123291,
+      "raw_record_sha256": "fc0f62751d2caac817da3374171528b666ce041127cc30d8a2895364b5e5ece6"
+    },
+    {
+      "product_id": "B000056PNI",
+      "source_record_number": 1704,
+      "raw_start_line": 15328,
+      "raw_end_line": 15335,
+      "raw_start_offset": 2125596,
+      "raw_end_offset": 2126200,
+      "raw_record_sha256": "e5d88b5ffdf5b828b40e0733eb253b86d40a96bd0a7f36c11ccaf573231f838c"
+    },
+    {
+      "product_id": "0800103688",
+      "source_record_number": 1706,
+      "raw_start_line": 15346,
+      "raw_end_line": 15353,
+      "raw_start_offset": 2126802,
+      "raw_end_offset": 2127121,
+      "raw_record_sha256": "0476e3ce7087ac38d68c1aaa8a11426a858c8346bf4133dacdaf71708ffa0253"
+    },
+    {
+      "product_id": "B0092MDYV4",
+      "source_record_number": 1783,
+      "raw_start_line": 16039,
+      "raw_end_line": 16046,
+      "raw_start_offset": 2206303,
+      "raw_end_offset": 2209566,
+      "raw_record_sha256": "9905e40af5de455ad18a01e0a6bded50b2e6c19cec81e0e854eb87c7e7e8e16b"
+    },
+    {
+      "product_id": "B00004CQTF",
+      "source_record_number": 1791,
+      "raw_start_line": 16111,
+      "raw_end_line": 16118,
+      "raw_start_offset": 2217673,
+      "raw_end_offset": 2218739,
+      "raw_record_sha256": "9f9f8c627c85eced53de014e1bd7f5836b246647a4afa0e68989ceaa1ef69d43"
+    },
+    {
+      "product_id": "B000056PNH",
+      "source_record_number": 1828,
+      "raw_start_line": 16444,
+      "raw_end_line": 16451,
+      "raw_start_offset": 2267729,
+      "raw_end_offset": 2268690,
+      "raw_record_sha256": "5351293f5b7277c4f212abbc46593b59a1f3e186cccd0380386d9a8d15375b66"
+    },
+    {
+      "product_id": "B000CDSS86",
+      "source_record_number": 1830,
+      "raw_start_line": 16462,
+      "raw_end_line": 16469,
+      "raw_start_offset": 2269410,
+      "raw_end_offset": 2272087,
+      "raw_record_sha256": "3c926e848618542b87d90b298ebbc17da78a07c8b8ca92a87de95d3def51c3a0"
+    },
+    {
+      "product_id": "B0036Q2RR4",
+      "source_record_number": 1860,
+      "raw_start_line": 16732,
+      "raw_end_line": 16739,
+      "raw_start_offset": 2293085,
+      "raw_end_offset": 2293534,
+      "raw_record_sha256": "c08198eae6cb9e0dd52eb9b6fe83f848956d4f8592d4ce79ed53ca7e771e607d"
+    },
+    {
+      "product_id": "B0006FFRD4",
+      "source_record_number": 1861,
+      "raw_start_line": 16741,
+      "raw_end_line": 16748,
+      "raw_start_offset": 2293535,
+      "raw_end_offset": 2294553,
+      "raw_record_sha256": "7d0322ca8abb5fe679ea03dc658f9a5ac668f1783386f1725f9e4758b081fb4b"
+    },
+    {
+      "product_id": "B0016OLXN2",
+      "source_record_number": 1863,
+      "raw_start_line": 16759,
+      "raw_end_line": 16766,
+      "raw_start_offset": 2295027,
+      "raw_end_offset": 2295430,
+      "raw_record_sha256": "26c4ce2b5f83bb79d2504614f9b0304e236749757d5455438ffb97ad6022d59a"
+    },
+    {
+      "product_id": "B0009Y2LTU",
+      "source_record_number": 2051,
+      "raw_start_line": 18451,
+      "raw_end_line": 18458,
+      "raw_start_offset": 2468201,
+      "raw_end_offset": 2469238,
+      "raw_record_sha256": "d9a3efc1239ca40b02d838f2cc4c6f190c7c7b215407411d65f98fa2bde48c21"
+    },
+    {
+      "product_id": "B0000060T0",
+      "source_record_number": 2053,
+      "raw_start_line": 18469,
+      "raw_end_line": 18476,
+      "raw_start_offset": 2470064,
+      "raw_end_offset": 2470825,
+      "raw_record_sha256": "ad8b6f5033976f5162434f23c7287713c20b7dd86b2a5da4e33f33537e35861d"
+    },
+    {
+      "product_id": "6303257933",
+      "source_record_number": 2054,
+      "raw_start_line": 18478,
+      "raw_end_line": 18485,
+      "raw_start_offset": 2470826,
+      "raw_end_offset": 2471582,
+      "raw_record_sha256": "76f329218c897b89185d6fa985e681f38f92f8ac3cd0712aaec5404516fb069c"
+    },
+    {
+      "product_id": "B002B900BM",
+      "source_record_number": 2204,
+      "raw_start_line": 19828,
+      "raw_end_line": 19835,
+      "raw_start_offset": 2640356,
+      "raw_end_offset": 2642802,
+      "raw_record_sha256": "85a53797885938791a24c4c381c86226eb3daac3edc2629ff9c22e7753152907"
+    },
+    {
+      "product_id": "6301248546",
+      "source_record_number": 2206,
+      "raw_start_line": 19846,
+      "raw_end_line": 19853,
+      "raw_start_offset": 2643945,
+      "raw_end_offset": 2644272,
+      "raw_record_sha256": "a3296bf25c2b7ec869fbb29b37ffc8f03f4a0a6dc65fc2d8f499b9255d3335bd"
+    },
+    {
+      "product_id": "B003BUAP10",
+      "source_record_number": 2207,
+      "raw_start_line": 19855,
+      "raw_end_line": 19862,
+      "raw_start_offset": 2644273,
+      "raw_end_offset": 2645480,
+      "raw_record_sha256": "580f777f386918226ca11aa75bfc8c10c511b9af6ea937df40dcde73919a36d5"
+    },
+    {
+      "product_id": "630187837X",
+      "source_record_number": 2210,
+      "raw_start_line": 19882,
+      "raw_end_line": 19889,
+      "raw_start_offset": 2646204,
+      "raw_end_offset": 2647092,
+      "raw_record_sha256": "d3a90c1d107b45f4ad3be4b5a660508278510e78c116b9e820f7aa0ab8ae1b75"
+    },
+    {
+      "product_id": "B0036BDQ38",
+      "source_record_number": 2211,
+      "raw_start_line": 19891,
+      "raw_end_line": 19898,
+      "raw_start_offset": 2647093,
+      "raw_end_offset": 2648088,
+      "raw_record_sha256": "751bc2a6672378aeb0fbf0a9253f86b9ca435fbb6f6bfe9a97c51931a5439be9"
+    },
+    {
+      "product_id": "6304286961",
+      "source_record_number": 2215,
+      "raw_start_line": 19927,
+      "raw_end_line": 19934,
+      "raw_start_offset": 2649698,
+      "raw_end_offset": 2650147,
+      "raw_record_sha256": "7c9cc28a315839e0d6343eb499aede863554821e0065bcd2ae00aa57d8919ec1"
+    },
+    {
+      "product_id": "6302139724",
+      "source_record_number": 2362,
+      "raw_start_line": 21250,
+      "raw_end_line": 21257,
+      "raw_start_offset": 2864210,
+      "raw_end_offset": 2864796,
+      "raw_record_sha256": "cd3cd3815f18644018264463838722ba764d4c7355856edd7ae2b66cf5e08683"
+    },
+    {
+      "product_id": "B0002BO0V2",
+      "source_record_number": 2365,
+      "raw_start_line": 21277,
+      "raw_end_line": 21284,
+      "raw_start_offset": 2866604,
+      "raw_end_offset": 2867054,
+      "raw_record_sha256": "89efea17ca732746109ad3550a1bd8d1f7451e947280b411fd307b43758bc345"
+    },
+    {
+      "product_id": "B000063W82",
+      "source_record_number": 2369,
+      "raw_start_line": 21313,
+      "raw_end_line": 21320,
+      "raw_start_offset": 2869672,
+      "raw_end_offset": 2870390,
+      "raw_record_sha256": "6308e77740dc80699e40fa8c973749242fb1fb3135682142963f9d284d05a138"
+    },
+    {
+      "product_id": "B000BB1NFO",
+      "source_record_number": 2958,
+      "raw_start_line": 26614,
+      "raw_end_line": 26621,
+      "raw_start_offset": 3237361,
+      "raw_end_offset": 3237917,
+      "raw_record_sha256": "2015a7edad8c96a1842b1b7ba2c39be59d396b49a29dfaf16c0cbeb42b7afe14"
+    },
+    {
+      "product_id": "B00005226W",
+      "source_record_number": 2959,
+      "raw_start_line": 26623,
+      "raw_end_line": 26630,
+      "raw_start_offset": 3237918,
+      "raw_end_offset": 3241872,
+      "raw_record_sha256": "b246e249829226b351eb5a7ec29489056ae2c3620a1e829aefba5a111df129b4"
+    },
+    {
+      "product_id": "B0036DBMMI",
+      "source_record_number": 2964,
+      "raw_start_line": 26668,
+      "raw_end_line": 26675,
+      "raw_start_offset": 3250843,
+      "raw_end_offset": 3252831,
+      "raw_record_sha256": "70c43bb0e015c7685aed98bb98dbe24a66eb28e51118b0be71fde876c00e5a44"
+    },
+    {
+      "product_id": "6304276958",
+      "source_record_number": 2968,
+      "raw_start_line": 26704,
+      "raw_end_line": 26711,
+      "raw_start_offset": 3257793,
+      "raw_end_offset": 3258912,
+      "raw_record_sha256": "bb7633b0c97a2c40f20a16ca259b52dc4547f7cb170079acb210627310368fa9"
+    },
+    {
+      "product_id": "B0001BMMEA",
+      "source_record_number": 2969,
+      "raw_start_line": 26713,
+      "raw_end_line": 26720,
+      "raw_start_offset": 3258913,
+      "raw_end_offset": 3260533,
+      "raw_record_sha256": "fc69b015078b50233d070934ae337d1759a4e6ca0918235a34162a87a3fe50b9"
+    },
+    {
+      "product_id": "B00020HBN2",
+      "source_record_number": 2971,
+      "raw_start_line": 26731,
+      "raw_end_line": 26738,
+      "raw_start_offset": 3261139,
+      "raw_end_offset": 3262084,
+      "raw_record_sha256": "0c95f78d73b76a20fc895fe4b065b28874165ac1ead6f0cc81ae6e8126fc7a74"
+    },
+    {
+      "product_id": "B000XEDVEA",
+      "source_record_number": 2973,
+      "raw_start_line": 26749,
+      "raw_end_line": 26756,
+      "raw_start_offset": 3262484,
+      "raw_end_offset": 3263433,
+      "raw_record_sha256": "bd2757eb35f20da5fa29968421f4b1c861a18fcc28b847f6f2d87108d75ed445"
+    },
+    {
+      "product_id": "6305949816",
+      "source_record_number": 2976,
+      "raw_start_line": 26776,
+      "raw_end_line": 26783,
+      "raw_start_offset": 3264813,
+      "raw_end_offset": 3265153,
+      "raw_record_sha256": "3f7b6b74e192dd2891d2bbdd1cdce7ba20a296528ff5456c85d2e474875f0d46"
+    },
+    {
+      "product_id": "B0042AH2I2",
+      "source_record_number": 2978,
+      "raw_start_line": 26794,
+      "raw_end_line": 26801,
+      "raw_start_offset": 3265518,
+      "raw_end_offset": 3266098,
+      "raw_record_sha256": "d7f7dd5d4cf3a0dd8b3b587f2a7544b5bc4460429d2c1c40462c41a08e86900c"
+    },
+    {
+      "product_id": "B007EMEOEA",
+      "source_record_number": 2981,
+      "raw_start_line": 26821,
+      "raw_end_line": 26828,
+      "raw_start_offset": 3267209,
+      "raw_end_offset": 3267552,
+      "raw_record_sha256": "8d08ca163efc9e32ec5b4650b98b0b4f3ecd43098b3ab79692d1e31c3a8f6d8f"
+    },
+    {
+      "product_id": "B000GAKJXM",
+      "source_record_number": 2985,
+      "raw_start_line": 26857,
+      "raw_end_line": 26864,
+      "raw_start_offset": 3274300,
+      "raw_end_offset": 3276023,
+      "raw_record_sha256": "0910ca12fb75409a00a0c7038d115148faaf471c0c9fdb1c5cc67bcca688994f"
+    },
+    {
+      "product_id": "B0099VUXCQ",
+      "source_record_number": 2986,
+      "raw_start_line": 26866,
+      "raw_end_line": 26873,
+      "raw_start_offset": 3276024,
+      "raw_end_offset": 3276423,
+      "raw_record_sha256": "c065cb8c208e3048397b655bb366784525d1471e902b197bd90eafc5b5f91a93"
+    },
+    {
+      "product_id": "6303149073",
+      "source_record_number": 2987,
+      "raw_start_line": 26875,
+      "raw_end_line": 26882,
+      "raw_start_offset": 3276424,
+      "raw_end_offset": 3276781,
+      "raw_record_sha256": "a638f5b8a11013a19567af619cfc25ffa31c6c21b8935471aacf12646ee1d245"
+    },
+    {
+      "product_id": "B000056PNV",
+      "source_record_number": 2988,
+      "raw_start_line": 26884,
+      "raw_end_line": 26891,
+      "raw_start_offset": 3276782,
+      "raw_end_offset": 3278223,
+      "raw_record_sha256": "e8d5f0486923d5259015c0662c72c100237bea640e8db8af885c9b6f4968d894"
+    },
+    {
+      "product_id": "B00096S43U",
+      "source_record_number": 3006,
+      "raw_start_line": 27046,
+      "raw_end_line": 27053,
+      "raw_start_offset": 3311385,
+      "raw_end_offset": 3312623,
+      "raw_record_sha256": "2a0f06b3bddcf35ca5bcf430ed184a0cd645175642c081fd89a8d48c4124aafd"
+    },
+    {
+      "product_id": "B00020HBNW",
+      "source_record_number": 3035,
+      "raw_start_line": 27307,
+      "raw_end_line": 27314,
+      "raw_start_offset": 3348567,
+      "raw_end_offset": 3348961,
+      "raw_record_sha256": "c824ba1b284be1a992ccbe8c014f7bfe8e5b4fb58bce45bb226226a2b60f1853"
+    },
+    {
+      "product_id": "B00022VM5S",
+      "source_record_number": 3036,
+      "raw_start_line": 27316,
+      "raw_end_line": 27323,
+      "raw_start_offset": 3348962,
+      "raw_end_offset": 3349913,
+      "raw_record_sha256": "b16408c66a21404918137a2b8055856c5857e3a306e43255411c39345bf530f0"
+    },
+    {
+      "product_id": "B000SKO8DC",
+      "source_record_number": 3039,
+      "raw_start_line": 27343,
+      "raw_end_line": 27350,
+      "raw_start_offset": 3352852,
+      "raw_end_offset": 3353924,
+      "raw_record_sha256": "2df3a60f448ac296f4ecf3e08f132b01d3fa60e7cec30a3b64451982e93a75bc"
+    },
+    {
+      "product_id": "B00096S43K",
+      "source_record_number": 3040,
+      "raw_start_line": 27352,
+      "raw_end_line": 27359,
+      "raw_start_offset": 3353925,
+      "raw_end_offset": 3354539,
+      "raw_record_sha256": "28a892ce1c9d3a8ae3e43904184dac8c02db2e0f291033de58a14d171856c9b6"
+    },
+    {
+      "product_id": "B000UGBOT0",
+      "source_record_number": 3087,
+      "raw_start_line": 27775,
+      "raw_end_line": 27782,
+      "raw_start_offset": 3391625,
+      "raw_end_offset": 3392855,
+      "raw_record_sha256": "d1205d231d6ccb4e7a9a38ae17324c48960a166068d3d183d5a4cf9837e041cb"
+    },
+    {
+      "product_id": "B00022VM5I",
+      "source_record_number": 3249,
+      "raw_start_line": 29233,
+      "raw_end_line": 29240,
+      "raw_start_offset": 3670844,
+      "raw_end_offset": 3672026,
+      "raw_record_sha256": "5669b930f2c861f13a3f8938660c57c833d9cdcde0629d1f90e407beedfd140b"
+    },
+    {
+      "product_id": "B00096S43A",
+      "source_record_number": 3349,
+      "raw_start_line": 30133,
+      "raw_end_line": 30140,
+      "raw_start_offset": 3848058,
+      "raw_end_offset": 3850263,
+      "raw_record_sha256": "cc3794810c94c57d2ea9b016516fe36fd0568c5d7494b988821628a53eef3285"
+    },
+    {
+      "product_id": "B00020HBNC",
+      "source_record_number": 3355,
+      "raw_start_line": 30187,
+      "raw_end_line": 30194,
+      "raw_start_offset": 3855863,
+      "raw_end_offset": 3857556,
+      "raw_record_sha256": "7c7337bbb7871b222ef00630e2ed74923e9181fc68e9ee1737e3eeb7b1d970d9"
+    },
+    {
+      "product_id": "B0095D5454",
+      "source_record_number": 3358,
+      "raw_start_line": 30214,
+      "raw_end_line": 30221,
+      "raw_start_offset": 3859549,
+      "raw_end_offset": 3860729,
+      "raw_record_sha256": "df61864462e924264481bc3dec899ef244d6371b9dd40f779a0d8fe85fe67962"
+    },
+    {
+      "product_id": "B002KBG4TS",
+      "source_record_number": 3516,
+      "raw_start_line": 31636,
+      "raw_end_line": 31643,
+      "raw_start_offset": 4106826,
+      "raw_end_offset": 4107746,
+      "raw_record_sha256": "2706c4f5936fcfd5558ae27b033c8ec91fc6fa4dabc81d83b3508f4e314be89a"
+    },
+    {
+      "product_id": "B0012EM5GK",
+      "source_record_number": 3517,
+      "raw_start_line": 31645,
+      "raw_end_line": 31652,
+      "raw_start_offset": 4107747,
+      "raw_end_offset": 4108920,
+      "raw_record_sha256": "99f81529d047bb92d5304bb1b8a898bfa34c1b950262d7af0cdb0698098cd78b"
+    },
+    {
+      "product_id": "6303955746",
+      "source_record_number": 3550,
+      "raw_start_line": 31942,
+      "raw_end_line": 31949,
+      "raw_start_offset": 4134200,
+      "raw_end_offset": 4134893,
+      "raw_record_sha256": "6231f7deca4cd0e0ccdf428a02ff42da5b6d01618b1e99fae6ca227faef4613a"
+    },
+    {
+      "product_id": "B0002V7TJM",
+      "source_record_number": 3553,
+      "raw_start_line": 31969,
+      "raw_end_line": 31976,
+      "raw_start_offset": 4137014,
+      "raw_end_offset": 4138388,
+      "raw_record_sha256": "f68324281dd55909e4e1aab7f2e39f6fe6920bc497e7e9a881b1d3c9bc1951aa"
+    },
+    {
+      "product_id": "B001MBE63I",
+      "source_record_number": 3561,
+      "raw_start_line": 32041,
+      "raw_end_line": 32048,
+      "raw_start_offset": 4141568,
+      "raw_end_offset": 4144413,
+      "raw_record_sha256": "8d5cec255d0fd9b3bda4f4102efe2114c164fd3c8cca1328f3c5f0fd6962e3f3"
+    },
+    {
+      "product_id": "B0002V7TJC",
+      "source_record_number": 3578,
+      "raw_start_line": 32194,
+      "raw_end_line": 32201,
+      "raw_start_offset": 4158136,
+      "raw_end_offset": 4160507,
+      "raw_record_sha256": "1ebc22b298edc77661fe230aaf1e92e126dfbf99a016cfa29037f0e2f9b6c3b4"
+    },
+    {
+      "product_id": "B0000060TP",
+      "source_record_number": 3591,
+      "raw_start_line": 32311,
+      "raw_end_line": 32318,
+      "raw_start_offset": 4172725,
+      "raw_end_offset": 4173494,
+      "raw_record_sha256": "6b1c8d4e49158f432b4df0a0dbfc08019f70178a74438cecf422172d77a0eefe"
+    },
+    {
+      "product_id": "B000GB5M5Q",
+      "source_record_number": 3592,
+      "raw_start_line": 32320,
+      "raw_end_line": 32327,
+      "raw_start_offset": 4173495,
+      "raw_end_offset": 4175725,
+      "raw_record_sha256": "be61d97f8571fcb337636d3d0c3be585c73c330d80fcb14f5fa38297cc05c3b0"
+    },
+    {
+      "product_id": "6300213153",
+      "source_record_number": 3596,
+      "raw_start_line": 32356,
+      "raw_end_line": 32363,
+      "raw_start_offset": 4177406,
+      "raw_end_offset": 4180277,
+      "raw_record_sha256": "2f5a8a1c57685a5802642efb127ab15dea8d3b4b19d3d941eadd2f89a9f86a0b"
+    },
+    {
+      "product_id": "B0006FFRDE",
+      "source_record_number": 3599,
+      "raw_start_line": 32383,
+      "raw_end_line": 32390,
+      "raw_start_offset": 4182078,
+      "raw_end_offset": 4183096,
+      "raw_record_sha256": "73ff161e22e68e992c5dfd849eff5ce1c00d80692f700ebeac6d6917ac47b798"
+    },
+    {
+      "product_id": "B000MRA54M",
+      "source_record_number": 3601,
+      "raw_start_line": 32401,
+      "raw_end_line": 32408,
+      "raw_start_offset": 4183570,
+      "raw_end_offset": 4184204,
+      "raw_record_sha256": "9a42c95e8043ecd30f2d0d6121ab2c41c7710fdd10cfca64cc81f75fc4c98149"
+    },
+    {
+      "product_id": "6302760046",
+      "source_record_number": 3604,
+      "raw_start_line": 32428,
+      "raw_end_line": 32435,
+      "raw_start_offset": 4184890,
+      "raw_end_offset": 4186367,
+      "raw_record_sha256": "9d29340ef330dd0eaf113eae25c7567504f4e530e92e65bd2df6ed4afa4f49a9"
+    },
+    {
+      "product_id": "6301173147",
+      "source_record_number": 3605,
+      "raw_start_line": 32437,
+      "raw_end_line": 32444,
+      "raw_start_offset": 4186368,
+      "raw_end_offset": 4186770,
+      "raw_record_sha256": "91e04c4ca83658509ee91089f52f41f977efe63f76288ba5193b09c2dfeceba5"
+    },
+    {
+      "product_id": "B006FYGF8Q",
+      "source_record_number": 3606,
+      "raw_start_line": 32446,
+      "raw_end_line": 32453,
+      "raw_start_offset": 4186771,
+      "raw_end_offset": 4187515,
+      "raw_record_sha256": "69df6735676098daa93224e8f19dc2bc2a95cc61972610e8b29c53c97550126f"
+    },
+    {
+      "product_id": "B000PGDHHC",
+      "source_record_number": 3759,
+      "raw_start_line": 33823,
+      "raw_end_line": 33830,
+      "raw_start_offset": 4340284,
+      "raw_end_offset": 4340956,
+      "raw_record_sha256": "485e786a85bd08aad8dc561ed5814df80e9ae2e4659d099c645c56238b700e9e"
+    },
+    {
+      "product_id": "6301661869",
+      "source_record_number": 3760,
+      "raw_start_line": 33832,
+      "raw_end_line": 33839,
+      "raw_start_offset": 4340957,
+      "raw_end_offset": 4341802,
+      "raw_record_sha256": "35a4d54ca6847ad07521b6190f81b3381059d62dc3baa1f09d651ded95c9e516"
+    },
+    {
+      "product_id": "B0006FFRDO",
+      "source_record_number": 3762,
+      "raw_start_line": 33850,
+      "raw_end_line": 33857,
+      "raw_start_offset": 4342451,
+      "raw_end_offset": 4342798,
+      "raw_record_sha256": "81a186615fe138fca1be75dae23c01dd690d03e8224be05d712bceb36a67a98d"
+    },
+    {
+      "product_id": "B0002V7TJW",
+      "source_record_number": 3764,
+      "raw_start_line": 33868,
+      "raw_end_line": 33875,
+      "raw_start_offset": 4343173,
+      "raw_end_offset": 4344547,
+      "raw_record_sha256": "a12ace62ddfb13b20cad091818cd4c79febe79aaa60c6bc3ff6c2b5710b9baf0"
+    },
+    {
+      "product_id": "B0042800WE",
+      "source_record_number": 3772,
+      "raw_start_line": 33940,
+      "raw_end_line": 33947,
+      "raw_start_offset": 4347727,
+      "raw_end_offset": 4352619,
+      "raw_record_sha256": "a9f6983a7b4ad32161244008ba73b8214457a52e7c8e92f88937980d9cf922c3"
+    },
+    {
+      "product_id": "B00000HF14",
+      "source_record_number": 3836,
+      "raw_start_line": 34516,
+      "raw_end_line": 34523,
+      "raw_start_offset": 4402570,
+      "raw_end_offset": 4406517,
+      "raw_record_sha256": "ff7d45ae7c5ea8199152f93a229d93876b22e1cd3360b7d8d5a35eacb679631a"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "generated_at": "2026-11-07T11:21:16.442076+00:00",
+  "db": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\offline\\demo_efce05beb1\\demo.sqlite",
+  "scope": "explicit_test_baseline",
+  "counts": {
+    "reviews": 24,
+    "products": 23,
+    "users": 23,
+    "logical_reviews": 23,
+    "quarantine": 0,
+    "review_mapping": 24,
+    "quality_issues": 0
+  },
+  "baseline": {
+    "reviews": {
+      "expected": 24,
+      "actual": 24,
+      "matches": true
+    },
+    "products": {
+      "expected": 23,
+      "actual": 23,
+      "matches": true
+    },
+    "users": {
+      "expected": 23,
+      "actual": 23,
+      "matches": true
+    }
+  },
+  "checks": [
+    {
+      "name": "sqlite_integrity",
+      "passed": true,
+      "details": [
+        "ok"
+      ]
+    },
+    {
+      "name": "foreign_keys",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "record_accounting",
+      "passed": true,
+      "details": {
+        "read": 24,
+        "valid": 24,
+        "quarantine": 0
+      }
+    },
+    {
+      "name": "all_sources_complete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_duplicate_source_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "mapping_complete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "mapping_consistent",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_cross_product_dedup",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_orphan_canonical_review",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_record_in_both_valid_and_quarantine",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "score_domain",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "helpfulness_domain",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "utc_semantics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "raw_locator",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_ff1e5343f478",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "crawl_states_exhaustive",
+      "passed": true,
+      "details": {
+        "not_collected": 23
+      }
+    },
+    {
+      "name": "classification_states",
+      "passed": true,
+      "details": {
+        "collection": 1,
+        "movie": 21,
+        "non_movie": 1
+      }
+    },
+    {
+      "name": "uncollected_has_reason",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "source_files": [
+    {
+      "file_id": "ff1e5343f47819e254207ead3f4b03c6952e6ea4b6c93f1d6423ee5a0d086cde",
+      "sha256": "ff1e5343f47819e254207ead3f4b03c6952e6ea4b6c93f1d6423ee5a0d086cde",
+      "path": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\offline\\demo_efce05beb1\\reviews.txt.gz",
+      "url": "https://snap.stanford.edu/data/movies.txt.gz",
+      "bytes": 373,
+      "acquired_at": "2026-11-07T11:21:15+00:00",
+      "encoding": "utf-8",
+      "encoding_decision": "Entire gzip stream passes strict UTF-8 validation; no replacement decoding.",
+      "uncompressed_bytes": 6456,
+      "gzip_verified": 1,
+      "status": "complete",
+      "parser_version": "snap-stream-v1.0.1",
+      "record_count": 24,
+      "valid_count": 24,
+      "quarantine_count": 0,
+      "completed_at": "2026-11-07T11:21:16+00:00",
+      "error": null
+    }
+  ],
+  "duplicate_reviews": 1,
+  "crawl_status": {
+    "not_collected": 23
+  },
+  "classification": {
+    "collection": 1,
+    "movie": 21,
+    "non_movie": 1
+  },
+  "review_time_range": {
+    "earliest": "2001-09-09T01:46:40+00:00",
+    "latest": "2001-09-09T01:46:40+00:00"
+  },
+  "raw_review_release_ready": true,
+  "entity": {
+    "movie": 16,
+    "person": 21,
+    "product_movie": 23,
+    "movie_person": 31,
+    "field_assertion": 900,
+    "field_selection": 339,
+    "merge_decision": 59,
+    "source_record": 23,
+    "checks": [
+      {
+        "name": "normalized_assertions_have_parents",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "current_selection_matches_candidate",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_title_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_original_title_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_release_year_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_release_date_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_release_precision_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_release_region_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_release_type_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_date_semantics_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_imdb_id_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "person_canonical_name_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "person_external_id_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "no_fixture_in_production",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "year_not_fabricated_to_date",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "release_semantics_not_product_date",
+        "passed": true,
+        "errors": 0
+      }
+    ],
+    "human_evaluation_status": "pending_independent_human_labels",
+    "production_approved": false
+  },
+  "independent_source_audit": null,
+  "limitations": [
+    "Raw review certification does not certify movie or person matching.",
+    "An official count mismatch blocks publication; no count is adjusted to fit a target.",
+    "Independent human entity evaluation is mandatory before integrated entities are approved."
+  ]
+}

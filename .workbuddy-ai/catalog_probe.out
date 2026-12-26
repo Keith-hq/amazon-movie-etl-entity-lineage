@@ -1,0 +1,210 @@
+{
+  "meta_records": 203766,
+  "inventory_products": 253059,
+  "meta_inventory_asins": 73813,
+  "candidate_title_keys": 65791,
+  "unique_movie_title_keys": 9722,
+  "single_movie_title_products": 9898,
+  "strict_work_matched_products": 21,
+  "strict_works": 20,
+  "cross_format_pairs": 0,
+  "pairs": [],
+  "matched_products_sample": [
+    {
+      "asin": "B000PKG8TM",
+      "title": "Cashback",
+      "categories": [
+        "Movies & TV",
+        "Genre for Featured Categories",
+        "Comedy"
+      ],
+      "fields": {
+        "Actors": "Sean Biggerstaff , Emilia Fox , Michelle Ryan , Erica Ellis , Jay Bowen",
+        "Directors": "Sean Ellis",
+        "Format": "Multiple Formats, Closed-captioned, Color, NTSC, Subtitled, Widescreen",
+        "Language": "English, Spanish",
+        "Region": "Region 1 ( U.S. and Canada only. Read more about DVD formats. )",
+        "Number of discs": "1",
+        "Studio": "Magnolia",
+        "DVD Release Date": "July 24, 2007",
+        "Run Time": "102 minutes",
+        "ASIN": "B000PKG8TM"
+      },
+      "line": 96987,
+      "format": [],
+      "work": {
+        "tconst": "tt0460740",
+        "title": "Cashback",
+        "year": "2006"
+      },
+      "matched_directors": [
+        "nm1193346"
+      ],
+      "matched_actors": [
+        "nm0081801",
+        "nm0288976",
+        "nm0752740",
+        "nm2559841",
+        "nm2931729"
+      ],
+      "runtime_match": true
+    },
+    {
+      "asin": "B000ZECQ08",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "categories": [
+        "Movies & TV",
+        "Characters & Series",
+        "Harry Potter",
+        "Harry Potter and the Half-Blood Prince"
+      ],
+      "fields": {
+        "Actors": "Daniel Radcliffe , Rupert Grint , Emma Watson , Jim Broadbent , Elarica Gallacher",
+        "Directors": "David Yates",
+        "Format": "Multiple Formats, Color, Subtitled, Widescreen, Limited Edition, Special Edition, NTSC",
+        "Language": "English (Dolby Digital 5.1), Spanish (Dolby Digital 5.1)",
+        "Region": "Region 1 ( U.S. and Canada only. Read more about DVD formats. )",
+        "Number of discs": "2",
+        "Studio": "WarnerBrothers",
+        "DVD Release Date": "December 8, 2009",
+        "Run Time": "135 minutes",
+        "ASIN": "B000ZECQ08"
+      },
+      "line": 105858,
+      "format": [],
+      "work": {
+        "tconst": "tt0417741",
+        "title": "Harry Potter and the Half-Blood Prince",
+        "year": "2009"
+      },
+      "matched_directors": [
+        "nm0946734"
+      ],
+      "matched_actors": [
+        "nm0000980",
+        "nm0342488",
+        "nm0705356",
+        "nm0914612"
+      ],
+      "runtime_match": true
+    },
+    {
+      "asin": "B00195FU82",
+      "title": "The Year My Parents Went on Vacation",
+      "categories": [
+        "Movies & TV",
+        "Genre for Featured Categories",
+        "Comedy"
+      ],
+      "fields": {
+        "Actors": "Paulo Autran , Caio Blat , Simone Spoladore , Michel Joelsas , Germano Haiut",
+        "Directors": "Cao Hamburger",
+        "Format": "Multiple Formats, Color, Widescreen, NTSC",
+        "Language": "Portuguese",
+        "Region": "Region 1 ( U.S. and Canada only. Read more about DVD formats. )",
+        "Number of discs": "1",
+        "Studio": "City Lights Home Vid",
+        "DVD Release Date": "July 15, 2008",
+        "Run Time": "110 minutes",
+        "ASIN": "B00195FU82"
+      },
+      "line": 113620,
+      "format": [],
+      "work": {
+        "tconst": "tt0857355",
+        "title": "The Year My Parents Went on Vacation",
+        "year": "2006"
+      },
+      "matched_directors": [
+        "nm0357463"
+      ],
+      "matched_actors": [
+        "nm0042623",
+        "nm0087794",
+        "nm0369377",
+        "nm0819324",
+        "nm2376938"
+      ],
+      "runtime_match": true
+    },
+    {
+      "asin": "B001C4CI8A",
+      "title": "Body of Lies",
+      "categories": [
+        "Movies & TV",
+        "Studio Specials",
+        "Warner Home Video",
+        "All Titles"
+      ],
+      "fields": {
+        "Actors": "Leonardo DiCaprio , Russell Crowe , Mark Strong , Golshifteh Farahani , Oscar Isaac",
+        "Directors": "Ridley Scott",
+        "Format": "Multiple Formats, Blu-ray, Color, NTSC, Special Edition, Widescreen",
+        "Language": "English (Dolby Digital 5.1), English (Dolby TrueHD 5.1), Portuguese (Dolby Digital 5.1), French (Dolby Digital 5.1), Spanish (Dolby Digital 5.1)",
+        "Region": "Region A/1 (Read more about DVD/Blu-ray formats .)",
+        "Number of discs": "1",
+        "Studio": "Warner Home Video",
+        "DVD Release Date": "February 17, 2009",
+        "Run Time": "128 minutes",
+        "ASIN": "B001C4CI8A"
+      },
+      "line": 116239,
+      "format": [
+        "Blu-ray"
+      ],
+      "work": {
+        "tconst": "tt0758774",
+        "title": "Body of Lies",
+        "year": "2008"
+      },
+      "matched_directors": [
+        "nm0000631"
+      ],
+      "matched_actors": [
+        "nm0000128",
+        "nm0000138",
+        "nm0267042",
+        "nm0835016",
+        "nm1209966"
+      ],
+      "runtime_match": true
+    },
+    {
+      "asin": "B001MYIXAW",
+      "title": "Let the Right One In",
+      "categories": [
+        "Movies & TV",
+        "Science Fiction & Fantasy",
+        "Fantasy"
+      ],
+      "fields": {
+        "Actors": "Lina Leandersson , Kare Hedebrant",
+        "Directors": "Tomas Alfredson",
+        "Format": "Blu-ray",
+        "Language": "English, Swedish",
+        "Region": "Region A/1 (Read more about DVD/Blu-ray formats .)",
+        "Number of discs": "1",
+        "Studio": "Magnolia Home Entertainment",
+        "DVD Release Date": "March 10, 2009",
+        "Run Time": "115 minutes",
+        "ASIN": "B001MYIXAW"
+      },
+      "line": 123549,
+      "format": [
+        "Blu-ray"
+      ],
+      "work": {
+        "tconst": "tt1139797",
+        "title": "Let the Right One In",
+        "year": "2008"
+      },
+      "matched_directors": [
+        "nm0019247"
+      ],
+      "matched_actors": [
+        "nm2968351"
+      ],
+      "runtime_match": true
+    }
+  ]
+}

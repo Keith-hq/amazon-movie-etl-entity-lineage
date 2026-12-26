@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-12-14T06:20:06.592610+00:00",
+  "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+  "source_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+  "source_bytes": 105021691,
+  "gzip_crc_verified": true,
+  "inventory_products": 253059,
+  "distinct_products": 73813,
+  "counts": {
+    "source_rows": 203766,
+    "matched_rows": 88660,
+    "matched_rows_with_title": 88660
+  },
+  "output": "D:\\数据存储与管理\\reports\\edition_audit_20261214\\historical_products.sqlite",
+  "output_bytes": 229212160,
+  "output_sha256": "7e8e6c4fecbddd342925878520e90e4475abfda71d840aba83e78f9513cca7d8",
+  "scope": "Historical metadata indexed by its ASIN. A metadata row is not a live page request and does not itself establish a movie match."
+}

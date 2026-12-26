@@ -1,0 +1,15 @@
+{
+  "classification": "movie",
+  "directors": [
+    {
+      "external_id": "nm9200001",
+      "name": "Same Printed Name"
+    }
+  ],
+  "imdb_id": "tt9200001",
+  "notice": "SYNTHETIC TEST ONLY; not crawled data or human evaluation",
+  "product_id": "SYNN00001A",
+  "synthetic": true,
+  "title": "Synthetic Same Title 1",
+  "year": 1981
+}

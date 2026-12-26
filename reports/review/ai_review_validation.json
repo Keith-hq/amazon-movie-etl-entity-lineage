@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-11-04T11:57:10.033128+00:00",
+  "passed": true,
+  "checks": {
+    "movie_output_hash": true,
+    "movie_no_human_labels": true,
+    "movie_original_payload_preserved": true,
+    "person_output_hash": true,
+    "person_no_human_labels": true,
+    "person_original_payload_preserved": true,
+    "frozen_input_hashes": true,
+    "production_warehouse_unchanged": true
+  },
+  "ai_reviewed_pairs": 355,
+  "human_labels_written": 0,
+  "product_records_reread": 96
+}

@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-14T05:22:19.456892+00:00",
+  "output": "D:\\数据存储与管理\\reports\\ucsd2023_20261214\\supplement.sqlite",
+  "output_sha256": "95c96ce281898de263cabe3398381152479c3fdd3befd0e07271adf845c1870c",
+  "bytes": 1415057408,
+  "source_file_sha256": "0afbb248ddb00c012c3e2c1e68505b7cd28b02a2c83fb4421ff0c71ad5a48b8d",
+  "matches_sha256": "6f91f97b19a8ed89f48d8b513d96d0bc2dd4a7e0dfee423226e30d91d28daffd",
+  "source_records": 170162,
+  "candidate_products": 170162,
+  "parent_field_values": 2652438,
+  "fields": {
+    "title": 147833,
+    "main_category": 159876,
+    "description": 123615,
+    "categories": 147831,
+    "store": 144963,
+    "details": 1925433,
+    "features": 2887
+  },
+  "scope": "2023 parent-level evidence linked to historical inventory by exact identifier equality; candidate linkage, not proven historical edition identity or movie match.",
+  "query_example": "SELECT * FROM product_parent_field_candidate WHERE product_id = ? ORDER BY line_number, field_locator"
+}

@@ -1,0 +1,15 @@
+{
+  "classification": "movie",
+  "directors": [
+    {
+      "external_id": "nm9300004",
+      "name": "Same Printed Name"
+    }
+  ],
+  "imdb_id": "tt9300004",
+  "notice": "SYNTHETIC TEST ONLY; not crawled data or human evaluation",
+  "product_id": "SYNN00004B",
+  "synthetic": true,
+  "title": "Synthetic Same Title 4",
+  "year": 2024
+}

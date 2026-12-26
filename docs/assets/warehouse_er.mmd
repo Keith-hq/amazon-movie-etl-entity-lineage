@@ -1,0 +1,115 @@
+erDiagram
+    SOURCE_FILE ||--o{ REVIEW : contains
+    SOURCE_FILE ||--o{ QUARANTINE : retains
+    SOURCE_FILE |o--o{ ETL_RUN : runs
+    PRODUCT ||--o{ REVIEW : receives
+    REVIEWER ||--o{ REVIEW : writes
+    REVIEW ||--o| REVIEW_MAPPING : maps
+    LOGICAL_REVIEW ||--o{ REVIEW_MAPPING : maps
+    LOGICAL_REVIEW ||--o{ REVIEW : groups
+    PRODUCT ||--o{ PRODUCT_MOVIE : edition
+    MOVIE ||--o{ PRODUCT_MOVIE : work
+    MOVIE ||--o{ MOVIE_PERSON : credits
+    PERSON ||--o{ MOVIE_PERSON : appears
+    SOURCE_RECORD ||--o{ FIELD_ASSERTION : supports
+    FIELD_ASSERTION ||--o{ ASSERTION_EDGE : parent
+    FIELD_ASSERTION ||--o{ ASSERTION_EDGE : child
+    FIELD_ASSERTION |o--o{ FIELD_SELECTION : selected
+    ENTITY_RUN ||--o{ FIELD_ASSERTION : produces
+    ENTITY_RUN ||--o{ SOURCE_RECORD : acquires
+    SOURCE_RECORD ||--o{ PRODUCT_MOVIE : evidence
+
+    SOURCE_FILE {
+        text file_id PK
+        text sha256 UK
+        integer record_count
+        text encoding_decision
+        text status
+    }
+    REVIEW {
+        text source_review_id PK
+        text product_id FK
+        text reviewer_id FK
+        integer record_number
+        real score
+        text review_time_utc
+    }
+    PRODUCT {
+        text product_id PK
+        text crawl_status
+        text classification
+    }
+    REVIEWER {
+        text reviewer_id PK
+    }
+    LOGICAL_REVIEW {
+        text logical_review_id PK
+        text canonical_source_review_id
+    }
+    REVIEW_MAPPING {
+        text source_review_id PK,FK
+        text logical_review_id FK
+        text rule_version
+    }
+    MOVIE {
+        text movie_id PK
+        text imdb_id
+        integer release_year
+        text release_precision
+    }
+    PERSON {
+        text person_id PK
+        text external_id
+        text canonical_name
+    }
+    PRODUCT_MOVIE {
+        text product_id FK
+        text movie_id FK
+        text relation_type
+        text match_status
+    }
+    MOVIE_PERSON {
+        text movie_id FK
+        text person_id FK
+        text role
+        integer billing_order
+    }
+    SOURCE_RECORD {
+        text source_record_id PK
+        text source_kind
+        text snapshot_sha256
+        text record_locator
+    }
+    FIELD_ASSERTION {
+        text assertion_id PK
+        text entity_type
+        text entity_id
+        text field_name
+        text normalized_value
+    }
+    FIELD_SELECTION {
+        text selection_id PK
+        text selected_assertion_id FK
+        text decision
+        text reason
+    }
+    ASSERTION_EDGE {
+        text parent_assertion_id FK
+        text child_assertion_id FK
+        text operation
+    }
+    ENTITY_RUN {
+        text run_id PK
+        text rule_version
+        text status
+    }
+    QUARANTINE {
+        text source_review_id PK
+        text record_number
+        text reasons_json
+    }
+    ETL_RUN {
+        text run_id PK
+        text task
+        text status
+    }

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "generated_at": "2026-11-05T08:48:18.140Z",
+  "checks": [
+    "No suggestion auto-label",
+    "AI adoption does not approve",
+    "Per-pair confirmation checkbox required",
+    "AI assistance retained on export/import",
+    "Unreviewed labels stay null",
+    "Development examples identified",
+    "Legacy machine labels rejected",
+    "Clear resets record",
+    "Entity types isolated",
+    "Uncertain verdicts cannot be adopted",
+    "Human disagreement keeps original AI verdict",
+    "No browser errors"
+  ],
+  "project_labels_written": false
+}

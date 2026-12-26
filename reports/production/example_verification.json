@@ -1,0 +1,845 @@
+{
+  "generated_at": "2026-11-02T08:23:20.390446+00:00",
+  "database": "D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite",
+  "database_bytes": 23990620160,
+  "database_mtime_ns": 1793601773759489600,
+  "evidence_sha256": {
+    "reports\\real_evidence\\agent_verified_examples.json": "cebd171761720f23e47762e13013266ce943d1f201bb94e8fa765e9858fabd10",
+    "reports\\catalog_evidence\\agent_verified_examples.json": "6b2c1c190aaf579e541ee7ef0514e9ed8be22ee66e186ea4a570105f8e630291"
+  },
+  "cross_version_pairs": 36,
+  "cross_version_distinct_works": 33,
+  "aliases_in_inventory": 8,
+  "supplemental_only_aliases": [
+    {
+      "product_id": "B000YAA68C",
+      "source_name": "Jr. Harry Connick",
+      "reason": "Supplemental source product outside review inventory"
+    },
+    {
+      "product_id": "B001AVCFJM",
+      "source_name": "Zoe Saldana",
+      "reason": "Supplemental source product outside review inventory"
+    },
+    {
+      "product_id": "B001FB55YE",
+      "source_name": "Thandie Newton",
+      "reason": "Supplemental source product outside review inventory"
+    }
+  ],
+  "editions": [
+    {
+      "product_ids": [
+        "6304602898",
+        "B00006JMSM"
+      ],
+      "imdb_id": "tt0087363",
+      "mappings": [
+        [
+          "6304602898",
+          "mov_cd88218e86c1a1d7878cc405",
+          "tt0087363"
+        ],
+        [
+          "B00006JMSM",
+          "mov_cd88218e86c1a1d7878cc405",
+          "tt0087363"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6304701527",
+        "B001C47ZOW"
+      ],
+      "imdb_id": "tt0080024",
+      "mappings": [
+        [
+          "6304701527",
+          "mov_91c7a4eb2c8ad14bc1e5df81",
+          "tt0080024"
+        ],
+        [
+          "B001C47ZOW",
+          "mov_91c7a4eb2c8ad14bc1e5df81",
+          "tt0080024"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6304907729",
+        "B006FSRSFQ"
+      ],
+      "imdb_id": "tt0075686",
+      "mappings": [
+        [
+          "6304907729",
+          "mov_bc1f2d7aedb0d64b5c63e85d",
+          "tt0075686"
+        ],
+        [
+          "B006FSRSFQ",
+          "mov_bc1f2d7aedb0d64b5c63e85d",
+          "tt0075686"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6304970455",
+        "B003QOO8PA"
+      ],
+      "imdb_id": "tt0084867",
+      "mappings": [
+        [
+          "6304970455",
+          "mov_8ae6e849833a9150fc373a3f",
+          "tt0084867"
+        ],
+        [
+          "B003QOO8PA",
+          "mov_8ae6e849833a9150fc373a3f",
+          "tt0084867"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6305574944",
+        "B000PHX5N2"
+      ],
+      "imdb_id": "tt0126886",
+      "mappings": [
+        [
+          "6305574944",
+          "mov_fff5c3accb1705192ef61730",
+          "tt0126886"
+        ],
+        [
+          "B000PHX5N2",
+          "mov_fff5c3accb1705192ef61730",
+          "tt0126886"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6305767866",
+        "B000GFLEIQ"
+      ],
+      "imdb_id": "tt0146675",
+      "mappings": [
+        [
+          "6305767866",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ],
+        [
+          "B000GFLEIQ",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "6305767866",
+        "B001B7CNXS"
+      ],
+      "imdb_id": "tt0146675",
+      "mappings": [
+        [
+          "6305767866",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ],
+        [
+          "B001B7CNXS",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00003CXHJ",
+        "B000E1ZK5A"
+      ],
+      "imdb_id": "tt0141926",
+      "mappings": [
+        [
+          "B00003CXHJ",
+          "mov_3146079226659276af8fe13e",
+          "tt0141926"
+        ],
+        [
+          "B000E1ZK5A",
+          "mov_3146079226659276af8fe13e",
+          "tt0141926"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00003CXKJ",
+        "B00158K1CI"
+      ],
+      "imdb_id": "tt0230030",
+      "mappings": [
+        [
+          "B00003CXKJ",
+          "mov_ec25026a7066c03891432921",
+          "tt0230030"
+        ],
+        [
+          "B00158K1CI",
+          "mov_ec25026a7066c03891432921",
+          "tt0230030"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00003CXZ1",
+        "B000GTJT0C"
+      ],
+      "imdb_id": "tt0146316",
+      "mappings": [
+        [
+          "B00003CXZ1",
+          "mov_62849621721e8dba4d879ac5",
+          "tt0146316"
+        ],
+        [
+          "B000GTJT0C",
+          "mov_62849621721e8dba4d879ac5",
+          "tt0146316"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00004STGX",
+        "B0011XVLGW"
+      ],
+      "imdb_id": "tt0048657",
+      "mappings": [
+        [
+          "B00004STGX",
+          "mov_b679c98c840ceb8ddf3892ea",
+          "tt0048657"
+        ],
+        [
+          "B0011XVLGW",
+          "mov_b679c98c840ceb8ddf3892ea",
+          "tt0048657"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000059SJ0",
+        "B00005UQA2"
+      ],
+      "imdb_id": "tt0216787",
+      "mappings": [
+        [
+          "B000059SJ0",
+          "mov_c0af7bebd604a8e0ced2de40",
+          "tt0216787"
+        ],
+        [
+          "B00005UQA2",
+          "mov_c0af7bebd604a8e0ced2de40",
+          "tt0216787"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00005JL1P",
+        "B0000634AQ"
+      ],
+      "imdb_id": "tt0064418",
+      "mappings": [
+        [
+          "B00005JL1P",
+          "mov_be2ae1f260704ab3809b82cc",
+          "tt0064418"
+        ],
+        [
+          "B0000634AQ",
+          "mov_be2ae1f260704ab3809b82cc",
+          "tt0064418"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00005JMIJ",
+        "B00006AGHO"
+      ],
+      "imdb_id": "tt0324133",
+      "mappings": [
+        [
+          "B00005JMIJ",
+          "mov_a6c388e3284201a2f934e8b6",
+          "tt0324133"
+        ],
+        [
+          "B00006AGHO",
+          "mov_a6c388e3284201a2f934e8b6",
+          "tt0324133"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0000640SL",
+        "B000YKI4TA"
+      ],
+      "imdb_id": "tt0067384",
+      "mappings": [
+        [
+          "B0000640SL",
+          "mov_11f27bc3896ba8c547e62dfe",
+          "tt0067384"
+        ],
+        [
+          "B000YKI4TA",
+          "mov_11f27bc3896ba8c547e62dfe",
+          "tt0067384"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00006G8I5",
+        "B0001GH7HW"
+      ],
+      "imdb_id": "tt0062957",
+      "mappings": [
+        [
+          "B00006G8I5",
+          "mov_d3628fa9cdd5ac88bb49ae19",
+          "tt0062957"
+        ],
+        [
+          "B0001GH7HW",
+          "mov_d3628fa9cdd5ac88bb49ae19",
+          "tt0062957"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00008G8NN",
+        "B000BT96UU"
+      ],
+      "imdb_id": "tt0074506",
+      "mappings": [
+        [
+          "B00008G8NN",
+          "mov_b4b14689ae484da4aaffe4d8",
+          "tt0074506"
+        ],
+        [
+          "B000BT96UU",
+          "mov_b4b14689ae484da4aaffe4d8",
+          "tt0074506"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00008G8Q8",
+        "B005ENCIZI"
+      ],
+      "imdb_id": "tt0184503",
+      "mappings": [
+        [
+          "B00008G8Q8",
+          "mov_b897f7581a1c897d92e1a436",
+          "tt0184503"
+        ],
+        [
+          "B005ENCIZI",
+          "mov_b897f7581a1c897d92e1a436",
+          "tt0184503"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00009V7OI",
+        "B000URDCC6"
+      ],
+      "imdb_id": "tt0059742",
+      "mappings": [
+        [
+          "B00009V7OI",
+          "mov_f24ebf9837bb0de36acb55c7",
+          "tt0059742"
+        ],
+        [
+          "B000URDCC6",
+          "mov_f24ebf9837bb0de36acb55c7",
+          "tt0059742"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0000AISI4",
+        "B00021R7BM"
+      ],
+      "imdb_id": "tt0243609",
+      "mappings": [
+        [
+          "B0000AISI4",
+          "mov_1f674d95efb7b46a62ee523f",
+          "tt0243609"
+        ],
+        [
+          "B00021R7BM",
+          "mov_1f674d95efb7b46a62ee523f",
+          "tt0243609"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0000TPA4C",
+        "B001G7Q186"
+      ],
+      "imdb_id": "tt0063442",
+      "mappings": [
+        [
+          "B0000TPA4C",
+          "mov_55abade1bb932bc120a7ddbc",
+          "tt0063442"
+        ],
+        [
+          "B001G7Q186",
+          "mov_55abade1bb932bc120a7ddbc",
+          "tt0063442"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0001K2KXE",
+        "B000HT3PGK"
+      ],
+      "imdb_id": "tt0052225",
+      "mappings": [
+        [
+          "B0001K2KXE",
+          "mov_5599d899251cd97865205758",
+          "tt0052225"
+        ],
+        [
+          "B000HT3PGK",
+          "mov_5599d899251cd97865205758",
+          "tt0052225"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B00029LO0Y",
+        "B000621P8I"
+      ],
+      "imdb_id": "tt0299172",
+      "mappings": [
+        [
+          "B00029LO0Y",
+          "mov_7a27eea4a3f7ffae4d13257f",
+          "tt0299172"
+        ],
+        [
+          "B000621P8I",
+          "mov_7a27eea4a3f7ffae4d13257f",
+          "tt0299172"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0002MJT0I",
+        "B0006A9FKA"
+      ],
+      "imdb_id": "tt0365748",
+      "mappings": [
+        [
+          "B0002MJT0I",
+          "mov_9da8ca2644a789d3ada1f2a2",
+          "tt0365748"
+        ],
+        [
+          "B0006A9FKA",
+          "mov_9da8ca2644a789d3ada1f2a2",
+          "tt0365748"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B0009UC7HA",
+        "B000A3DB9Y"
+      ],
+      "imdb_id": "tt0318649",
+      "mappings": [
+        [
+          "B0009UC7HA",
+          "mov_2a6f236a73b27556c596d16e",
+          "tt0318649"
+        ],
+        [
+          "B000A3DB9Y",
+          "mov_2a6f236a73b27556c596d16e",
+          "tt0318649"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000BY9VO6",
+        "B0014HST4W"
+      ],
+      "imdb_id": "tt0439630",
+      "mappings": [
+        [
+          "B000BY9VO6",
+          "mov_54da6211995f66ff18ba7ebb",
+          "tt0439630"
+        ],
+        [
+          "B0014HST4W",
+          "mov_54da6211995f66ff18ba7ebb",
+          "tt0439630"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000E1YW04",
+        "B000LXH0AY"
+      ],
+      "imdb_id": "tt0294870",
+      "mappings": [
+        [
+          "B000E1YW04",
+          "mov_49b832cc6575b08e662334a6",
+          "tt0294870"
+        ],
+        [
+          "B000LXH0AY",
+          "mov_49b832cc6575b08e662334a6",
+          "tt0294870"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000E6ESEO",
+        "B001G7Q186"
+      ],
+      "imdb_id": "tt0063442",
+      "mappings": [
+        [
+          "B000E6ESEO",
+          "mov_55abade1bb932bc120a7ddbc",
+          "tt0063442"
+        ],
+        [
+          "B001G7Q186",
+          "mov_55abade1bb932bc120a7ddbc",
+          "tt0063442"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000GFLEIQ",
+        "B001B7CNXS"
+      ],
+      "imdb_id": "tt0146675",
+      "mappings": [
+        [
+          "B000GFLEIQ",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ],
+        [
+          "B001B7CNXS",
+          "mov_8d6a73df819ac3adbc3c6cd9",
+          "tt0146675"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000WCN8PA",
+        "B000WCN8PK"
+      ],
+      "imdb_id": "tt0388182",
+      "mappings": [
+        [
+          "B000WCN8PA",
+          "mov_9f1938ca7afb757be3a31dbd",
+          "tt0388182"
+        ],
+        [
+          "B000WCN8PK",
+          "mov_9f1938ca7afb757be3a31dbd",
+          "tt0388182"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000WMFZMY",
+        "B000WMFZNS"
+      ],
+      "imdb_id": "tt0054847",
+      "mappings": [
+        [
+          "B000WMFZMY",
+          "mov_069c315bd3c1ae173bc3ed93",
+          "tt0054847"
+        ],
+        [
+          "B000WMFZNS",
+          "mov_069c315bd3c1ae173bc3ed93",
+          "tt0054847"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B000ZECQ08",
+        "B004P9FAK2"
+      ],
+      "imdb_id": "tt0417741",
+      "mappings": [
+        [
+          "B000ZECQ08",
+          "mov_5cbe41b6f574d6ecbe3770e9",
+          "tt0417741"
+        ],
+        [
+          "B004P9FAK2",
+          "mov_5cbe41b6f574d6ecbe3770e9",
+          "tt0417741"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B001FB55LW",
+        "B001FB55M6"
+      ],
+      "imdb_id": "tt1068680",
+      "mappings": [
+        [
+          "B001FB55LW",
+          "mov_5df2076c4f20384c5995e325",
+          "tt1068680"
+        ],
+        [
+          "B001FB55M6",
+          "mov_5df2076c4f20384c5995e325",
+          "tt1068680"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B001NCDFU6",
+        "B001NCDFUG"
+      ],
+      "imdb_id": "tt0479952",
+      "mappings": [
+        [
+          "B001NCDFU6",
+          "mov_681f574a6a0320faf8be4ef8",
+          "tt0479952"
+        ],
+        [
+          "B001NCDFUG",
+          "mov_681f574a6a0320faf8be4ef8",
+          "tt0479952"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B004LWZW24",
+        "B004LWZW2E"
+      ],
+      "imdb_id": "tt1591095",
+      "mappings": [
+        [
+          "B004LWZW24",
+          "mov_65d9bf3a2e5cae3ebabaf7a2",
+          "tt1591095"
+        ],
+        [
+          "B004LWZW2E",
+          "mov_65d9bf3a2e5cae3ebabaf7a2",
+          "tt1591095"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "product_ids": [
+        "B005WAP2U6",
+        "B005WAP2V0"
+      ],
+      "imdb_id": "tt1540133",
+      "mappings": [
+        [
+          "B005WAP2U6",
+          "mov_dae938222ad8f8348c4e28f9",
+          "tt1540133"
+        ],
+        [
+          "B005WAP2V0",
+          "mov_dae938222ad8f8348c4e28f9",
+          "tt1540133"
+        ]
+      ],
+      "passed": true
+    }
+  ],
+  "aliases": [
+    {
+      "product_id": "B001MYIXAW",
+      "imdb_id": "tt1139797",
+      "external_id": "nm2968765",
+      "source_name": "Kare Hedebrant",
+      "canonical_name": "Kåre Hedebrant",
+      "person_ids": [
+        "per_0659f581cdd328aa17c9d583"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B004S801ZO",
+      "imdb_id": "tt0086242",
+      "external_id": "nm0467653",
+      "source_name": "Yuko Kotegawa",
+      "canonical_name": "Yûko Kotegawa",
+      "person_ids": [
+        "per_0ce8951acedfd54794f6c56d"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B004S801ZO",
+      "imdb_id": "tt0086242",
+      "external_id": "nm0411631",
+      "source_name": "Juzo Itami",
+      "canonical_name": "Jūzō Itami",
+      "person_ids": [
+        "per_273899df3545fdcc8a0e83be"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B004WPYO38",
+      "imdb_id": "tt0808526",
+      "external_id": "nm0001354",
+      "source_name": "Ciaran Hinds",
+      "canonical_name": "Ciarán Hinds",
+      "person_ids": [
+        "per_c7e8ae277596e664d76249c4"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B0055CP9BI",
+      "imdb_id": "tt1425257",
+      "external_id": "nm0955782",
+      "source_name": "Zhou Xun",
+      "canonical_name": "Xun Zhou",
+      "person_ids": [
+        "per_bccc026efa3193af9e0a5b8b"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B005LS4MW8",
+      "imdb_id": "tt1954498",
+      "external_id": "nm0668241",
+      "source_name": "Carl Payne",
+      "canonical_name": "Carl Anthony Payne II",
+      "person_ids": [
+        "per_59858979222505cb70089e0e"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B006ML50YC",
+      "imdb_id": "tt0053106",
+      "external_id": "nm0759967",
+      "source_name": "Tatyana Samojlova",
+      "canonical_name": "Tatyana Samoylova",
+      "person_ids": [
+        "per_f09c8206fefef78c1278b50a"
+      ],
+      "passed": true
+    },
+    {
+      "product_id": "B006ML50YC",
+      "imdb_id": "tt0053106",
+      "external_id": "nm0515106",
+      "source_name": "Vasili Livanov",
+      "canonical_name": "Vasiliy Livanov",
+      "person_ids": [
+        "per_6013b423bb64a9bb618ab75b"
+      ],
+      "passed": true
+    }
+  ],
+  "human_annotation": false,
+  "scope": "Production integration of agent-verified real-source examples; not independent accuracy evaluation",
+  "passed": true
+}

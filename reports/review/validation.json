@@ -1,0 +1,70 @@
+{
+  "review_date": "2026-10-26",
+  "timezone": "Asia/Shanghai",
+  "checks_executed_this_review": {
+    "pytest": {
+      "passed": true,
+      "tests": 137,
+      "subtests": 21,
+      "elapsed_seconds": 11.08,
+      "command": ".venv/Scripts/python.exe -m pytest -q"
+    },
+    "pdi_static": {
+      "passed": true,
+      "artifacts": 17,
+      "command": ".venv/Scripts/python.exe pdi/validate_artifacts.py",
+      "scope": "Static XML and dependencies; not a new engine execution"
+    },
+    "annotation_page_vm": {
+      "passed": true,
+      "checks": [
+        "movie and person each have 100 candidates",
+        "required fields enforced",
+        "isolated save and export preserve JSON boolean labels",
+        "unlabelled candidates remain null",
+        "clear restores unlabelled state",
+        "wrong entity type import rejected"
+      ],
+      "test_labels_written_to_disk": false
+    },
+    "annotation_page_browser": {
+      "passed": true,
+      "browser": "Microsoft Edge via Playwright, headless isolated context",
+      "checks": [
+        "local file loads without page errors",
+        "both queues contain 100 rows",
+        "incomplete annotation rejected",
+        "full-page screenshot visually inspected"
+      ],
+      "screenshot": "reports/review/annotation_page.png",
+      "test_labels_written_to_disk": false
+    },
+    "raw_roundtrip": {
+      "passed": true,
+      "sample_count": 1002,
+      "details": "reports/review/raw_roundtrip.json"
+    },
+    "production_integrity": {
+      "passed": true,
+      "method": "PRAGMA integrity_check",
+      "elapsed_seconds": 1278.74
+    },
+    "production_foreign_keys": {
+      "passed": true,
+      "violations": 0,
+      "method": "PRAGMA foreign_key_check",
+      "elapsed_seconds": 395.23
+    }
+  },
+  "previous_evidence_reviewed_not_reexecuted": {
+    "pdi_engine": {
+      "path": "reports/pdi/runtime_validation.json",
+      "scope": "9 isolated synthetic Pan/Kitchen checks; not the production full pipeline"
+    },
+    "real_entity_acceptance": {
+      "path": "reports/real_evidence/entity_acceptance.json",
+      "scope": "Isolated source-evidenced entity database; not production or human acceptance"
+    }
+  },
+  "overall_assignment_accepted": false
+}

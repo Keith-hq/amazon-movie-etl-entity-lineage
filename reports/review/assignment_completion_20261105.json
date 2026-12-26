@@ -1,0 +1,137 @@
+{
+  "generated_at": "2026-11-05T09:15:38.768113+00:00",
+  "overall_complete": false,
+  "assignment": "D:\\数据存储与管理\\数据存储与管理_ETL作业说明.docx",
+  "assignment_sha256": "bfdffff35a5328108de08e6147a2487d6e164b173150d91e97a0741f1e7adee0",
+  "audit_scope": "Read original assignment, current artifacts and saved full production evidence; read-only live counts and status distributions. No fresh full raw-file hash/integrity/foreign-key scan or production ETL run.",
+  "live_database": {
+    "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite",
+    "bytes": 23990620160,
+    "mtime_ns": 1793601773759489600,
+    "matches_saved_handoff_size_and_mtime": true
+  },
+  "live_counts": {
+    "products": 253059,
+    "users": 889176,
+    "movies": 8903,
+    "people": 12647,
+    "crawl_states": {
+      "not_collected": 252959,
+      "not_found": 11,
+      "parse_failed": 89
+    },
+    "classifications": {
+      "collection": 788,
+      "concert_other": 1426,
+      "movie": 8983,
+      "series": 2844,
+      "uncertain": 239018
+    }
+  },
+  "requirements": [
+    {
+      "requirement": "四 任务1 全量评论抽取",
+      "status": "complete_with_saved_production_evidence",
+      "finding": "7,911,684条评论、253,059产品、889,176用户；原始记录、精确去重映射、异常与源审计已形成。"
+    },
+    {
+      "requirement": "四 任务2 产品页面采集",
+      "status": "incomplete",
+      "finding": "完整清单已生成；生产库仅100个产品有采集结果，252,959个仍未采集。最新100个中11个不存在、89个解析失败，成功产品页面0。离线补充不是实时页面采集成功。"
+    },
+    {
+      "requirement": "四 任务3 电影筛选",
+      "status": "implemented_with_partial_coverage",
+      "finding": "分类规则与互斥状态统计已实现；8,983个产品映射电影，239,018个待确认；识别覆盖率3.5498%，作业未指定最低比例。"
+    },
+    {
+      "requirement": "六 任务4/5 电影人物合并",
+      "status": "implemented_evaluation_acceptance_incomplete",
+      "finding": "已有8,903个电影与12,647个人物及跨版本、别名实例；需补足独立评价的分集证据、难例覆盖和真实误合并分析。"
+    },
+    {
+      "requirement": "七 任务6 上映补全",
+      "status": "implemented_with_declared_missing_values",
+      "finding": "识别作品均有来源上映年份；完整日期、地区、上映类型及主演仍缺失。作业允许无法取得时保留NULL和原因，不能凭空补齐。"
+    },
+    {
+      "requirement": "七 任务7/8 冲突与评论清洗",
+      "status": "complete_with_saved_production_evidence",
+      "finding": "字段候选选择、日期语义分离、原始评论保留与5,146条精确重复的逻辑映射已有生产验证。"
+    },
+    {
+      "requirement": "八 ETL工具编排及执行证据",
+      "status": "incomplete_production_runtime_acceptance",
+      "finding": "PDI定义及9项隔离样本检查已通过，Python全量生产运行已完成；尚无PDI实际编排完整生产流程的全量运行与复核记录。"
+    },
+    {
+      "requirement": "九 字段级血缘",
+      "status": "complete_structural_evidence",
+      "finding": "字段候选、父子处理链、来源定位、采用理由与反向影响查询已有结构审计；不等于所有实体事实均经独立核验。"
+    },
+    {
+      "requirement": "十 实体匹配评价",
+      "status": "user_review_recorded_independence_and_coverage_pending",
+      "finding": "已记录电影101对、人物107对，均有正负例与P/R/F1。用户批量确认有效，AI辅助也获作业允许；但历史队列独立留出身份未认证、名字缩写等难例覆盖需加强，49个开发实例不能补入独立评价凑数。"
+    },
+    {
+      "requirement": "十 可复现恢复和结果查询",
+      "status": "complete_with_saved_test_evidence",
+      "finding": "固定离线样本、幂等、恢复、来源变化影响定位与7条生产查询有证据；174项测试、21项子测试通过。"
+    },
+    {
+      "requirement": "十一 提交报告实现与数据交接",
+      "status": "artifacts_present_final_handoff_refresh_pending",
+      "finding": "两份V1.3.0 Word、代码、模型、配置、数据位置与校验值均已存在；现用交接清单仍含旧C盘项目路径，历史总验收仍是早期状态，须生成当前交接与验收汇总。"
+    }
+  ],
+  "old_project_references_in_active_handoff": [
+    {
+      "field": "handoff.source_audit.path",
+      "value": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\source_audit.json"
+    },
+    {
+      "field": "handoff.quality.path",
+      "value": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\quality.json"
+    },
+    {
+      "field": "handoff.verification.path",
+      "value": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\verification.json"
+    },
+    {
+      "field": "handoff.recovery_powershell[2]",
+      "value": ".\\.venv\\Scripts\\python.exe -m amazon_etl quality --db \"D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite\" --output reports/recovered_quality.json --source-audit \"C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\source_audit.json\" --require-full"
+    }
+  ],
+  "approved_pairs": {
+    "movie": 101,
+    "person": 107
+  },
+  "held_out_status": "New biography sample not used for rule development; prior queues held-out independence not certified; development examples excluded.",
+  "full_pdi_pipeline_executed": false,
+  "mandatory_gap_groups": [
+    "product_collection_processing_backlog",
+    "evaluation_independence_and_hard_cases",
+    "production_etl_orchestration_execution_evidence",
+    "current_handoff_and_acceptance_summary"
+  ],
+  "not_automatic_failures": [
+    "AI-assisted labels explicitly reviewed by user",
+    "coverage below an unstated target",
+    "unknown dates or starring retained as NULL with reasons",
+    "lack of a blind review, which is not explicitly required"
+  ],
+  "source_sha256": {
+    "reports/production/quality.json": "14af04e8d6f9e32633a139561e60543cb220e89695cc5854b380ec7bbedbea1b",
+    "reports/production/coverage.json": "d72712313b7e7bd8451de9210321579f81b592b6ba5222cae7c3cdb267f6d28b",
+    "reports/production/verification.json": "ca130ab20e1dc5d03415399b8584645111719e40b226fe1ac44b5e534b395fe8",
+    "reports/production/idempotence.json": "342112f1e0e79f689ae0eb6f757560ff5eed3be464b227d62d5befe20674b9b0",
+    "reports/production/queries.json": "bd5059ad68e9af16663ee8d8d5da97f192d4d11b5606ede79f2da3b50f77816f",
+    "reports/production/pilot_crawl_import.json": "d15e200f930c1ef729bab9ea1dd16ecfdbc6a81f9680ec706412ab04338a8eaf",
+    "reports/production/data_handoff.json": "93952531364130767245fd1b6415b339ba6a39c7148054d2a14c6527c033ecd7",
+    "reports/pdi/runtime_validation.json": "829e4aaf9e630e1bdd0f76d2b62908312db14ff33d41ea5c8d802466eeee1056",
+    "evaluation/ai_review/summary.json": "32dd948d8317c8ade50450f816f043b162fc8d8906c93dee366c2077cac87f84",
+    "reports/review/batch_approval.json": "43aa637d6ff3bfe876cef188260665b1e3ebfffc27ff9f3a17d2d5ccafccb13b",
+    "reports/review/batch_validation.json": "c213c1ffae6954cdb332aee81cda071d441397a9fe66949f9c773eb714e99328"
+  }
+}

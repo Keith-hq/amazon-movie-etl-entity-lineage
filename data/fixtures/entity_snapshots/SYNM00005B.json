@@ -1,0 +1,28 @@
+{
+  "cast": [
+    {
+      "external_id": "nm9100005",
+      "name": "Performer 5"
+    }
+  ],
+  "classification": "movie",
+  "directors": [
+    {
+      "external_id": "nm9000005",
+      "name": "Director 5"
+    }
+  ],
+  "edition": {
+    "format": "Blu-ray",
+    "product_release_date": "2025-01-01"
+  },
+  "genres": [
+    "Drama"
+  ],
+  "imdb_id": "tt9000005",
+  "notice": "SYNTHETIC TEST ONLY; not crawled data or human evaluation",
+  "product_id": "SYNM00005B",
+  "synthetic": true,
+  "title": "Synthetic Work 5",
+  "year": 2005
+}

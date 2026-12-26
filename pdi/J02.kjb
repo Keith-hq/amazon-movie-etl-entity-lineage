@@ -1,0 +1,400 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<job>
+  <name>J02</name>
+  <description>Serial workflow; every false result routes to FAIL</description>
+  <job_version>1.0.0</job_version>
+  <directory>/</directory>
+  <parameters>
+    <parameter>
+      <name>PROJECT_ROOT</name>
+      <default_value />
+      <description>Required absolute path</description>
+    </parameter>
+    <parameter>
+      <name>PYTHON_EXE</name>
+      <default_value />
+      <description>Required absolute path</description>
+    </parameter>
+    <parameter>
+      <name>POWERSHELL_EXE</name>
+      <default_value>powershell.exe</default_value>
+      <description>Execution setting</description>
+    </parameter>
+    <parameter>
+      <name>DB_PATH</name>
+      <default_value />
+      <description>Required absolute path</description>
+    </parameter>
+    <parameter>
+      <name>SOURCE_PATH</name>
+      <default_value />
+      <description>Required absolute path</description>
+    </parameter>
+    <parameter>
+      <name>SNAPSHOT_DIR</name>
+      <default_value />
+      <description>Required absolute path</description>
+    </parameter>
+    <parameter>
+      <name>METADATA_PATH</name>
+      <default_value />
+      <description>Required absolute path</description>
+    </parameter>
+    <parameter>
+      <name>REPORT_DIR</name>
+      <default_value />
+      <description>Required absolute path</description>
+    </parameter>
+    <parameter>
+      <name>CRAWL_LIMIT</name>
+      <default_value>100</default_value>
+      <description>Execution setting</description>
+    </parameter>
+  </parameters>
+  <entries>
+    <entry>
+      <name>START</name>
+      <description />
+      <type>SPECIAL</type>
+      <parallel>N</parallel>
+      <draw>Y</draw>
+      <nr>0</nr>
+      <xloc>60</xloc>
+      <yloc>120</yloc>
+      <start>Y</start>
+      <dummy>N</dummy>
+      <repeat>N</repeat>
+      <schedulerType>0</schedulerType>
+      <intervalSeconds>0</intervalSeconds>
+      <intervalMinutes>60</intervalMinutes>
+      <hour>12</hour>
+      <minutes>0</minutes>
+      <weekDay>1</weekDay>
+      <DayOfMonth>1</DayOfMonth>
+    </entry>
+    <entry>
+      <name>CRAWL</name>
+      <description />
+      <type>SHELL</type>
+      <parallel>N</parallel>
+      <draw>Y</draw>
+      <nr>0</nr>
+      <xloc>230</xloc>
+      <yloc>120</yloc>
+      <filename>${POWERSHELL_EXE}</filename>
+      <work_directory>${PROJECT_ROOT}</work_directory>
+      <arg_from_previous>N</arg_from_previous>
+      <exec_per_row>N</exec_per_row>
+      <set_logfile>N</set_logfile>
+      <set_append_logfile>N</set_append_logfile>
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <logfile />
+      <logext>log</logext>
+      <loglevel>Basic</loglevel>
+      <insertScript>N</insertScript>
+      <script />
+      <argument0>-NoProfile</argument0>
+      <argument1>-NonInteractive</argument1>
+      <argument2>-ExecutionPolicy</argument2>
+      <argument3>Bypass</argument3>
+      <argument4>-File</argument4>
+      <argument5>${PROJECT_ROOT}/pdi/invoke_stage.ps1</argument5>
+      <argument6>-Stage</argument6>
+      <argument7>CRAWL</argument7>
+      <argument8>-ProjectRoot</argument8>
+      <argument9>${PROJECT_ROOT}</argument9>
+      <argument10>-PythonExe</argument10>
+      <argument11>${PYTHON_EXE}</argument11>
+      <argument12>-DbPath</argument12>
+      <argument13>${DB_PATH}</argument13>
+      <argument14>-SourcePath</argument14>
+      <argument15>${SOURCE_PATH}</argument15>
+      <argument16>-SnapshotDir</argument16>
+      <argument17>${SNAPSHOT_DIR}</argument17>
+      <argument18>-MetadataPath</argument18>
+      <argument19>${METADATA_PATH}</argument19>
+      <argument20>-ReportDir</argument20>
+      <argument21>${REPORT_DIR}</argument21>
+      <argument22>-CrawlLimit</argument22>
+      <argument23>${CRAWL_LIMIT}</argument23>
+    </entry>
+    <entry>
+      <name>T03</name>
+      <description />
+      <type>TRANS</type>
+      <parallel>N</parallel>
+      <draw>Y</draw>
+      <nr>0</nr>
+      <xloc>400</xloc>
+      <yloc>120</yloc>
+      <specification_method>filename</specification_method>
+      <filename>${PROJECT_ROOT}/pdi/T03.ktr</filename>
+      <arg_from_previous>N</arg_from_previous>
+      <params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row>
+      <clear_rows>Y</clear_rows>
+      <clear_files>Y</clear_files>
+      <set_logfile>N</set_logfile>
+      <set_append_logfile>N</set_append_logfile>
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <loglevel>Basic</loglevel>
+      <wait_until_finished>Y</wait_until_finished>
+      <follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder>
+      <cluster>N</cluster>
+      <run_configuration>Pentaho local</run_configuration>
+      <logging_remote_work>N</logging_remote_work>
+      <suppress_result_data>N</suppress_result_data>
+      <parameters>
+        <pass_all_parameters>Y</pass_all_parameters>
+        <parameter>
+          <name>PROJECT_ROOT</name>
+          <stream_name />
+          <value>${PROJECT_ROOT}</value>
+        </parameter>
+        <parameter>
+          <name>PYTHON_EXE</name>
+          <stream_name />
+          <value>${PYTHON_EXE}</value>
+        </parameter>
+        <parameter>
+          <name>POWERSHELL_EXE</name>
+          <stream_name />
+          <value>${POWERSHELL_EXE}</value>
+        </parameter>
+        <parameter>
+          <name>DB_PATH</name>
+          <stream_name />
+          <value>${DB_PATH}</value>
+        </parameter>
+        <parameter>
+          <name>SOURCE_PATH</name>
+          <stream_name />
+          <value>${SOURCE_PATH}</value>
+        </parameter>
+        <parameter>
+          <name>SNAPSHOT_DIR</name>
+          <stream_name />
+          <value>${SNAPSHOT_DIR}</value>
+        </parameter>
+        <parameter>
+          <name>METADATA_PATH</name>
+          <stream_name />
+          <value>${METADATA_PATH}</value>
+        </parameter>
+        <parameter>
+          <name>REPORT_DIR</name>
+          <stream_name />
+          <value>${REPORT_DIR}</value>
+        </parameter>
+        <parameter>
+          <name>CRAWL_LIMIT</name>
+          <stream_name />
+          <value>${CRAWL_LIMIT}</value>
+        </parameter>
+      </parameters>
+    </entry>
+    <entry>
+      <name>T04</name>
+      <description />
+      <type>TRANS</type>
+      <parallel>N</parallel>
+      <draw>Y</draw>
+      <nr>0</nr>
+      <xloc>570</xloc>
+      <yloc>120</yloc>
+      <specification_method>filename</specification_method>
+      <filename>${PROJECT_ROOT}/pdi/T04.ktr</filename>
+      <arg_from_previous>N</arg_from_previous>
+      <params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row>
+      <clear_rows>Y</clear_rows>
+      <clear_files>Y</clear_files>
+      <set_logfile>N</set_logfile>
+      <set_append_logfile>N</set_append_logfile>
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <loglevel>Basic</loglevel>
+      <wait_until_finished>Y</wait_until_finished>
+      <follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder>
+      <cluster>N</cluster>
+      <run_configuration>Pentaho local</run_configuration>
+      <logging_remote_work>N</logging_remote_work>
+      <suppress_result_data>N</suppress_result_data>
+      <parameters>
+        <pass_all_parameters>Y</pass_all_parameters>
+        <parameter>
+          <name>PROJECT_ROOT</name>
+          <stream_name />
+          <value>${PROJECT_ROOT}</value>
+        </parameter>
+        <parameter>
+          <name>PYTHON_EXE</name>
+          <stream_name />
+          <value>${PYTHON_EXE}</value>
+        </parameter>
+        <parameter>
+          <name>POWERSHELL_EXE</name>
+          <stream_name />
+          <value>${POWERSHELL_EXE}</value>
+        </parameter>
+        <parameter>
+          <name>DB_PATH</name>
+          <stream_name />
+          <value>${DB_PATH}</value>
+        </parameter>
+        <parameter>
+          <name>SOURCE_PATH</name>
+          <stream_name />
+          <value>${SOURCE_PATH}</value>
+        </parameter>
+        <parameter>
+          <name>SNAPSHOT_DIR</name>
+          <stream_name />
+          <value>${SNAPSHOT_DIR}</value>
+        </parameter>
+        <parameter>
+          <name>METADATA_PATH</name>
+          <stream_name />
+          <value>${METADATA_PATH}</value>
+        </parameter>
+        <parameter>
+          <name>REPORT_DIR</name>
+          <stream_name />
+          <value>${REPORT_DIR}</value>
+        </parameter>
+        <parameter>
+          <name>CRAWL_LIMIT</name>
+          <stream_name />
+          <value>${CRAWL_LIMIT}</value>
+        </parameter>
+      </parameters>
+    </entry>
+    <entry>
+      <name>FAIL</name>
+      <description />
+      <type>SHELL</type>
+      <parallel>N</parallel>
+      <draw>Y</draw>
+      <nr>0</nr>
+      <xloc>230</xloc>
+      <yloc>320</yloc>
+      <filename>${POWERSHELL_EXE}</filename>
+      <work_directory>${PROJECT_ROOT}</work_directory>
+      <arg_from_previous>N</arg_from_previous>
+      <exec_per_row>N</exec_per_row>
+      <set_logfile>N</set_logfile>
+      <set_append_logfile>N</set_append_logfile>
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <logfile />
+      <logext>log</logext>
+      <loglevel>Basic</loglevel>
+      <insertScript>N</insertScript>
+      <script />
+      <argument0>-NoProfile</argument0>
+      <argument1>-NonInteractive</argument1>
+      <argument2>-ExecutionPolicy</argument2>
+      <argument3>Bypass</argument3>
+      <argument4>-File</argument4>
+      <argument5>${PROJECT_ROOT}/pdi/invoke_stage.ps1</argument5>
+      <argument6>-Stage</argument6>
+      <argument7>FAIL</argument7>
+      <argument8>-ProjectRoot</argument8>
+      <argument9>${PROJECT_ROOT}</argument9>
+      <argument10>-PythonExe</argument10>
+      <argument11>${PYTHON_EXE}</argument11>
+      <argument12>-DbPath</argument12>
+      <argument13>${DB_PATH}</argument13>
+      <argument14>-SourcePath</argument14>
+      <argument15>${SOURCE_PATH}</argument15>
+      <argument16>-SnapshotDir</argument16>
+      <argument17>${SNAPSHOT_DIR}</argument17>
+      <argument18>-MetadataPath</argument18>
+      <argument19>${METADATA_PATH}</argument19>
+      <argument20>-ReportDir</argument20>
+      <argument21>${REPORT_DIR}</argument21>
+      <argument22>-CrawlLimit</argument22>
+      <argument23>${CRAWL_LIMIT}</argument23>
+    </entry>
+    <entry>
+      <name>SUCCESS</name>
+      <description />
+      <type>SUCCESS</type>
+      <parallel>N</parallel>
+      <draw>Y</draw>
+      <nr>0</nr>
+      <xloc>740</xloc>
+      <yloc>120</yloc>
+    </entry>
+  </entries>
+  <hops>
+    <hop>
+      <from>START</from>
+      <to>CRAWL</to>
+      <from_nr>0</from_nr>
+      <to_nr>0</to_nr>
+      <enabled>Y</enabled>
+      <evaluation>Y</evaluation>
+      <unconditional>Y</unconditional>
+    </hop>
+    <hop>
+      <from>CRAWL</from>
+      <to>T03</to>
+      <from_nr>0</from_nr>
+      <to_nr>0</to_nr>
+      <enabled>Y</enabled>
+      <evaluation>Y</evaluation>
+      <unconditional>N</unconditional>
+    </hop>
+    <hop>
+      <from>CRAWL</from>
+      <to>FAIL</to>
+      <from_nr>0</from_nr>
+      <to_nr>0</to_nr>
+      <enabled>Y</enabled>
+      <evaluation>N</evaluation>
+      <unconditional>N</unconditional>
+    </hop>
+    <hop>
+      <from>T03</from>
+      <to>T04</to>
+      <from_nr>0</from_nr>
+      <to_nr>0</to_nr>
+      <enabled>Y</enabled>
+      <evaluation>Y</evaluation>
+      <unconditional>N</unconditional>
+    </hop>
+    <hop>
+      <from>T03</from>
+      <to>FAIL</to>
+      <from_nr>0</from_nr>
+      <to_nr>0</to_nr>
+      <enabled>Y</enabled>
+      <evaluation>N</evaluation>
+      <unconditional>N</unconditional>
+    </hop>
+    <hop>
+      <from>T04</from>
+      <to>SUCCESS</to>
+      <from_nr>0</from_nr>
+      <to_nr>0</to_nr>
+      <enabled>Y</enabled>
+      <evaluation>Y</evaluation>
+      <unconditional>N</unconditional>
+    </hop>
+    <hop>
+      <from>T04</from>
+      <to>FAIL</to>
+      <from_nr>0</from_nr>
+      <to_nr>0</to_nr>
+      <enabled>Y</enabled>
+      <evaluation>N</evaluation>
+      <unconditional>N</unconditional>
+    </hop>
+  </hops>
+  <notepads />
+</job>

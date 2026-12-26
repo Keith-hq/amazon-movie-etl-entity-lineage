@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-12-14T06:11:35.566360+00:00",
+  "historical_source": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\meta_Movies_and_TV.json.gz",
+  "historical_source_sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+  "candidate_input_sha256": "c11edeba31f0179972bfd41721466759b4267a8aaf6d1e9a58d1a0c5fbd5e108",
+  "output_sha256": "65fe049ce2c293ed445f91dbfd2734f9724ba8e6167d0c0c04abe68d177f41d6",
+  "candidates": 34439,
+  "counts": {
+    "no_historical_metadata_record": 23907,
+    "candidate_pending_edition_confirmation": 34436,
+    "historical_asin_and_full_title_agree": 5457,
+    "historical_asin_title_differs": 2615,
+    "historical_asin_ambiguous": 2460,
+    "conflict_requires_review": 3
+  },
+  "gzip_crc_verified": true,
+  "scope": "Exact title comparison does not establish edition identity."
+}

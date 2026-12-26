@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-14T07:07:14.543783+00:00",
+  "source_url": "https://snap.stanford.edu/data/bigdata/amazon/amazon-meta.txt.gz",
+  "source_sha256": "c3f21ed369cf859c8f97c9249532a957a52e00101339077dd564eca51483c232",
+  "source_bytes": 210807517,
+  "gzip_crc_verified": true,
+  "inventory_sha256": "c6268e204914b5f16d9f213c10b867dd2fdbe73dc9eb9946f6581098e9bad453",
+  "pending_products": 252946,
+  "previously_uncovered_products": 72882,
+  "newly_matched_products": 5703,
+  "matched_products_with_title": 5693,
+  "still_unmatched_products": 67179,
+  "counts": {
+    "source_records": 548552,
+    "matched_records": 5703,
+    "with_title": 5693,
+    "not_marked_discontinued": 5693,
+    "group_DVD": 1828,
+    "group_Video": 3860,
+    "without_title": 10,
+    "discontinued": 10,
+    "group_unknown": 10,
+    "group_Book": 2,
+    "group_CE": 1,
+    "group_Sports": 1,
+    "group_Music": 1
+  },
+  "output_sha256": "8517ad7df2a93151380c842740c33585e99fa13b37cd04c120114d0150212589",
+  "scope": "Source ASIN equality only; evidence does not imply a confirmed work match."
+}

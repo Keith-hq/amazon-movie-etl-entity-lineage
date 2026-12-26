@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-25T11:46:59.572558+00:00",
+  "outcomes_sha256": "e12ec6fdc50a0472e135218247164a1c4ffaa35f8c06dd8dcc0e4cefe9c1042d",
+  "outcome_rows": 2301,
+  "outcome_products": 2172,
+  "verified_success": 1499,
+  "inserted_reader_products": 123,
+  "inserted_reader_fields": 1230,
+  "alternate_success_evidence": 0,
+  "covered_before": 199283,
+  "covered_after": 200803,
+  "total_products": 253059,
+  "uncovered_after": 52256,
+  "scope": "Reader-extracted titles and details are source evidence for the exact ASIN; classification does not confirm a work identity."
+}

@@ -1,0 +1,78 @@
+{
+  "started_at": "2026-12-14T04:55:22.734071+00:00",
+  "robots_requests": 1,
+  "product_fetch_calls": 1,
+  "network_requests_observed": 2,
+  "product_responses": 1,
+  "user_agent": "AmazonMovieETL/1.0 (+https://github.com/Keith-hq/amazon-movie-etl-entity-lineage)",
+  "single_concurrency": true,
+  "minimum_delay_seconds": 5,
+  "impersonate": null,
+  "stealthy_headers": false,
+  "follow_redirects": false,
+  "retries": 1,
+  "outcomes": [
+    {
+      "asin": "000504846X",
+      "url": "https://www.amazon.com/dp/000504846X",
+      "final_url": "https://www.amazon.com/dp/000504846X",
+      "status": 200,
+      "state": "blocked",
+      "reason": "verification_page",
+      "verification_markers": [
+        "validatecaptcha",
+        "automated access to amazon"
+      ],
+      "body_sha256": "c19123cfe9995361d705c62d1462267309d415fd15faf0aca4b2a1e3c592e087",
+      "body_bytes": 3781,
+      "snapshot": "product_response.html",
+      "headers": {
+        "content-type": "text/html",
+        "content-length": "3781",
+        "date": "Mon, 14 Dec 2026 04:55:29 GMT",
+        "x-amz-rid": "M3XJ856HYEGSA09ZT1E6",
+        "server": "Server",
+        "strict-transport-security": "max-age=47474747; includeSubDomains; preload",
+        "x-cache": "Miss from cloudfront",
+        "via": "1.1 9a42545af7c0e831606287d59d6ced80.cloudfront.net (CloudFront)",
+        "x-amz-cf-pop": "HKG61-P1",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "x-amz-cf-id": "FYNiGXc227wjnMp86Wc-R0oF-1wdjVWc9GdIRFNYQ-eP0GaMO8T_sQ=="
+      },
+      "observed_at": "2026-12-14T04:55:28.593461+00:00"
+    }
+  ],
+  "target_asin": "000504846X",
+  "robots": {
+    "status": 200,
+    "url": "https://www.amazon.com/robots.txt",
+    "sha256": "74fa27e28cd9d80bdd155ffecf3a033ea2e195a80c83d6fa46acb20665c3cb4d",
+    "headers": {
+      "Content-Type": "text/plain",
+      "Content-Length": "7947",
+      "Connection": "close",
+      "Date": "Mon, 14 Dec 2026 04:55:23 GMT",
+      "server": "Server",
+      "x-amz-request-id": "VZYD1MJ8DGY7QEGX",
+      "last-modified": "Fri, 09 Oct 2026 09:46:17 GMT",
+      "etag": "\"9b59b0962b347282c341848d96418e4f\"",
+      "x-amz-server-side-encryption": "AES256",
+      "accept-ranges": "bytes",
+      "vary": "User-Agent,Accept-Encoding",
+      "x-amz-rid": "DBQDD7ME9MVFD3DHHJ2C",
+      "strict-transport-security": "max-age=47474747; includeSubDomains; preload",
+      "x-frame-options": "SAMEORIGIN",
+      "edge-cache-control": "no-store,no-cache,stale-if-error=0,stale-while-revalidate=0",
+      "X-Cache": "Miss from cloudfront",
+      "Via": "1.1 6c60c1c367107d35d07ef2998f1527ec.cloudfront.net (CloudFront)",
+      "X-Amz-Cf-Pop": "HKG61-P1",
+      "Alt-Svc": "h3=\":443\"; ma=86400",
+      "X-Amz-Cf-Id": "ibOZIM-aaKnweNoDBAXOp72uL1qt6lKz2fK-aTuXbmKJ2S2J8toByA=="
+    },
+    "observed_at": "2026-12-14T04:55:23.450074+00:00",
+    "target_allowed": true
+  },
+  "product_request_started_at": "2026-12-14T04:55:27.735743+00:00",
+  "stop_reason": "verification_page",
+  "finished_at": "2026-12-14T04:55:28.593481+00:00"
+}

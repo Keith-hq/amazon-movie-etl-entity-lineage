@@ -1,0 +1,28 @@
+{
+  "cast": [
+    {
+      "external_id": "nm9100003",
+      "name": "Performer 3"
+    }
+  ],
+  "classification": "movie",
+  "directors": [
+    {
+      "external_id": "nm9000003",
+      "name": "Director 3"
+    }
+  ],
+  "edition": {
+    "format": "DVD",
+    "product_release_date": "2013-01-01"
+  },
+  "genres": [
+    "Drama"
+  ],
+  "imdb_id": "tt9000003",
+  "notice": "SYNTHETIC TEST ONLY; not crawled data or human evaluation",
+  "product_id": "SYNM00003A",
+  "synthetic": true,
+  "title": "Synthetic Work 3",
+  "year": 2003
+}

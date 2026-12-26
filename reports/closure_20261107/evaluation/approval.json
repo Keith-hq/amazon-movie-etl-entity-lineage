@@ -1,0 +1,706 @@
+{
+  "approval_id": "final_holdout_20261107T095352058279Z",
+  "recorded_at": "2026-11-07T09:53:52.058279+00:00",
+  "statement": "我已审核，接受本批全部初评并授权代录",
+  "reviewer": "用户 本会话明确人工复核确认",
+  "authorization_source": "direct_user_reply_in_current_conversation",
+  "workflow": "ai_assisted_human_review",
+  "confirmation_mode": "explicit_batch_acceptance",
+  "matcher_sha256": "3e9ba34b3a601234f9f497a735ea6253483b4e640a558cba96a4fd23f04c9563",
+  "freeze_sha256": "86726b2aea7a6ec78c58481fe663704fe924006572f454645ab45c9f5939220b",
+  "summary_sha256": "adfc719b4bbc88bd0b1fedb94963055b6864c71c546c02f948a13bf67adb505b",
+  "entities": {
+    "movie": {
+      "file": "evaluation/final_holdout/movie_pairs.jsonl",
+      "sha256": "1869b8aa6cde2dc7596ac177123c2cbf0c43ebd0825c6845b4d7404d024ab61b",
+      "ai_source_sha256": "7ebf3bb2149fd13320db39bbd8fa6139edbba471d6020111fa6875d617c9b0af",
+      "pairs": 134,
+      "positive": 60,
+      "negative": 74,
+      "metrics": {
+        "entity_type": "movie",
+        "pairs": 134,
+        "pending_pairs": 0,
+        "excluded_development_examples": 0,
+        "ai_assisted_human_reviewed_pairs": 134,
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 74,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "review_rate": 0.0,
+        "zero_denominator_policy": "undefined metrics are null",
+        "errors": [],
+        "scope": "Human-reviewed sample only; AI suggestions were visible for the reported AI-assisted pairs. Not a blind independent assessment; does not establish population accuracy, held-out status or human provenance automatically."
+      },
+      "diagnostic": {
+        "entity_type": "movie",
+        "pairs": 134,
+        "pending_pairs": 0,
+        "excluded_development_examples": 0,
+        "ai_assisted_human_reviewed_pairs": 134,
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 74,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "review_rate": 0.022388059701492536,
+        "zero_denominator_policy": "undefined metrics are null",
+        "errors": [
+          {
+            "pair_id": "movie_holdout_452b9f6026ec1a54d5d89506",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_767747479894f67230af5aa9",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_217350fbc59a584390f0f5b5",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_8b93c42dbb787647d79c81bf",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_7af43e79ff1638aa765aad11",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_1d596bc9270ced8af1055f9a",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_4ebfbc149369d8337a6ad334",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_0e3c076928d59c72c52c51bb",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_19c160fd2849034fb057c6bd",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_538ec1f5b261434ddffd0250",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_2c0c45805471b396e6778679",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_76a050336dda11003b1658e2",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_42553f76af31d12323e66a66",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_d10e93ff59366611340600c0",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_db93fa0414f9d4dcc6e72489",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_eeb2caf8085b5d25dd59320f",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_0d7ab08f043bf4525fe16fcc",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_b0d33a9b620be8c9e591105a",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_88ef59e96468dfd73c89212e",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_a702958749ab9c5bb2d9e944",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_b1d239070ff130849a5615e4",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_a81c1ce66034d10daededb48",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_1e532e8da8289b034904f4b5",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_24763708312f90c4c028fa5a",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_1bc3bb1de1bb315f80c51b3b",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_06836742814351e6d67a9798",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_cb354be8e830d2626aa62abf",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_903a8e93bc41649e963bce8e",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_81862ccbd83c64f9dfb06d59",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_c8b627f52ba66a51cc028c34",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_0971ec26b6c67e3ccce21ce2",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_b11ac9d5a1a28327a201c4b3",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_41c39e50ee5eb8eb6d942bb8",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_f7a512c9f117c53cd2fbf22d",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_7b49c7bb1c31c78449cc994a",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_d21b284a3fcec24be6058434",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_b6ff9bb8194f6bbc0a395a35",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_c2231cf6816bee617acb8a94",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_2a5be149f5147912203bb6ba",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_b9a001637c2dd6d5c2e83ba2",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_4181627e8538b515733c8b1f",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_406120688717d74c323022ae",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_e59626851c8c9fea2eb648d9",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_ef034c5f3b63694adc0f404f",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_2602058c1215c67d02efcdce",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_4b992dad7c8ae986ba7cbc57",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_6f9c2984fa4c43bd26ab7a3a",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_f59f1a9986b40a780ac287c3",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_8db0c754781226e78d93642d",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_c2e5069510be274832fa1ebc",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_1fc909e45eedaa0b54895e1a",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_0bd8b68837235d3b1515b0fb",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_0becfce14016f917e2d118ca",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_92a53479038670b21654b541",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_c129528a38e44db642011544",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_4adc6ed2c8de16eff2ddf9bb",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_264580eb84b0bad28057847f",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_d4e0a9244bc2713736a8994d",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_d8c1f37c51f7481a75355dd0",
+            "predicted": "do_not_merge",
+            "label": true
+          },
+          {
+            "pair_id": "movie_holdout_a6bbc65c86ed9e509d25b4cf",
+            "predicted": "do_not_merge",
+            "label": true
+          }
+        ],
+        "scope": "Sensitivity diagnostic on the same reviewed pairs with IDs withheld; not an additional human-labelled sample or a population accuracy estimate."
+      }
+    },
+    "person": {
+      "file": "evaluation/final_holdout/person_pairs.jsonl",
+      "sha256": "c969c2d9304c5463229887a297215371f60d75acbbf78dc065c4fc503505c391",
+      "ai_source_sha256": "2ecb55894353c19556bec9fcacb96a87a7dd3d5cce784669a3d8fd8aa38e05b4",
+      "pairs": 120,
+      "positive": 60,
+      "negative": 60,
+      "metrics": {
+        "entity_type": "person",
+        "pairs": 120,
+        "pending_pairs": 0,
+        "excluded_development_examples": 0,
+        "ai_assisted_human_reviewed_pairs": 120,
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 60,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "review_rate": 0.0,
+        "zero_denominator_policy": "undefined metrics are null",
+        "errors": [],
+        "scope": "Human-reviewed sample only; AI suggestions were visible for the reported AI-assisted pairs. Not a blind independent assessment; does not establish population accuracy, held-out status or human provenance automatically."
+      },
+      "diagnostic": {
+        "entity_type": "person",
+        "pairs": 120,
+        "pending_pairs": 0,
+        "excluded_development_examples": 0,
+        "ai_assisted_human_reviewed_pairs": 120,
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 60,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "review_rate": 1.0,
+        "zero_denominator_policy": "undefined metrics are null",
+        "errors": [
+          {
+            "pair_id": "person_holdout_d9a165d84a1e92581fa5bc3c",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_6b3703ca09b3712cfaf0ace8",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_161546c0aafd19b75d81adba",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_9a1f349f490f65244568ef18",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_5384ce977e15d49cb10d23db",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_8226fe31071de26b744ee2aa",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_b5a6f5e5b76290ee02dd80d4",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_5612b91d5670d26e2a9bf8e2",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_bd6e755e31414552106f4185",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_f23a10233bccd2de23699dbc",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_9ac203b8849b86745c33509f",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_faedd37bf70dcc01c09fe211",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_96defd0ce3553cd6d5970b99",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_82e6b4399edfae06c4a3960e",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_c9359b812662e63963eae850",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_2ec68e9c623cdd6e496d7bae",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_ebc3f35c972e0da5afcde88e",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_b34602aa767ba3dde966411e",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_f259d2781bf5bd5d66ce5a73",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_7f1969a18defe51844161e81",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_dc5c93e5f227923825c33810",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_27cdcf268e03f40e3f4d9c61",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_81719d7bc2c06f3c522e1140",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_783bff8ee578f3424fef6116",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_48f00527559d81cad840e473",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_9ebb0ec77e0cdd8912b10c97",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_7fa780e53910e9a0705cef89",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_07468412c554b124223cc28d",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_453880e2c1e22772c1d939ce",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_a23fae5c95f519d937feafae",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_e6ab1f099ed28cc17901542e",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_862efb5014c4f8f7c2b88e63",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_7f18acf22dfd413662c6a5bf",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_dd2d8aeaca63b6cd005b52ca",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_8df7ed63a5e3def82b47aa9e",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_6dda20ed71603e2632738770",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_934acfb9ffb94f9e7c9c2cb7",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_8f4c18c2e2aba610bf8d9875",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_6f8505b622d597ffea9117c1",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_668792bb5b531e6c2bf535e5",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_b5edd5ed9a03c0a0438eb93b",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_001b471d838e3eac12e479f1",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_2e355c57d4e719d7a109cfa2",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_1fc42ed98efbff556ba5eb28",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_eafcfa58651773c4f53f2591",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_fd3ae7bdbbe2344d513a7a0d",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_ceba7ea8d32ce8f95b396c76",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_6fb2d2d7885d439fa7df1abf",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_37a7d96ad7c11957b3333a0e",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_0000d1701e49bc3d927979b6",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_78a4e999f76f4ec98f1d3d4c",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_aa16629e600d16a7d67cc1b1",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_823c727d73b701cd90144478",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_2520259b99146cc9f342a7a4",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_6a0709ee3b1ce895c0c24944",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_45dbe306c8706650990c9399",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_3de86527c5f99f8b6056ecff",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_d92279dc0ef7cfcd7c95dbe6",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_5a520f23ae0504e049f697b1",
+            "predicted": "review",
+            "label": true
+          },
+          {
+            "pair_id": "person_holdout_108d870ecd4af5a2e5d19c05",
+            "predicted": "review",
+            "label": true
+          }
+        ],
+        "scope": "Sensitivity diagnostic on the same reviewed pairs with IDs withheld; not an additional human-labelled sample or a population accuracy estimate."
+      }
+    }
+  },
+  "population_accuracy_certified": false,
+  "independence": "Prospectively frozen; entity-disjoint from recorded development, tests and prior evaluation. Not blind; challenge sampling and positive ascertainment bias disclosed."
+}

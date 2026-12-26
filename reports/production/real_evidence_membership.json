@@ -1,0 +1,19 @@
+{
+  "input": [
+    "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+    "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\catalog_evidence\\normalized.catalog_evidence.jsonl"
+  ],
+  "input_rows": 18010,
+  "accepted_rows": 17998,
+  "accepted_products": 8983,
+  "excluded_products": [
+    "B000YAA68C",
+    "B0013N7FZ6",
+    "B0019M5C0Q",
+    "B001AVCFJM",
+    "B001FB55YE",
+    "B001OQCUYS"
+  ],
+  "reason": "No new product IDs may be introduced by supplemental entity evidence.",
+  "output": "D:\\datasets\\amazon-movie-etl-entity-lineage\\metadata\\real_evidence.in_inventory.jsonl"
+}

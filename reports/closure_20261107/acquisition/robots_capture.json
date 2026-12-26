@@ -1,0 +1,29 @@
+{
+  "url": "https://www.amazon.com/robots.txt",
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/plain",
+    "Server": "Server",
+    "x-amz-request-id": "DBNQAY3VDFDTDGR2",
+    "Last-Modified": "Fri, 09 Oct 2026 09:46:17 GMT",
+    "ETag": "\"9b59b0962b347282c341848d96418e4f\"",
+    "x-amz-server-side-encryption": "AES256",
+    "Accept-Ranges": "bytes",
+    "Vary": "User-Agent,Accept-Encoding",
+    "x-amz-rid": "C0Q6N1NBVWD41JTVNYPF",
+    "strict-transport-security": "max-age=47474747; includeSubDomains; preload",
+    "x-frame-options": "SAMEORIGIN",
+    "Content-Encoding": "gzip",
+    "Date": "Sat, 07 Nov 2026 09:28:32 GMT",
+    "Content-Length": "2065",
+    "Connection": "keep-alive",
+    "Alt-Svc": "h3=\":443\"; ma=93600",
+    "X-Amzn-Cdn-Id": "ak-0.3df00f17.1794043711.2f83ae7",
+    "X-Cache": "NotCacheable from child"
+  },
+  "sha256": "74fa27e28cd9d80bdd155ffecf3a033ea2e195a80c83d6fa46acb20665c3cb4d",
+  "captured_at": "2026-11-07T09:28:32.396576+00:00",
+  "user_agent": "AmazonMovieETL/1.0 (+https://github.com/Keith-hq/amazon-movie-etl-entity-lineage)",
+  "bytes": 7947,
+  "sample_allowed": true
+}

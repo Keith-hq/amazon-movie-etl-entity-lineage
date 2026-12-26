@@ -1,0 +1,51 @@
+{
+  "metrics": {
+    "entity_type": "movie",
+    "pairs": 134,
+    "pending_pairs": 0,
+    "excluded_development_examples": 0,
+    "ai_assisted_human_reviewed_pairs": 134,
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "tn": 74,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "review_rate": 0.0,
+    "zero_denominator_policy": "undefined metrics are null",
+    "errors": [],
+    "scope": "Human-reviewed sample only; AI suggestions were visible for the reported AI-assisted pairs. Not a blind independent assessment; does not establish population accuracy, held-out status or human provenance automatically."
+  },
+  "strata": {
+    "collection_vs_single_work": {
+      "pairs": 12,
+      "positive": 0,
+      "decisions": {
+        "do_not_merge": 12
+      }
+    },
+    "primary_original_title_variant": {
+      "pairs": 60,
+      "positive": 60,
+      "decisions": {
+        "auto_merge": 60
+      }
+    },
+    "same_title_different_era": {
+      "pairs": 60,
+      "positive": 0,
+      "decisions": {
+        "do_not_merge": 60
+      }
+    },
+    "verified_remake_distinct_works": {
+      "pairs": 2,
+      "positive": 0,
+      "decisions": {
+        "do_not_merge": 2
+      }
+    }
+  },
+  "errors": []
+}

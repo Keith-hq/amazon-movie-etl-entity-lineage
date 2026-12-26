@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:8766/final_holdout/index.html",
+  "counts": {
+    "movie": {
+      "pairs": 134,
+      "human": 0,
+      "labels": 0
+    },
+    "person": {
+      "pairs": 120,
+      "human": 0,
+      "labels": 0
+    }
+  },
+  "errors": []
+}

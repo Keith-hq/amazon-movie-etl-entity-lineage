@@ -1,0 +1,59 @@
+{
+  "version": "1.2.0",
+  "generated_at": "2026-11-02T08:45:18.079203+00:00",
+  "method": "assignment_large_files_by_location_and_checksum",
+  "passed": true,
+  "immutable_snapshot": false,
+  "scope": "Verified raw reviews, exact-duplicate mappings and structural lineage. Entity accuracy is pending independent human evaluation.",
+  "database": {
+    "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite",
+    "bytes": 23990620160,
+    "sha256": "a1fd6352acddb2c10e86d82329fe44d8958f7113af6231277591815aecc33076",
+    "mtime_ns": 1793601773759489600
+  },
+  "source": {
+    "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz",
+    "bytes": 3321791660,
+    "sha256": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+    "mtime_ns": 1792858496728474600
+  },
+  "source_audit": {
+    "path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\source_audit.json",
+    "bytes": 1060,
+    "sha256": "d13975445eaaa1cdc311249020aa236e51e4ecda4f7d4d3f4029be957f207878",
+    "mtime_ns": 1792859855320735200
+  },
+  "quality": {
+    "path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\quality.json",
+    "bytes": 8481,
+    "sha256": "14af04e8d6f9e32633a139561e60543cb220e89695cc5854b380ec7bbedbea1b",
+    "mtime_ns": 1793605849220900400
+  },
+  "verification": {
+    "path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\verification.json",
+    "bytes": 719,
+    "sha256": "ca130ab20e1dc5d03415399b8584645111719e40b226fe1ac44b5e534b395fe8",
+    "mtime_ns": 1793608936944047600
+  },
+  "counts": {
+    "reviews": 7911684,
+    "products": 253059,
+    "users": 889176,
+    "logical_reviews": 7906538,
+    "quarantine": 0,
+    "review_mapping": 7911684,
+    "quality_issues": 93
+  },
+  "entity_accuracy_certified": false,
+  "requirements": [
+    "Stop all writers before copying or hashing the database.",
+    "Verify SHA256 and byte length after copying; this manifest does not freeze the live path.",
+    "Open a copy with mode=ro and keep the original raw gzip for reconstruction."
+  ],
+  "recovery_powershell": [
+    "Get-FileHash -LiteralPath 'D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite' -Algorithm SHA256",
+    "Get-FileHash -LiteralPath 'D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz' -Algorithm SHA256",
+    ".\\.venv\\Scripts\\python.exe -m amazon_etl quality --db \"D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite\" --output reports/recovered_quality.json --source-audit \"C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\source_audit.json\" --require-full",
+    "If the database is unavailable: preserve raw source files, set a NEW db path in config/local.json, then run .\\.venv\\Scripts\\python.exe -m amazon_etl run --config config/local.json"
+  ]
+}

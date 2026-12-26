@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "scope": "Isolated pilot evidence import acceptance; no production writes and no review rows.",
+  "verified_at": "2026-10-25T16:13:47.257511+00:00",
+  "source_db": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\pilot\\crawl.sqlite",
+  "source_db_sha256": "c36308f26a6d123432585f90e2290f6f8f289842457985060c5f1edce6ecb646",
+  "acceptance_db": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\pilot\\import_acceptance.sqlite",
+  "acceptance_db_sha256": "7e472fdb0ec8d98f04db4a6010c6a8fbcb16db31a264cbbf9d7daf705406e112",
+  "session_id": "e47c26c6-df87-4132-866b-c0495932efcf",
+  "product_requests": 100,
+  "attempt_rows": 101,
+  "robots_requests": 1,
+  "snapshot_files_verified": 101,
+  "product_status_counts": {
+    "blocked": 93,
+    "parse_failed": 7
+  },
+  "checks": {
+    "attempt_columns_preserved": true,
+    "page_columns_preserved": true,
+    "product_status_and_reason_preserved": true,
+    "first_import_101_attempts": true,
+    "replay_has_zero_changes": true,
+    "only_existing_100_products": true,
+    "isolated_no_review_rows": true,
+    "one_immutable_batch_record": true,
+    "foreign_keys": true,
+    "sqlite_integrity": true,
+    "source_database_unchanged": true
+  },
+  "row_digests": {
+    "crawl_attempt": {
+      "source": {
+        "rows": 101,
+        "sha256": "ea1c2d114ec7a34396d355cd4d5a9a016dcb864ab2f22967fec97aafc140f3db"
+      },
+      "target": {
+        "rows": 101,
+        "sha256": "ea1c2d114ec7a34396d355cd4d5a9a016dcb864ab2f22967fec97aafc140f3db"
+      }
+    },
+    "product_page": {
+      "source": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "target": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "first_import": {
+    "inserted_attempts": 101,
+    "inserted_product_pages": 0,
+    "updated_products": 100
+  },
+  "replay": {
+    "inserted_attempts": 0,
+    "inserted_product_pages": 0,
+    "updated_products": 0
+  }
+}

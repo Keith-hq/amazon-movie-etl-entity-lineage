@@ -1,0 +1,8 @@
+{
+  "url": "http://127.0.0.1:8766/index.html",
+  "pid": 22812,
+  "directory": "D:\\数据存储与管理\\evaluation",
+  "started_at_epoch": 1793868758.0014446,
+  "page_sha256": "3a29b8bd11ff64b6b1ecd5bd07f91780f26886eac19c9dd51865748befb7cdde",
+  "launch": "detached local process; restart using evaluation/启动审核站点.cmd after reboot"
+}

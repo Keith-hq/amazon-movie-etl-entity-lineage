@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-24T09:42:00+00:00",
+  "before": {
+    "missing_products": 67180
+  },
+  "added": {
+    "snap_2014_movies_matched": 9676,
+    "snap_2014_movies_with_title": 6511,
+    "amazon_product_pages_success": 3061,
+    "ucsd_2018_extra_unique_products": 4,
+    "total_new_covered_products": 12717
+  },
+  "after": {
+    "total_products": 253059,
+    "covered_products": 198596,
+    "covered_ratio": 0.7848,
+    "uncovered_products": 54463,
+    "residual_by_crawl_status": {
+      "not_collected": 54254,
+      "not_found": 175,
+      "blocked": 19,
+      "parse_failed": 15
+    }
+  },
+  "artifacts": {
+    "snap_2014_summary": "reports/snap2014_20261224/summary.json",
+    "snap_2014_matches": "reports/snap2014_20261224/new_source_matches.jsonl",
+    "page_coverage": "reports/page_acquisition_20261224/coverage.json",
+    "page_integration": "reports/page_acquisition_20261224/integration.json",
+    "residual_manifest": "reports/page_acquisition_20261224/residual_missing.csv",
+    "ucsd_2018_extras": "reports/ucsd2018_extras_20261224/summary.json"
+  }
+}

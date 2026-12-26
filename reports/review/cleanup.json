@@ -1,0 +1,101 @@
+{
+  "created_at": "2026-10-26T13:59:26.9333853+08:00",
+  "method": "Reversible archive outside workspace",
+  "archive_root": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908",
+  "moved": [
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\.work",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\.work",
+      "file_count": 13,
+      "bytes": 3650176
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\.pytest_cache",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\.pytest_cache",
+      "file_count": 5,
+      "bytes": 13990
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\internal\\docx_draft",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\reports\\internal\\docx_draft",
+      "file_count": 64,
+      "bytes": 15734526
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\internal\\docx_draft_v2",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\reports\\internal\\docx_draft_v2",
+      "file_count": 65,
+      "bytes": 12886555
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\internal\\docx-qa-runtime",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\reports\\internal\\docx-qa-runtime",
+      "file_count": 3778,
+      "bytes": 235083668
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\internal\\project_render",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\reports\\internal\\project_render",
+      "file_count": 0,
+      "bytes": 0
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\internal\\technical-doc-render",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\reports\\internal\\technical-doc-render",
+      "file_count": 149,
+      "bytes": 35372178
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\source_audit.pid",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\reports\\production\\source_audit.pid",
+      "file_count": 1,
+      "bytes": 7
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\source_audit.log.stderr.tmp",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\reports\\production\\source_audit.log.stderr.tmp",
+      "file_count": 1,
+      "bytes": 0
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\production\\source_audit.log.stdout.tmp",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\reports\\production\\source_audit.log.stdout.tmp",
+      "file_count": 1,
+      "bytes": 9390
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\amazon_etl\\__pycache__",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\amazon_etl\\__pycache__",
+      "file_count": 11,
+      "bytes": 291204
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\scripts\\__pycache__",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\scripts\\__pycache__",
+      "file_count": 11,
+      "bytes": 349556
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\tests\\__pycache__",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\tests\\__pycache__",
+      "file_count": 25,
+      "bytes": 351001
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\pdi\\__pycache__",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\pdi\\__pycache__",
+      "file_count": 1,
+      "bytes": 17707
+    },
+    {
+      "source": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\pipeline-state.yaml",
+      "archive": "D:\\datasets\\amazon-movie-etl-entity-lineage\\maintenance\\workspace-cleanup-20261026-135908\\pipeline-state.yaml",
+      "file_count": 1,
+      "bytes": 2105
+    }
+  ],
+  "moved_files": 4126,
+  "moved_bytes": 303762063,
+  "preserved": "Source assignment and plan, code, fixtures, snapshots, databases, batch evidence, historical run logs, PDI evidence and candidate queues",
+  "note": "Bulk deletion was rejected by automatic approval review; used reversible verified-path archiving instead."
+}

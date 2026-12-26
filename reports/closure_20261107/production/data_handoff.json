@@ -1,0 +1,123 @@
+{
+  "version": "1.4.0",
+  "generated_at": "2026-11-07T11:22:04.318691+00:00",
+  "method": "assignment_large_files_by_location_and_checksum",
+  "passed": true,
+  "immutable_snapshot": false,
+  "scope": "Verified raw reviews, exact-duplicate mappings and structural lineage. Human-reviewed sample accuracy is reported separately; population entity accuracy is not certified.",
+  "project_root": "D:\\数据存储与管理",
+  "database": {
+    "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+    "bytes": 26206371840,
+    "sha256": "e11810282c655751cd2f662f1311bf5f0362e001c80c091a9a2ebd9af0c11e3f",
+    "mtime_ns": 1794046361919683500
+  },
+  "source": {
+    "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz",
+    "bytes": 3321791660,
+    "sha256": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+    "mtime_ns": 1792858496728474600
+  },
+  "source_audit": {
+    "path": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\source_audit.json",
+    "bytes": 1060,
+    "sha256": "0e13feef97c12d75e91fcec3508d2caa43f4bf58c37d1c72f5678ea2e3f02fe5",
+    "mtime_ns": 1794046685811541500
+  },
+  "quality": {
+    "path": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\quality.json",
+    "bytes": 8532,
+    "sha256": "3a20771fb86bcfea94d6fdf2b538cde27849a4f860806d35019468cb5b7f2928",
+    "mtime_ns": 1794049413809512700
+  },
+  "verification": {
+    "path": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\verification.json",
+    "bytes": 1116,
+    "sha256": "338d938d8bc730bf290d94d7173ae740dbd58f177ed4c5efdd0fc6128ff86276",
+    "mtime_ns": 1794050480920404300
+  },
+  "metadata_and_supplemental_sources": [
+    {
+      "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\combined_metadata.jsonl",
+      "bytes": 256169561,
+      "sha256": "abff1dc5a9d351c8985dcc5e464f96b9855e8e1c75aaa8a66b0a369189e68513",
+      "mtime_ns": 1794045187292957900
+    },
+    {
+      "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\meta_Movies_and_TV.json.gz",
+      "bytes": 105021691,
+      "sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+      "mtime_ns": 1792856395237222900
+    },
+    {
+      "path": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "bytes": 904596,
+      "sha256": "21a2b21fd4ccb4778505520b5b62bc96984373961b1842d4088c1b1eb723042d",
+      "mtime_ns": 1793600717043295200
+    },
+    {
+      "path": "D:\\数据存储与管理\\reports\\catalog_evidence\\normalized.catalog_evidence.jsonl",
+      "bytes": 142539981,
+      "sha256": "4f8d5e4b63714296544f072cbb3ca9f203f7dfca4473db61d53b695936fdbc15",
+      "mtime_ns": 1793599552093723800
+    },
+    {
+      "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\title.basics.tsv.gz",
+      "bytes": 229134012,
+      "sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+      "mtime_ns": 1792856636710994100
+    },
+    {
+      "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\title.crew.tsv.gz",
+      "bytes": 83745626,
+      "sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+      "mtime_ns": 1792859847549966200
+    },
+    {
+      "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\name.basics.tsv.gz",
+      "bytes": 311847608,
+      "sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+      "mtime_ns": 1792859872565224100
+    },
+    {
+      "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\title.principals.tsv.gz",
+      "bytes": 789409421,
+      "sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+      "mtime_ns": 1793596175315844100
+    }
+  ],
+  "evidence_directories": [
+    "D:\\数据存储与管理\\reports\\real_evidence",
+    "D:\\数据存储与管理\\reports\\catalog_evidence",
+    "D:\\数据存储与管理\\evaluation\\final_holdout",
+    "D:\\数据存储与管理\\reports\\closure_20261107\\production\\acquisition"
+  ],
+  "historical_path_mapping": {
+    "C:/Users/34894/OneDrive/桌面/数据存储与管理": "D:\\数据存储与管理"
+  },
+  "snapshot_directory": "D:/datasets/amazon-movie-etl-entity-lineage/acceptance_20261107/snapshots",
+  "counts": {
+    "reviews": 7911684,
+    "products": 253059,
+    "users": 889176,
+    "logical_reviews": 7906538,
+    "quarantine": 0,
+    "review_mapping": 7911684,
+    "quality_issues": 93
+  },
+  "entity_accuracy_certified": false,
+  "requirements": [
+    "Stop all writers before copying or hashing the database.",
+    "Verify SHA256 and byte length after copying; this manifest does not freeze the live path.",
+    "Open a copy with mode=ro and keep the original raw gzip for reconstruction."
+  ],
+  "recovery_powershell": [
+    "Get-FileHash -LiteralPath 'D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite' -Algorithm SHA256",
+    "Get-FileHash -LiteralPath 'D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz' -Algorithm SHA256",
+    ".\\.venv\\Scripts\\python.exe -m amazon_etl quality --db \"D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite\" --output reports/recovered_quality.json --source-audit \"D:\\数据存储与管理\\reports\\closure_20261107\\production\\source_audit.json\" --require-full",
+    "If the database is unavailable: preserve raw source files, set a NEW db path in config/local.json, then run .\\.venv\\Scripts\\python.exe -m amazon_etl run --config config/local.json",
+    "For this acceptance corpus, retain the combined metadata input; the general run command alone does not replay supplemental identity evidence.",
+    "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/run_pdi.ps1 -Job J00 -PdiHome \"D:/tools/amazon-etl/pdi/9.4.0.0-343/data-integration\" -JavaHome \"D:/tools/amazon-etl/java/temurin-11.0.32.1/jdk-11.0.32.1+1-jre\" -ProjectRoot \"D:\\数据存储与管理\" -DbPath \"D:/datasets/amazon-movie-etl-entity-lineage/recovered_NEW/warehouse.sqlite\" -SourcePath \"D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz\" -MetadataPath \"D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\combined_metadata.jsonl\" -SnapshotDir \"D:/datasets/amazon-movie-etl-entity-lineage/recovered_NEW/snapshots\" -ReportDir \"reports/recovered_NEW\" -CrawlLimit 3",
+    "Use a new recovery directory. Before executing, verify every input hash and retain evidence directories and local snapshot paths listed above."
+  ]
+}

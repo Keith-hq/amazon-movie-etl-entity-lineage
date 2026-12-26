@@ -1,0 +1,157 @@
+﻿{
+    "scope":  "isolated_synthetic_sample_no_network_crawl",
+    "verified_at":  "2026-11-07T09:58:31.2962999Z",
+    "run_directory":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d",
+    "java_home":  "D:\\tools\\amazon-etl\\java\\temurin-11.0.32.1\\jdk-11.0.32.1+1-jre",
+    "pdi_home":  "D:\\tools\\amazon-etl\\pdi\\9.4.0.0-343\\data-integration",
+    "pdi_version":  "9.4.0.0-343",
+    "checks":  [
+                   {
+                       "name":  "pan-AUDIT-reject-partial-source",
+                       "exit_code":  1,
+                       "expected_success":  false,
+                       "passed":  true,
+                       "elapsed_seconds":  4.9649766999999994,
+                       "log":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\pan-AUDIT-reject-partial-source.log",
+                       "artifact":  "D:\\数据存储与管理\\pdi\\AUDIT.ktr",
+                       "log_sha256":  "279606c44c022e5461d1191a1a2046ed29e0bb4f6e056c1113e13c1a716d9558",
+                       "log_excerpt":  "2026/11/07 17:57:32 - Pan - Logging is at level : Basic\n2026/11/07 17:57:32 - Pan - Start of run.\n2026/11/07 17:57:32 - AUDIT - Dispatching started for transformation [AUDIT]\n2026/11/07 17:57:32 - Resolve parameters.0 - Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)\n2026/11/07 17:57:32 - Execute Python stage.0 - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Error running step!\n2026/11/07 17:57:32 - Execute Python stage.0 - {\"stage\":\"AUDIT\",\"exit_code\":2,\"log_path\":\"D:\\\\tools\\\\amazon-etl\\\\pdi-smoke\\\\run-d74be0e4011f422ebb24dbe93271a36d\\\\reports\\\\pdi-stages\\\\AUDIT-20261107T175732814-6959a5bb59804040942aedba1779e2d4.log\"}\n2026/11/07 17:57:32 - Execute Python stage.0 - Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)\n2026/11/07 17:57:32 - AUDIT - Transformation detected one or more steps with errors.\n2026/11/07 17:57:32 - AUDIT - Transformation is killing the other steps!\n2026/11/07 17:57:33 - Pan - Finished!\n2026/11/07 17:57:33 - Pan - Start=2026/11/07 17:57:32.400, Stop=2026/11/07 17:57:33.072\n2026/11/07 17:57:33 - Pan - Processing ended after 0 seconds."
+                   },
+                   {
+                       "name":  "pan-T01-success",
+                       "exit_code":  0,
+                       "expected_success":  true,
+                       "passed":  true,
+                       "elapsed_seconds":  6.6229226,
+                       "log":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\pan-T01-success.log",
+                       "artifact":  "D:\\数据存储与管理\\pdi\\T01.ktr",
+                       "log_sha256":  "14332fc62621b7d58214c3cd4f08d0d699439472e4c5bb9abd375acf72d492b1",
+                       "log_excerpt":  "2026/11/07 17:57:38 - Pan - Logging is at level : Basic\n2026/11/07 17:57:38 - Pan - Start of run.\n2026/11/07 17:57:38 - T01 - Dispatching started for transformation [T01]\n2026/11/07 17:57:38 - Resolve parameters.0 - Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)\n2026/11/07 17:57:39 - Execute Python stage.0 - Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)\n2026/11/07 17:57:39 - Stage completed.0 - Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)\n2026/11/07 17:57:39 - Pan - Finished!\n2026/11/07 17:57:39 - Pan - Start=2026/11/07 17:57:38.700, Stop=2026/11/07 17:57:39.764\n2026/11/07 17:57:39 - Pan - Processing ended after 1 seconds.\n2026/11/07 17:57:39 - T01 -  \n2026/11/07 17:57:39 - T01 - Step Resolve parameters.0 ended successfully, processed 1 lines. ( 1 lines/s)\n2026/11/07 17:57:39 - T01 - Step Execute Python stage.0 ended successfully, processed 1 lines. ( 1 lines/s)\n2026/11/07 17:57:39 - T01 - Step Stage completed.0 ended successfully, processed 1 lines. ( 1 lines/s)"
+                   },
+                   {
+                       "name":  "pan-T01-invalid-python",
+                       "exit_code":  1,
+                       "expected_success":  false,
+                       "passed":  true,
+                       "elapsed_seconds":  7.8882591,
+                       "log":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\pan-T01-invalid-python.log",
+                       "artifact":  "D:\\数据存储与管理\\pdi\\T01.ktr",
+                       "log_sha256":  "f519bef1eaedb811cade741fd343bc9a12d40ccf328d1ffe759bf07a7c442948",
+                       "log_excerpt":  "2026/11/07 17:57:46 - Pan - Logging is at level : Basic\n2026/11/07 17:57:46 - Pan - Start of run.\n2026/11/07 17:57:47 - T01 - Dispatching started for transformation [T01]\n2026/11/07 17:57:47 - Resolve parameters.0 - Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)\n2026/11/07 17:57:47 - Execute Python stage.0 - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Error running step!\n2026/11/07 17:57:47 - Execute Python stage.0 - Python executable does not exist.\n2026/11/07 17:57:47 - Execute Python stage.0 - Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)\n2026/11/07 17:57:47 - T01 - Transformation detected one or more steps with errors.\n2026/11/07 17:57:47 - T01 - Transformation is killing the other steps!\n2026/11/07 17:57:47 - Pan - Finished!\n2026/11/07 17:57:47 - Pan - Start=2026/11/07 17:57:47.079, Stop=2026/11/07 17:57:47.689\n2026/11/07 17:57:47 - Pan - Processing ended after 0 seconds."
+                   },
+                   {
+                       "name":  "kitchen-J00-early-failure",
+                       "exit_code":  1,
+                       "expected_success":  false,
+                       "passed":  true,
+                       "elapsed_seconds":  7.2851101,
+                       "log":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\kitchen-J00-early-failure.log",
+                       "artifact":  "D:\\数据存储与管理\\pdi\\J00.kjb",
+                       "log_sha256":  "5c7ba92472a791d6a1b3899e67201c410ca242a2d19e1c53e21e616bab5f47e2",
+                       "log_excerpt":  "2026/11/07 17:57:54 - INIT - Running on platform : Windows 11\n2026/11/07 17:57:54 - INIT - Executing command : cmd.exe /C \"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File D:\\数据存储与管理/pdi/invoke_stage.ps1 -Stage INIT -ProjectRoot D:\\数据存储与管理 -PythonExe D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\missing-python.exe -DbPath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\pan.sqlite -SourcePath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\fixture\\demo_56b716ecee\\reviews.txt.gz -SnapshotDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\snapshots -MetadataPath D:\\数据存储与管理\\data\\fixtures\\entities.jsonl -ReportDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\reports -CrawlLimit 1\"\n2026/11/07 17:57:54 - INIT - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : (stderr) Python executable does not exist.\n2026/11/07 17:57:54 - J00 - Starting entry [FAIL]\n2026/11/07 17:57:54 - FAIL - Running on platform : Windows 11\n2026/11/07 17:57:54 - FAIL - Executing command : cmd.exe /C \"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File D:\\数据存储与管理/pdi/invoke_stage.ps1 -Stage FAIL -ProjectRoot D:\\数据存储与管理 -PythonExe D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\missing-python.exe -DbPath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\pan.sqlite -SourcePath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\fixture\\demo_56b716ecee\\reviews.txt.gz -SnapshotDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\snapshots -MetadataPath D:\\数据存储与管理\\data\\fixtures\\entities.jsonl -ReportDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\reports -CrawlLimit 1\"\n2026/11/07 17:57:54 - FAIL - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : (stderr) PDI predecessor failed; inspect stage logs. No later stage was started.\n2026/11/07 17:57:54 - J00 - Finished job entry [FAIL] (result=[false])\n2026/11/07 17:57:54 - J00 - Finished job entry [INIT] (result=[false])\n2026/11/07 17:57:54 - J00 - Job execution finished\n2026/11/07 17:57:54 - Kitchen - Finished!\n2026/11/07 17:57:54 - Kitchen - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Finished with errors\n2026/11/07 17:57:54 - Kitchen - Start=2026/11/07 17:57:54.097, Stop=2026/11/07 17:57:54.975\n2026/11/07 17:57:54 - Kitchen - Processing ended after 0 seconds."
+                   },
+                   {
+                       "name":  "pan-T12-reject-partial-source",
+                       "exit_code":  1,
+                       "expected_success":  false,
+                       "passed":  true,
+                       "elapsed_seconds":  7.4246348,
+                       "log":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\pan-T12-reject-partial-source.log",
+                       "artifact":  "D:\\数据存储与管理\\pdi\\T12.ktr",
+                       "log_sha256":  "7b745da617a97e07e9b34d0077acd8a965569cbbba3e29c31ac51f13cd3ae7b0",
+                       "log_excerpt":  "2026/11/07 17:58:01 - Pan - Logging is at level : Basic\n2026/11/07 17:58:01 - Pan - Start of run.\n2026/11/07 17:58:01 - T12 - Dispatching started for transformation [T12]\n2026/11/07 17:58:01 - Resolve parameters.0 - Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)\n2026/11/07 17:58:02 - Execute Python stage.0 - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Error running step!\n2026/11/07 17:58:02 - Execute Python stage.0 - {\"stage\":\"T12\",\"exit_code\":1,\"log_path\":\"D:\\\\tools\\\\amazon-etl\\\\pdi-smoke\\\\run-d74be0e4011f422ebb24dbe93271a36d\\\\reports\\\\pdi-stages\\\\T12-20261107T175802069-216650285aa64012a949b68275d5c81c.log\"}\n2026/11/07 17:58:02 - Execute Python stage.0 - Finished processing (I=0, O=0, R=1, W=0, U=0, E=1)\n2026/11/07 17:58:02 - T12 - Transformation detected one or more steps with errors.\n2026/11/07 17:58:02 - T12 - Transformation is killing the other steps!\n2026/11/07 17:58:02 - Pan - Finished!\n2026/11/07 17:58:02 - Pan - Start=2026/11/07 17:58:01.511, Stop=2026/11/07 17:58:02.407\n2026/11/07 17:58:02 - Pan - Processing ended after 0 seconds."
+                   },
+                   {
+                       "name":  "kitchen-J01-reject-partial-source",
+                       "exit_code":  1,
+                       "expected_success":  false,
+                       "passed":  true,
+                       "elapsed_seconds":  7.7241053,
+                       "log":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\kitchen-J01-reject-partial-source.log",
+                       "artifact":  "D:\\数据存储与管理\\pdi\\J01.kjb",
+                       "log_sha256":  "b7b965f576e5a97a5bcd0c511024c7dd84105c5deff750c51580872644c01d2b",
+                       "log_excerpt":  "2026/11/07 17:58:08 - AUDIT - Running on platform : Windows 11\n2026/11/07 17:58:08 - AUDIT - Executing command : cmd.exe /C \"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File D:\\数据存储与管理/pdi/invoke_stage.ps1 -Stage AUDIT -ProjectRoot D:\\数据存储与管理 -PythonExe D:\\数据存储与管理\\.venv\\Scripts\\python.exe -DbPath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\pan.sqlite -SourcePath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\fixture\\demo_56b716ecee\\reviews.txt.gz -SnapshotDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\snapshots -MetadataPath D:\\数据存储与管理\\data\\fixtures\\entities.jsonl -ReportDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\reports -CrawlLimit 1\"\n2026/11/07 17:58:09 - AUDIT - (stdout) {\"stage\":\"AUDIT\",\"exit_code\":2,\"log_path\":\"D:\\\\tools\\\\amazon-etl\\\\pdi-smoke\\\\run-d74be0e4011f422ebb24dbe93271a36d\\\\reports\\\\pdi-stages\\\\AUDIT-20261107T175809399-9387fbaf8ae046129136a4511f2a914b.log\"}\n2026/11/07 17:58:09 - J01 - Starting entry [FAIL]\n2026/11/07 17:58:09 - FAIL - Running on platform : Windows 11\n2026/11/07 17:58:09 - FAIL - Executing command : cmd.exe /C \"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File D:\\数据存储与管理/pdi/invoke_stage.ps1 -Stage FAIL -ProjectRoot D:\\数据存储与管理 -PythonExe D:\\数据存储与管理\\.venv\\Scripts\\python.exe -DbPath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\pan.sqlite -SourcePath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\fixture\\demo_56b716ecee\\reviews.txt.gz -SnapshotDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\snapshots -MetadataPath D:\\数据存储与管理\\data\\fixtures\\entities.jsonl -ReportDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\reports -CrawlLimit 1\"\n2026/11/07 17:58:10 - FAIL - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : (stderr) PDI predecessor failed; inspect stage logs. No later stage was started.\n2026/11/07 17:58:10 - J01 - Finished job entry [FAIL] (result=[false])\n2026/11/07 17:58:10 - J01 - Finished job entry [AUDIT] (result=[false])\n2026/11/07 17:58:10 - J01 - Job execution finished\n2026/11/07 17:58:10 - Kitchen - Finished!\n2026/11/07 17:58:10 - Kitchen - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Finished with errors\n2026/11/07 17:58:10 - Kitchen - Start=2026/11/07 17:58:08.776, Stop=2026/11/07 17:58:10.126\n2026/11/07 17:58:10 - Kitchen - Processing ended after 1 seconds."
+                   },
+                   {
+                       "name":  "kitchen-smoke-success",
+                       "exit_code":  0,
+                       "expected_success":  true,
+                       "passed":  true,
+                       "elapsed_seconds":  9.7357143999999991,
+                       "log":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\kitchen-smoke-success.log",
+                       "artifact":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\SMOKE.kjb",
+                       "log_sha256":  "419c5c4968a78ef3db319ae7d5dbcc383e61496b220e7fb6f0a22a3055f6c267",
+                       "log_excerpt":  "2026/11/07 17:58:18 - T02 - Using run configuration [Pentaho local]\n2026/11/07 17:58:18 - T02 - Dispatching started for transformation [T02]\n2026/11/07 17:58:18 - Resolve parameters.0 - Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)\n2026/11/07 17:58:19 - Execute Python stage.0 - Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)\n2026/11/07 17:58:19 - Stage completed.0 - Finished processing (I=0, O=0, R=1, W=1, U=0, E=0)\n2026/11/07 17:58:19 - SMOKE - Starting entry [SUCCESS]\n2026/11/07 17:58:19 - SMOKE - Finished job entry [SUCCESS] (result=[true])\n2026/11/07 17:58:19 - SMOKE - Finished job entry [T02] (result=[true])\n2026/11/07 17:58:19 - SMOKE - Finished job entry [T01] (result=[true])\n2026/11/07 17:58:19 - SMOKE - Finished job entry [INIT] (result=[true])\n2026/11/07 17:58:19 - SMOKE - Job execution finished\n2026/11/07 17:58:19 - Kitchen - Finished!\n2026/11/07 17:58:19 - Kitchen - Start=2026/11/07 17:58:16.999, Stop=2026/11/07 17:58:19.956\n2026/11/07 17:58:19 - Kitchen - Processing ended after 2 seconds."
+                   },
+                   {
+                       "name":  "kitchen-J03-reject-partial-source",
+                       "exit_code":  1,
+                       "expected_success":  false,
+                       "passed":  true,
+                       "elapsed_seconds":  10.9204923,
+                       "log":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\kitchen-J03-reject-partial-source.log",
+                       "artifact":  "D:\\数据存储与管理\\pdi\\J03.kjb",
+                       "log_sha256":  "17741f30a81aa770eac265f56b89971fad7b3354a1fae2a27c8b9894bea6a0b0",
+                       "log_excerpt":  "2026/11/07 17:58:29 - VERIFY - Running on platform : Windows 11\n2026/11/07 17:58:29 - VERIFY - Executing command : cmd.exe /C \"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File D:\\数据存储与管理/pdi/invoke_stage.ps1 -Stage VERIFY -ProjectRoot D:\\数据存储与管理 -PythonExe D:\\数据存储与管理\\.venv\\Scripts\\python.exe -DbPath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\kitchen.sqlite -SourcePath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\fixture\\demo_56b716ecee\\reviews.txt.gz -SnapshotDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\snapshots -MetadataPath D:\\数据存储与管理\\data\\fixtures\\entities.jsonl -ReportDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\reports -CrawlLimit 1\"\n2026/11/07 17:58:30 - VERIFY - (stdout) {\"stage\":\"VERIFY\",\"exit_code\":1,\"log_path\":\"D:\\\\tools\\\\amazon-etl\\\\pdi-smoke\\\\run-d74be0e4011f422ebb24dbe93271a36d\\\\reports\\\\pdi-stages\\\\VERIFY-20261107T175830252-7a7af0a0540c4787b1bbca7c92e1642f.log\"}\n2026/11/07 17:58:30 - J03 - Starting entry [FAIL]\n2026/11/07 17:58:30 - FAIL - Running on platform : Windows 11\n2026/11/07 17:58:30 - FAIL - Executing command : cmd.exe /C \"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File D:\\数据存储与管理/pdi/invoke_stage.ps1 -Stage FAIL -ProjectRoot D:\\数据存储与管理 -PythonExe D:\\数据存储与管理\\.venv\\Scripts\\python.exe -DbPath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\kitchen.sqlite -SourcePath D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\fixture\\demo_56b716ecee\\reviews.txt.gz -SnapshotDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\snapshots -MetadataPath D:\\数据存储与管理\\data\\fixtures\\entities.jsonl -ReportDir D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\reports -CrawlLimit 1\"\n2026/11/07 17:58:30 - FAIL - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : (stderr) PDI predecessor failed; inspect stage logs. No later stage was started.\n2026/11/07 17:58:30 - J03 - Finished job entry [FAIL] (result=[false])\n2026/11/07 17:58:30 - J03 - Finished job entry [VERIFY] (result=[false])\n2026/11/07 17:58:30 - J03 - Job execution finished\n2026/11/07 17:58:30 - Kitchen - Finished!\n2026/11/07 17:58:30 - Kitchen - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Finished with errors\n2026/11/07 17:58:30 - Kitchen - Start=2026/11/07 17:58:29.386, Stop=2026/11/07 17:58:30.943\n2026/11/07 17:58:30 - Kitchen - Processing ended after 1 seconds."
+                   },
+                   {
+                       "name":  "sample-output-and-census-postconditions",
+                       "passed":  true,
+                       "counts":  {
+                                      "value":  [
+                                                    {
+                                                        "db":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\pan.sqlite",
+                                                        "counts":  {
+                                                                       "review":  24,
+                                                                       "product":  23,
+                                                                       "reviewer":  23
+                                                                   },
+                                                        "integrity":  "ok"
+                                                    },
+                                                    {
+                                                        "db":  "D:\\tools\\amazon-etl\\pdi-smoke\\run-d74be0e4011f422ebb24dbe93271a36d\\kitchen.sqlite",
+                                                        "counts":  {
+                                                                       "review":  24,
+                                                                       "product":  23,
+                                                                       "reviewer":  23
+                                                                   },
+                                                        "integrity":  "ok"
+                                                    }
+                                                ],
+                                      "Count":  2
+                                  },
+                       "independent_census":  {
+                                                  "reviews":  24,
+                                                  "products":  23,
+                                                  "users":  23
+                                              },
+                       "partial_source_certified":  false
+                   }
+               ],
+    "passed":  true,
+    "artifact_sha256":  {
+                            "pdi/AUDIT.ktr":  "bcc1dedb3eee99e8170ec9f441c854d97fa9bb117c84ff5eda3163c4654b0bfc",
+                            "pdi/J00.kjb":  "e0a86091c355da90fd98e1bf8973f6a2071b9aee9d5b02c22cc06c36e255207b",
+                            "pdi/J01.kjb":  "718c8c80dc8841ee128c727372559bc7e6ba10377586ab1fa7dd54d24724431e",
+                            "pdi/J02.kjb":  "b2daafb890b6e9d657de756c01d73f4d1731a258f375c911ec3d5b120ea14533",
+                            "pdi/J03.kjb":  "9e50d95c9e41de964ed105623248f5a939fd41f8099974369327b61eef75d3e0",
+                            "pdi/T01.ktr":  "16721e50f929b7582d551fc9da1bff1ef5481a81f371c1b8c1a08b023ec82a15",
+                            "pdi/T02.ktr":  "2d5dd8d3b34d831c3e6d51b2b2890b6c7622ad5f00d1598df9f0be4c0ac396ae",
+                            "pdi/T03.ktr":  "5c7b4ed776b205633bd36f2e7cb0001de9d0a2f3b438d5661e5ae97a2a97a386",
+                            "pdi/T04.ktr":  "adb5485434a00de9bbdc34ef8a6185eb32af0adf61110743272bc9be84fa9662",
+                            "pdi/T05.ktr":  "df1f26d44d111e5d16dfbafe34f970567d67aebfb9126c1873467f9d9c689f52",
+                            "pdi/T06.ktr":  "4f6ad0b199cb014163e091b400546db34b321653faa7360259bd31f486ed6dde",
+                            "pdi/T07.ktr":  "e7ea126be32050c1930c1bb47d7e537ee6fea4a43c2e50571a9c032f163ac2f1",
+                            "pdi/T08.ktr":  "7d592172098b72772e4f08afed7c0395bf4c61c6961bebfe8eb6a2b7dd6b8916",
+                            "pdi/T09.ktr":  "71d07088073d5964af02f3394be3e9c6d4def975a84a29e40d4ab44825ebf241",
+                            "pdi/T10.ktr":  "6ff634b2fb6aafb095ccf256193d0505fec3a4d6890cce3c601a9b8fbdbcdd63",
+                            "pdi/T11.ktr":  "be0731195acf3e209778b753dce615b194562f79094d7944ceb6cbb7009030dc",
+                            "pdi/T12.ktr":  "4abe46f8b49c9e6fe85eec24b45ce6853c3e7222fa8c04f9ab876c32fe8cab7f",
+                            "pdi/invoke_stage.ps1":  "226803b1953812cba60d94a516fb3aca9d354e65f08005b3dbd2e50b90295985",
+                            "scripts/invoke_pdi.ps1":  "b0301705a93605d2d266c0d012be0d9d18ce434d0be63baf4bebf8ac8a75dde5",
+                            "scripts/run_pdi.ps1":  "91f41f64f7d243557ee60feea8605ed53cf0cbbc0e5539788fe452602660dcc9",
+                            "scripts/verify_pdi_runtime.ps1":  "90fcc64ed7a3c54402a58d62e2f2c3b07aeae0a2947c008c5f2e282048415b8d"
+                        },
+    "full_production_pipeline_executed":  false,
+    "amazon_network_requests":  0
+}

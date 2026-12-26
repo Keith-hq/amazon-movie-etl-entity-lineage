@@ -1,0 +1,24 @@
+{
+  "entity_type": "movie",
+  "pairs": 101,
+  "pending_pairs": 5,
+  "excluded_development_examples": 38,
+  "ai_assisted_human_reviewed_pairs": 101,
+  "tp": 23,
+  "fp": 0,
+  "fn": 1,
+  "tn": 77,
+  "precision": 1.0,
+  "recall": 0.9583333333333334,
+  "f1": 0.9787234042553191,
+  "review_rate": 0.009900990099009901,
+  "zero_denominator_policy": "undefined metrics are null",
+  "errors": [
+    {
+      "pair_id": "movie_c03a5d01b644d47731f8",
+      "predicted": "review",
+      "label": true
+    }
+  ],
+  "scope": "Human-reviewed sample only; AI suggestions were visible for the reported AI-assisted pairs. Not a blind independent assessment; does not establish population accuracy, held-out status or human provenance automatically."
+}

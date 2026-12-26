@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "generated_at": "2026-11-02T08:42:16.939501+00:00",
+  "raw_roundtrip": true,
+  "raw_quality": true,
+  "entity_structure": true,
+  "queries": true,
+  "entity_human_approved": false,
+  "reused_saved_reports": true,
+  "report_sha256": {
+    "raw_roundtrip": "d0740d99ac42b07105bdbcd737e20a90ef0308336cbfb5472c786f144c729d7c",
+    "quality": "14af04e8d6f9e32633a139561e60543cb220e89695cc5854b380ec7bbedbea1b",
+    "entity_audit": "6718c04d09b106f0ac585014fe90eb233bc84fab5790cf1bf440fb3b25ea8be8",
+    "queries": "bd5059ad68e9af16663ee8d8d5da97f192d4d11b5606ede79f2da3b50f77816f"
+  },
+  "scope": "Raw review certification and structural acceptance; no entity accuracy certification."
+}

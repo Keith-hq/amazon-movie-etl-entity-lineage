@@ -1,0 +1,15 @@
+{
+  "metadata_records": 1,
+  "metadata_title_keys": 1,
+  "imdb_records_read": 12893340,
+  "movie_records_in_year_scope": 493282,
+  "candidate_records": 0,
+  "inserted_candidates": 0,
+  "malformed_rows": 0,
+  "products_with_review_candidates": 0,
+  "auto_linked_products": 0,
+  "gzip_crc_valid": true,
+  "imdb_sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+  "source_url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+  "scope": "Review candidates only. Product classification and canonical movie/person tables are not changed."
+}

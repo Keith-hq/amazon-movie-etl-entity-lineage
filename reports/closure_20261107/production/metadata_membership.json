@@ -1,0 +1,65 @@
+{
+  "accepted": 106658,
+  "excluded_outside_inventory": [
+    {
+      "product_id": "B000YAA68C",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "ucsd2018:embedded:B000YAA68C"
+    },
+    {
+      "product_id": "B000YAA68C",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "imdb:work:tt0431308:product:B000YAA68C"
+    },
+    {
+      "product_id": "B0013N7FZ6",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "ucsd2018:embedded:B0013N7FZ6"
+    },
+    {
+      "product_id": "B0013N7FZ6",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "imdb:work:tt0031381:product:B0013N7FZ6"
+    },
+    {
+      "product_id": "B0019M5C0Q",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "ucsd2018:embedded:B0019M5C0Q"
+    },
+    {
+      "product_id": "B0019M5C0Q",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "imdb:work:tt1055369:product:B0019M5C0Q"
+    },
+    {
+      "product_id": "B001AVCFJM",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "ucsd2018:embedded:B001AVCFJM"
+    },
+    {
+      "product_id": "B001AVCFJM",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "imdb:work:tt0796366:product:B001AVCFJM"
+    },
+    {
+      "product_id": "B001FB55YE",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "ucsd2018:embedded:B001FB55YE"
+    },
+    {
+      "product_id": "B001FB55YE",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "imdb:work:tt1032755:product:B001FB55YE"
+    },
+    {
+      "product_id": "B001OQCUYS",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "ucsd2018:embedded:B001OQCUYS"
+    },
+    {
+      "product_id": "B001OQCUYS",
+      "source": "D:\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+      "source_id": "imdb:work:tt0974661:product:B001OQCUYS"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "state": "complete",
+  "at": "2026-11-07T11:22:04.356162+00:00",
+  "pdi_exit_code": 0,
+  "handoff": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\data_handoff.json",
+  "db": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite"
+}

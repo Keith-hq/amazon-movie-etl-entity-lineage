@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "input": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\live_metadata.jsonl",
+  "records": 0,
+  "batches": 0,
+  "batch_results": [],
+  "inserted_count": 0,
+  "updated_count": 0,
+  "quarantined_count": 0,
+  "merged_count": 0
+}

@@ -1,0 +1,78 @@
+{
+  "scope": "Confirmatory live crawl to test whether a larger collection run can close the cross-version example gap.",
+  "question": "审查记录要求 5 组跨版本电影实例；现有全部真实证据只能确认 1 组。扩大抓取能否补足？",
+  "conclusion": "No. Two independent bounded trials totalling 202 requests returned zero successful product pages. Failure is site-side (verification page / redirect shell), not sample-side, so running more ASINs at any scale cannot produce new cross-version pairs.",
+  "trials": [
+    {
+      "trial": 1,
+      "date": "2026-10-25",
+      "source": "reports/pilot/crawl.json",
+      "products": 100,
+      "requests": 101,
+      "elapsed_seconds": 505.4,
+      "status_distribution": {"blocked": 93, "parse_failed": 7},
+      "success": 0,
+      "observed_failure_mode": "Amazon verification / robot page"
+    },
+    {
+      "trial": 2,
+      "date": "2026-10-31",
+      "source": "reports/crawl_confirmation/crawl.stdout.log",
+      "products": 100,
+      "requests": 101,
+      "elapsed_seconds": 507.754,
+      "status_distribution": {"not_found": 11, "parse_failed": 89},
+      "success": 0,
+      "observed_failure_mode": "HTTP 302 redirect shell and empty product body; no verification-page bypass attempted",
+      "note": "Same 100 ASINs, crawl_status reset to not_collected before the run so the comparison is apples to apples. Spiders settings unchanged: ROBOTSTXT_OBEY, 1 concurrent request, 5s delay, retry cap 1."
+    }
+  ],
+  "structural_limit_not_throughput": {
+    "explanation": "Even a perfectly successful crawl only creates a cross-version pair when two distinct ASINs both link to the same IMDb work id. The ceiling is set by how many products carry an IMDb link and how those links collapse onto work ids, both of which are already fully enumerated in the frozen metadata snapshot.",
+    "frozen_metadata": {
+      "file": "D:/datasets/amazon-movie-etl-entity-lineage/raw/meta_Movies_and_TV.json.gz",
+      "sha256": "b7362b6c0bf92a6c47fbbb7855aea2bffd45042f6f10af73bc3afa3d8716c3e9",
+      "records_scanned": 203766,
+      "products_with_imdb_link": 105,
+      "distinct_work_ids": 105
+    },
+    "work_ids_carried_by_multiple_products": [
+      {
+        "tconst": "tt0417741",
+        "products": ["B000ZECQ08", "B004P9FAK2"],
+        "titles": ["Harry Potter and the Half-Blood Prince", "Harry Potter and the Half-Blood Prince"],
+        "usable_as_cross_version": true,
+        "reason": "Two ASINs, same work id, same title; DVD edition and Blu-ray edition of one film."
+      },
+      {
+        "tconst": "tt0094517",
+        "products": ["B004ZKKL5A", "B00C7E3E6E"],
+        "titles": ["MST3K Vs. Gamera: Mystery Science Theater 3000, Vol. XXI", "Mystery Science Theater 3000: XXVII"],
+        "usable_as_cross_version": false,
+        "reason": "Television series, not a film; the two ASINs are different season sets of the same series, so this is not a film work edition pair."
+      }
+    ],
+    "usable_cross_version_pairs": 1,
+    "requirement": 5,
+    "gap": 4
+  },
+  "packages_found_but_not_cross_version": {
+    "explanation": "These products do link multiple distinct work ids, so they are genuine collection/multi-work cases for the hard-case queue, but a package is not an edition of one work.",
+    "items": [
+      {"product_id": "B00G8K0CW2", "title": "Shahrukh Khan Blockbusters - Volume 2: (Veer-Zaara / Chak De! India / Rab Ne Bana Di Jodi / Jab Tak Hai Jaan)", "linked_work_ids": ["tt1182937", "tt2176013"], "linked_work_count": 2, "title_declares_films": 4},
+      {"product_id": "B00G8K0CWC", "title": "Classic Forever Yashji: (Kabhie Kabhie/ Silsila/ Chandni/Lamhe)", "linked_work_ids": ["tt0097045", "tt0102258"], "linked_work_count": 2, "title_declares_films": 4}
+    ],
+    "note": "Both packages declare four films in the title but carry only two IMDb links, so even the package's own work coverage is incomplete. This is a collection-completeness finding, separate from the cross-version gap."
+  },
+  "what_would_close_the_gap": [
+    "A metadata source with per-edition IMDb links beyond the 105 products present in this snapshot.",
+    "Manual editorial construction of edition pairs, which would not be independent evaluation evidence.",
+    "Changing the definition of cross-version to include packages, which the assignment does not support."
+  ],
+  "decision_required": "Report 1/5 with this evidence, or obtain a wider metadata snapshot. Do not fabricate editions.",
+  "reproduction": [
+    "cd <project root>",
+    ".venv/Scripts/python.exe -c \"import sqlite3;c=sqlite3.connect('reports/pilot/crawl.sqlite');c.execute(\\\"UPDATE product SET crawl_status='not_collected', crawl_reason='outside_bounded_live_trial' WHERE crawl_status IN ('blocked','parse_failed','not_found')\\\");c.commit()\"",
+    ".venv/Scripts/python.exe -m amazon_etl crawl --db reports/pilot/crawl.sqlite --snapshots D:/datasets/amazon-movie-etl-entity-lineage/pilot_snapshots --limit 100 --delay 5"
+  ]
+}

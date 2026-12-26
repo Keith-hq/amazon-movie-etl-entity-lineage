@@ -1,0 +1,18 @@
+{
+  "entity_type": "person",
+  "pairs": 107,
+  "pending_pairs": 93,
+  "excluded_development_examples": 11,
+  "ai_assisted_human_reviewed_pairs": 107,
+  "tp": 24,
+  "fp": 0,
+  "fn": 0,
+  "tn": 83,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "review_rate": 0.0,
+  "zero_denominator_policy": "undefined metrics are null",
+  "errors": [],
+  "scope": "Human-reviewed sample only; AI suggestions were visible for the reported AI-assisted pairs. Not a blind independent assessment; does not establish population accuracy, held-out status or human provenance automatically."
+}

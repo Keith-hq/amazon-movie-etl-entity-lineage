@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-11-02T10:05:58.527330+00:00",
+  "pytest": {
+    "passed": true,
+    "tests": 164,
+    "subtests": 21,
+    "elapsed_seconds": 15.83,
+    "log": "reports/review/pytest_final.log",
+    "log_sha256": "41fa094f0bf5086382e38737398e709650b483b8772e17daa3b270e6e3c3455c"
+  },
+  "pdi_static": {
+    "passed": true,
+    "artifacts": 17,
+    "scope": "Static XML and dependencies only"
+  },
+  "human_labels": {
+    "accepted": false,
+    "reason": "Legacy scripts generated labels as human; explicit manual evidence review is required"
+  },
+  "docs_update_authorized": true,
+  "annotation_browser": {
+    "passed": true,
+    "generated_at": "2026-11-01T12:32:01.204Z",
+    "checks": [
+      "No suggestion auto-label",
+      "Explicit manual confirmation exported",
+      "Unreviewed labels stay null",
+      "Legacy machine labels rejected",
+      "Clear resets record",
+      "Entity types isolated"
+    ],
+    "project_labels_written": false
+  },
+  "offline_acceptance": {
+    "passed": true,
+    "scope": "synthetic_fixture_only",
+    "idempotent": true,
+    "recovery_record_accounting": true,
+    "folder": "reports/offline/current_acceptance"
+  },
+  "quality_optimization": {
+    "reverse_lineage_index": true,
+    "exact_set_difference_audits": true,
+    "combined_domain_scan": true,
+    "corruption_regressions_passed": true,
+    "main_page_cache_limit_mib": 2048,
+    "temp_page_cache_limit_mib": 2048,
+    "sorted_exact_set_difference": true
+  },
+  "field_coverage": {
+    "passed": true,
+    "report": "reports/production/coverage.json",
+    "tests": [
+      "distinct_current_works",
+      "inferred_separate",
+      "year_only_missing_date",
+      "retired_sources_excluded",
+      "zero_denominator"
+    ]
+  },
+  "query_verification": {
+    "bounded_cache": true,
+    "sequential_review_scan": true,
+    "resume_guard_tests_passed": true
+  },
+  "example_verification": {
+    "passed": true,
+    "report": "reports/production/example_verification.json",
+    "scope": "Read-only current production mappings, cast roles and aliases; not human accuracy evaluation"
+  },
+  "entity_audit_optimization": {
+    "genre_selection_bounded_by_entity_and_field": true,
+    "uses_existing_index": true,
+    "no_warehouse_mutation": true,
+    "withdrawn_genre_regression_passed": true
+  },
+  "final_production": {
+    "passed": true,
+    "verification": "reports/production/verification.json",
+    "verification_sha256": "ca130ab20e1dc5d03415399b8584645111719e40b226fe1ac44b5e534b395fe8",
+    "full_quality_seconds": 3646.01,
+    "entity_audit_seconds": 332.16,
+    "queries_seconds": 341.21,
+    "human_accuracy_certified": false
+  },
+  "documents": {
+    "passed": true,
+    "version": "V1.2.0",
+    "page_counts": [
+      55,
+      20
+    ],
+    "report": "reports/review/document_delivery.json",
+    "all_final_pages_visually_reviewed": true
+  }
+}

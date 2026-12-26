@@ -1,0 +1,416 @@
+{
+  "verified_at": "2026-11-02T07:38:11.255144+00:00",
+  "passed": true,
+  "scope": "Isolated real UCSD/IMDb entity evidence only; not full review ingestion, population accuracy or human acceptance.",
+  "db_path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\real_evidence\\entity_acceptance.V1.2.0.sqlite",
+  "input_path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\real_evidence\\normalized.real_evidence.jsonl",
+  "input_sha256": "21a2b21fd4ccb4778505520b5b62bc96984373961b1842d4088c1b1eb723042d",
+  "input_rows": 58,
+  "source_product_count": 29,
+  "human_evaluation_queues": {
+    "movie": {
+      "path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\real_evidence\\movie_evaluation_queue.jsonl",
+      "rows": 100,
+      "labelled_rows": 0
+    },
+    "person": {
+      "path": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\real_evidence\\person_evaluation_queue.jsonl",
+      "rows": 100,
+      "labelled_rows": 0
+    }
+  },
+  "human_labelled_pairs": 0,
+  "human_metrics": null,
+  "checks": {
+    "input_snapshots_sha256": true,
+    "idempotent_business_state": true,
+    "replay_changes_zero": true,
+    "entity_audit": true,
+    "human_queues_unlabelled": true,
+    "isolated_no_review_rows": true,
+    "no_synthetic_sources": true,
+    "sqlite_integrity": true,
+    "seven_sql_queries_execute": true,
+    "cross_asin_same_work": true,
+    "director_filmography_present": true,
+    "crew_name_additional_lineage_parents": true,
+    "dependency_impact_reaches_current_director": true,
+    "year_only_dates_not_fabricated": true
+  },
+  "counts": {
+    "product": 29,
+    "movie": 28,
+    "person": 149,
+    "current_product_movie": 29,
+    "current_movie_person": 149,
+    "review": 0,
+    "persons_with_external_id": 40,
+    "unresolved_persons": 109
+  },
+  "first_integration": {
+    "run_id": "entity_13359d8bf00a485c80352bcc03a8c36a",
+    "status": "completed",
+    "input_sha256": "21a2b21fd4ccb4778505520b5b62bc96984373961b1842d4088c1b1eb723042d",
+    "inserted_count": 177,
+    "updated_count": 0,
+    "quarantined_count": 0,
+    "merged_count": 72
+  },
+  "replay_integration": {
+    "run_id": "entity_7eff104943eb4015a8cff88e62d85efd",
+    "status": "completed",
+    "input_sha256": "21a2b21fd4ccb4778505520b5b62bc96984373961b1842d4088c1b1eb723042d",
+    "inserted_count": 0,
+    "updated_count": 0,
+    "quarantined_count": 0,
+    "merged_count": 0
+  },
+  "business_state_after_replay": {
+    "product": {
+      "rows": 29,
+      "sha256": "030cf0f1758f870e1c6fe5667877a7865179cb44e68b3d5873bbc2c827f35d36"
+    },
+    "movie": {
+      "rows": 28,
+      "sha256": "5dc959c1acc37e1de31ea0c644f46c86c063769c2c617dcbb752fbed4c1bd2a3"
+    },
+    "person": {
+      "rows": 149,
+      "sha256": "d8260010be84256730472a7f4406329dc1240b2c10f02064b437ffde8873e185"
+    },
+    "product_movie": {
+      "rows": 58,
+      "sha256": "d114a1d29a1fbf08a50bf66a229e2ea46cf6ae86514e4db3e7d2a44d14c8e5fa"
+    },
+    "movie_person": {
+      "rows": 191,
+      "sha256": "f19f115661977f4d8e24df0b4b8ee3e48b5588f2b0154ce9528cc4b7b4a3d1c2"
+    },
+    "product_edition": {
+      "rows": 29,
+      "sha256": "a4e97e276ed7cf9c860e03dee2565ad4f3e048cf423b5d63185ac1f5207a568c"
+    },
+    "movie_genre": {
+      "rows": 68,
+      "sha256": "a5f4dbc4c84e01e8378fd54b2789aa51ea8c68cd75e9a7f73b31da37e73ec83a"
+    },
+    "movie_release": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source_record": {
+      "rows": 135,
+      "sha256": "0f8a55060f8ddb4e63bb4d87afe0ce4d8b112cb4d09ac3a8e2dbfc2b12a0c801"
+    },
+    "source_integration": {
+      "rows": 58,
+      "sha256": "e9b9bb3e1f661caa100e563c9505be5581f97b04de5bbb0e9ea9a8da793f1b2c"
+    },
+    "movie_identity": {
+      "rows": 54,
+      "sha256": "d8e4956f270b8ad11e5b44c0e91eed0b10bb330ab2227b279dae76adcb040a55"
+    },
+    "movie_identity_evidence": {
+      "rows": 85,
+      "sha256": "9c4dbb6d3e72cbb2777839b0784ebff5847c4dd7daaa35d134525f25a89a3ead"
+    },
+    "person_alias": {
+      "rows": 191,
+      "sha256": "6dd74320ccce76c243c430411a12465106e82458e6f674cab88b123db971bd04"
+    },
+    "field_assertion": {
+      "rows": 3599,
+      "sha256": "ec5aff436635e17e9cbce1cd5ba44910f6dd847c2062b6737c8f77b6a0a50f8d"
+    },
+    "assertion_edge": {
+      "rows": 2173,
+      "sha256": "612abff1563a35ba4628488567cc40dac48776df45e227370e46537565975558"
+    },
+    "field_selection": {
+      "rows": 1114,
+      "sha256": "a2f8bf1723c8fc1c7caabcdc20f17e8bee048e796eddd7b6bf3c16151dca2de7"
+    },
+    "merge_decision": {
+      "rows": 249,
+      "sha256": "a1664f201ac8b3c91a471c84bc5f497199f0f148f36bee994170474f9dd91597"
+    },
+    "entity_quality_issue": {
+      "rows": 1,
+      "sha256": "6ee73d9d1a8f411420a95cc15ca65d1ab6ebd5b7cdf18074b81abe0e1bbcf3c9"
+    }
+  },
+  "audit": {
+    "passed": true,
+    "checks": {
+      "foreign_keys": true,
+      "selection_evidence": true,
+      "canonical_fields": true,
+      "member_evidence": true,
+      "date_consistency": true,
+      "production_sources": true
+    },
+    "counts": {
+      "movie": 28,
+      "person": 149,
+      "product_movie": 58,
+      "movie_person": 191,
+      "product_edition": 29,
+      "field_assertion": 3599,
+      "field_selection": 1114,
+      "source_record": 135,
+      "synthetic_source_records": 0
+    },
+    "errors": [],
+    "scope": "Canonical fields and current evidence; synthetic approval applies only to an isolated fixture database."
+  },
+  "sql_bindings": {
+    "movie_id": "mov_5cbe41b6f574d6ecbe3770e9",
+    "person_id": "per_072d63547c8c19953c9cedb5",
+    "field_name": "title",
+    "product_id": "B000PKG8TM",
+    "source_review_id": "__no_reviews_in_isolated_entity_acceptance__"
+  },
+  "queries": [
+    {
+      "query_number": 1,
+      "executed": true,
+      "row_count": 2,
+      "sample": [
+        {
+          "product_id": "B000ZECQ08",
+          "classification": "movie",
+          "relation_type": "edition_of",
+          "match_status": "confirmed",
+          "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "snapshot_sha256": "3f48c6140b207d1e9da8cb51f8f532c61a5c8a205418039944962f2fb2d202f8"
+        },
+        {
+          "product_id": "B004P9FAK2",
+          "classification": "movie",
+          "relation_type": "edition_of",
+          "match_status": "confirmed",
+          "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "snapshot_sha256": "3f48c6140b207d1e9da8cb51f8f532c61a5c8a205418039944962f2fb2d202f8"
+        }
+      ],
+      "empty_result_reason": null
+    },
+    {
+      "query_number": 2,
+      "executed": true,
+      "row_count": 1,
+      "sample": [
+        {
+          "movie_id": "mov_3d73c383f4e2f20a21a76d30",
+          "title": "The Moment of Truth",
+          "person_id": "per_072d63547c8c19953c9cedb5",
+          "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "snapshot_sha256": "d0a1d777e1109ae2230362f3d1d7463355ebc8b4def14d5153aa0204d0f4f43f"
+        }
+      ],
+      "empty_result_reason": null
+    },
+    {
+      "query_number": 3,
+      "executed": true,
+      "row_count": 0,
+      "sample": [],
+      "empty_result_reason": null
+    },
+    {
+      "query_number": 4,
+      "executed": true,
+      "row_count": 8,
+      "sample": [
+        {
+          "entity_id": "mov_5cbe41b6f574d6ecbe3770e9",
+          "field_name": "title",
+          "decision": "selected",
+          "reason": "Highest validated score(authority,date_precision_length)=(90, 0); acquired_at is retained for audit, not a semantic tie-breaker; majority and ingestion order do not decide",
+          "raw_value": "\"Harry Potter and the Half-Blood Prince\"",
+          "normalized_value": "\"Harry Potter and the Half-Blood Prince\"",
+          "assertion_id": "54b0c55b16d893505348b50b1c21ba613b18a0d59fca05e72b0ef04c01f2436e",
+          "selected_assertion_id": "07fd9a0f3f3afbe5adeeb3db55e8b8d45cfbf3bce16d981b39546fef6da783f3",
+          "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+          "snapshot_sha256": "aed7425c2544ef6dbaeb1ef3c516b7fd0ae1ed4b1f8c1df9b7a279421359a896"
+        },
+        {
+          "entity_id": "mov_5cbe41b6f574d6ecbe3770e9",
+          "field_name": "title",
+          "decision": "selected",
+          "reason": "Highest validated score(authority,date_precision_length)=(90, 0); acquired_at is retained for audit, not a semantic tie-breaker; majority and ingestion order do not decide",
+          "raw_value": "\"Harry Potter and the Half-Blood Prince\"",
+          "normalized_value": "\"Harry Potter and the Half-Blood Prince\"",
+          "assertion_id": "41159c2d4c61900ad396e6e6c1ebfeb48d14e2ed54c254c38ac18ee7304c9bcd",
+          "selected_assertion_id": "07fd9a0f3f3afbe5adeeb3db55e8b8d45cfbf3bce16d981b39546fef6da783f3",
+          "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+          "snapshot_sha256": "aed7425c2544ef6dbaeb1ef3c516b7fd0ae1ed4b1f8c1df9b7a279421359a896"
+        },
+        {
+          "entity_id": "mov_5cbe41b6f574d6ecbe3770e9",
+          "field_name": "title",
+          "decision": "selected",
+          "reason": "Highest validated score(authority,date_precision_length)=(90, 0); acquired_at is retained for audit, not a semantic tie-breaker; majority and ingestion order do not decide",
+          "raw_value": "\"Harry Potter and the Half-Blood Prince\"",
+          "normalized_value": "\"Harry Potter and the Half-Blood Prince\"",
+          "assertion_id": "f79d08de8b570294e29f6b893a7fa60bd6b4d188b9545b3861a84f504fc98c11",
+          "selected_assertion_id": "07fd9a0f3f3afbe5adeeb3db55e8b8d45cfbf3bce16d981b39546fef6da783f3",
+          "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "snapshot_sha256": "3f48c6140b207d1e9da8cb51f8f532c61a5c8a205418039944962f2fb2d202f8"
+        }
+      ],
+      "empty_result_reason": null
+    },
+    {
+      "query_number": 5,
+      "executed": true,
+      "row_count": 0,
+      "sample": [],
+      "empty_result_reason": "No reviews are loaded into this isolated entity database."
+    },
+    {
+      "query_number": 6,
+      "executed": true,
+      "row_count": 0,
+      "sample": [],
+      "empty_result_reason": "No reviews are loaded into this isolated entity database."
+    },
+    {
+      "query_number": 7,
+      "executed": true,
+      "row_count": 0,
+      "sample": [],
+      "empty_result_reason": "No reviews are loaded into this isolated entity database."
+    }
+  ],
+  "lineage_sample": {
+    "entity_id": "mov_04c8f1604d5778b40ea00f8c",
+    "field_name": "directors",
+    "final_values": [
+      "per_be029286e883f1aeb1784750"
+    ],
+    "selected_assertion_id": "b124f745e9af5c479a8c8b8115a88fabfb8dc368ff8b031ff5dc8da76ce86a1c",
+    "parents": [
+      {
+        "operation": "cross_source_identity_resolution",
+        "assertion_id": "52cda4711fac8119706c9be9204f6a7d47d98eeddefcb64bab218491456eb985",
+        "source_record_id": "src_64888524c1ec9d0bba8cdd1553a811da",
+        "source_kind": "imdb_dataset_evidence",
+        "url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+        "record_locator": "line:454236;file_sha256:28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+        "snapshot_sha256": "f77ea5f8091eb05ba1fba0a9d9ba4250ea42b08452bde465fa56fcad8dadc1dc"
+      },
+      {
+        "operation": "normalize",
+        "assertion_id": "35c11ce45c4565ae656b70dbd23bd0e59409b27ebfc5733cabeb9cdac33efd86",
+        "source_record_id": "src_ed96559a7b54f20117986dba3ce3e729",
+        "source_kind": "imdb_dataset",
+        "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+        "record_locator": "line:413419;file_sha256:a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+        "snapshot_sha256": "67856eb83ddb1c33251ce53b325c13f0827c5080ced3503a718068052c2773e8"
+      },
+      {
+        "operation": "cross_source_identity_resolution",
+        "assertion_id": "a237d040687619e1a5ef59aa559087cea3830a87c6429d8536ac2f0437c745c5",
+        "source_record_id": "src_91f8106c83bea3139213a0ae8d3be019",
+        "source_kind": "imdb_dataset_evidence",
+        "url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+        "record_locator": "line:413419;file_sha256:baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+        "snapshot_sha256": "02661a0e630faa801b12711041f7017e9a004c1289818c91e7970575d04dd2eb"
+      }
+    ]
+  },
+  "dependency_impact": [
+    {
+      "source_record_id": "src_64888524c1ec9d0bba8cdd1553a811da",
+      "url": "https://datasets.imdbws.com/name.basics.tsv.gz",
+      "affected_fields": [
+        {
+          "entity_type": "movie",
+          "entity_id": "mov_04c8f1604d5778b40ea00f8c",
+          "field_name": "directors",
+          "currently_selected": 1
+        },
+        {
+          "entity_type": "movie",
+          "entity_id": "mov_04c8f1604d5778b40ea00f8c",
+          "field_name": "directors",
+          "currently_selected": 0
+        },
+        {
+          "entity_type": "person",
+          "entity_id": "per_be029286e883f1aeb1784750",
+          "field_name": "canonical_name",
+          "currently_selected": 1
+        },
+        {
+          "entity_type": "person",
+          "entity_id": "per_be029286e883f1aeb1784750",
+          "field_name": "canonical_name",
+          "currently_selected": 0
+        },
+        {
+          "entity_type": "person",
+          "entity_id": "per_be029286e883f1aeb1784750",
+          "field_name": "external_id",
+          "currently_selected": 1
+        },
+        {
+          "entity_type": "person",
+          "entity_id": "per_be029286e883f1aeb1784750",
+          "field_name": "external_id",
+          "currently_selected": 0
+        }
+      ],
+      "selected_director_reachable": true
+    },
+    {
+      "source_record_id": "src_91f8106c83bea3139213a0ae8d3be019",
+      "url": "https://datasets.imdbws.com/title.crew.tsv.gz",
+      "affected_fields": [
+        {
+          "entity_type": "movie",
+          "entity_id": "mov_04c8f1604d5778b40ea00f8c",
+          "field_name": "directors",
+          "currently_selected": 1
+        },
+        {
+          "entity_type": "movie",
+          "entity_id": "mov_04c8f1604d5778b40ea00f8c",
+          "field_name": "directors",
+          "currently_selected": 0
+        },
+        {
+          "entity_type": "person",
+          "entity_id": "per_be029286e883f1aeb1784750",
+          "field_name": "canonical_name",
+          "currently_selected": 1
+        },
+        {
+          "entity_type": "person",
+          "entity_id": "per_be029286e883f1aeb1784750",
+          "field_name": "canonical_name",
+          "currently_selected": 0
+        },
+        {
+          "entity_type": "person",
+          "entity_id": "per_be029286e883f1aeb1784750",
+          "field_name": "external_id",
+          "currently_selected": 1
+        },
+        {
+          "entity_type": "person",
+          "entity_id": "per_be029286e883f1aeb1784750",
+          "field_name": "external_id",
+          "currently_selected": 0
+        }
+      ],
+      "selected_director_reachable": true
+    }
+  ],
+  "limitations": [
+    "29 real product IDs are seeded only for isolated entity validation.",
+    "No review statistics are inferred from empty isolated review tables.",
+    "Human evaluation queues remain unlabelled."
+  ]
+}

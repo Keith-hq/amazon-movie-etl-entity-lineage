@@ -1,0 +1,12 @@
+{
+  "classification": "movie",
+  "directors": [
+    {
+      "name": "Unresolved Person"
+    }
+  ],
+  "notice": "SYNTHETIC TEST ONLY; not crawled data or human evaluation",
+  "product_id": "SYNMISSING",
+  "synthetic": true,
+  "title": "Unknown Year"
+}

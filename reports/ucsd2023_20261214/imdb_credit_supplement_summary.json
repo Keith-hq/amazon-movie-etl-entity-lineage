@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-14T05:48:18.179573+00:00",
+  "output": "D:\\数据存储与管理\\reports\\ucsd2023_20261214\\imdb_credit_supplement.sqlite",
+  "output_sha256": "b73d52559662b2ac3adb7a351b193c69fd2b09a6b461ef304d633d282e314c94",
+  "bytes": 16916480,
+  "source_warehouse": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+  "input_sha256": "10bb8fecf24225ebf24480d1de532376abd654a5a175f14ee325593646d4d80d",
+  "verified_raw_source_rows": {
+    "name.basics.tsv.gz": 12767,
+    "title.principals.tsv.gz": 17717
+  },
+  "credits": 17717,
+  "replay_inserted": 0,
+  "scope": "Source-backed IMDb work-person assertions for existing warehouse movies, stored in an independent supplement with field-level source records; not merged into the production warehouse.",
+  "query": "SELECT * FROM credit_lineage WHERE movie_id = ?"
+}

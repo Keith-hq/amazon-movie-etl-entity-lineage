@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-26T16:56:00",
+  "source_db": "D:\\datasets\\amazon-movie-etl-entity-lineage\\warehouse.sqlite",
+  "target_db": "D:\\数据存储与管理\\dw_project\\data\\relational\\dw_relational.sqlite",
+  "db_bytes": 2164391936,
+  "counts": {
+    "dim_date": 6209,
+    "dim_movie": 8903,
+    "dim_person": 12647,
+    "dim_genre": 22,
+    "dim_product": 253059,
+    "bridge_movie_genre": 19595,
+    "bridge_movie_person": 18804,
+    "bridge_product_movie": 8983,
+    "fact_review": 7911684,
+    "fact_review_with_movie": 252525,
+    "distinct_reviewers": 889176
+  },
+  "timings_seconds": {
+    "dim_movie": 0.06,
+    "dim_person": 0.08,
+    "dims_and_bridges": 1.93,
+    "fact_review_insert": 241.67,
+    "indexes_and_analyze": 366.27
+  },
+  "total_seconds": 634.6
+}

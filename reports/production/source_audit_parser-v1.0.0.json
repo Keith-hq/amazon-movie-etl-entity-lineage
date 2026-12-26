@@ -1,0 +1,405 @@
+{
+  "method": "Independent streaming line-prefix/order and record-boundary census; does not import ETL record parser",
+  "source": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz",
+  "sha256": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+  "bytes": 3321791660,
+  "gzip_crc_verified": true,
+  "counts": {
+    "reviews": 7911684,
+    "products": 253059,
+    "users": 889176
+  },
+  "field_counts": {
+    "product/productId": 7911684,
+    "review/userId": 7911684,
+    "review/profileName": 7911684,
+    "review/helpfulness": 7911684,
+    "review/score": 7911684,
+    "review/time": 7911684,
+    "review/summary": 7911684,
+    "review/text": 7911684
+  },
+  "malformed_blocks": 46,
+  "malformed_examples": [
+    {
+      "record": 141601,
+      "end_line": 1274409,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 177759,
+      "end_line": 1599832,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 582263,
+      "end_line": 5240369,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 618788,
+      "end_line": 5569095,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 1106516,
+      "end_line": 9958649,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 1137004,
+      "end_line": 10233043,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 1480189,
+      "end_line": 13321709,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 1485924,
+      "end_line": 13373325,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 1552151,
+      "end_line": 13969370,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 1728175,
+      "end_line": 15553587,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 1832935,
+      "end_line": 16496429,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 1862366,
+      "end_line": 16761309,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 1981602,
+      "end_line": 17834434,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 2207604,
+      "end_line": 19868454,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 2221931,
+      "end_line": 19997398,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 2283086,
+      "end_line": 20547794,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 2774234,
+      "end_line": 24968128,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text",
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 3006552,
+      "end_line": 27058991,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 3030837,
+      "end_line": 27277557,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 3093926,
+      "end_line": 27845359,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 3171563,
+      "end_line": 28544094,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 3230052,
+      "end_line": 29070496,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 3400350,
+      "end_line": 30603179,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 3569701,
+      "end_line": 32127340,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 3623387,
+      "end_line": 32610515,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 4077552,
+      "end_line": 36698001,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 4207634,
+      "end_line": 37868740,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 4228937,
+      "end_line": 38060469,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 4669268,
+      "end_line": 42023449,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 4757153,
+      "end_line": 42814415,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 4890533,
+      "end_line": 44014836,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 5253762,
+      "end_line": 47283898,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 5417902,
+      "end_line": 48761159,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 5497902,
+      "end_line": 49481160,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 5581358,
+      "end_line": 50232265,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 5610568,
+      "end_line": 50495157,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 5631754,
+      "end_line": 50685832,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 5805784,
+      "end_line": 52252104,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 6263132,
+      "end_line": 56368237,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 6592096,
+      "end_line": 59328915,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 6754968,
+      "end_line": 60794764,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 6924193,
+      "end_line": 62317790,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 7097815,
+      "end_line": 63880389,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 7462400,
+      "end_line": 67161656,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 7591929,
+      "end_line": 68327418,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    },
+    {
+      "record": 7862669,
+      "end_line": 70764079,
+      "missing": [],
+      "issues": [
+        "unexpected_non_field_line_before_text"
+      ]
+    }
+  ],
+  "malformed_example_limit": 100,
+  "blank_product_ids": false,
+  "blank_user_ids": false,
+  "official_baseline": {
+    "reviews": 7911684,
+    "products": 253059,
+    "users": 889176
+  },
+  "official_baseline_matches": true,
+  "certification_ready": false,
+  "elapsed_s": 309.45
+}

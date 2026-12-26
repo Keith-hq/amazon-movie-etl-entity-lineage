@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-14T08:04:12.184320+00:00",
+  "inventory_sha256": "c6268e204914b5f16d9f213c10b867dd2fdbe73dc9eb9946f6581098e9bad453",
+  "review_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Movies_and_TV.jsonl.gz",
+  "review_sha256": "b63c192d3382f1cda7a5a99b2c21e2f79760a5b2b58c887d9455fa4a12d49824",
+  "metadata_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_Movies_and_TV.jsonl.gz",
+  "metadata_sha256": "0afbb248ddb00c012c3e2c1e68505b7cd28b02a2c83fb4421ff0c71ad5a48b8d",
+  "target_products": 67189,
+  "products_with_review_link": 7,
+  "products_with_parent_metadata": 7,
+  "products_with_parent_title": 7,
+  "products_with_multiple_parents": 0,
+  "products_without_parent_metadata": 67182,
+  "distinct_product_parent_pairs": 7,
+  "counts": {
+    "review_lines": 17328314,
+    "metadata_lines": 748224
+  },
+  "output_sha256": "9cd0f63e58ac77f8c15e8dcff7c119f0c1908cf853e7702b5dbc3342ec338d86",
+  "scope": "Review ASIN equality and source parent relation only. Parent attributes are not confirmed child attributes or work identities."
+}

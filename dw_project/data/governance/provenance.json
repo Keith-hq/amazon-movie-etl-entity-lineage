@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-26T17:13:41",
+  "non_movie": {
+    "explicit_non_movie_products": 5215,
+    "explicit_non_movie_reviews": 107986,
+    "classification_counts": {
+      "uncertain": 237612,
+      "movie": 10232,
+      "series": 2858,
+      "concert_other": 1450,
+      "collection": 826,
+      "non_movie": 81
+    },
+    "note": "series/concert_other/collection/non_movie 为非电影类；uncertain（237,612 个商品）证据不足，保留待确认，不计入电影。"
+  },
+  "harry_potter": {
+    "movies": [
+      {
+        "movie_id": "mov_3c33dda6efea845b39fd53f4",
+        "title": "Harry Potter and the Prisoner of Azkaban",
+        "release_year": 2004,
+        "imdb_id": "tt0304141"
+      },
+      {
+        "movie_id": "mov_d632ab1903eab9a5f82cf18d",
+        "title": "Harry Potter and the Order of the Phoenix",
+        "release_year": 2007,
+        "imdb_id": "tt0373889"
+      },
+      {
+        "movie_id": "mov_5cbe41b6f574d6ecbe3770e9",
+        "title": "Harry Potter and the Half-Blood Prince",
+        "release_year": 2009,
+        "imdb_id": "tt0417741"
+      },
+      {
+        "movie_id": "mov_d81d40f4997747a0cfb69606",
+        "title": "Harry Potter and the Deathly Hallows: Part 1",
+        "release_year": 2010,
+        "imdb_id": "tt0926084"
+      }
+    ],
+    "movie_count": 4,
+    "products": [
+      "B00005JMAH",
+      "B00005JPI2",
+      "B000ZECQ08",
+      "B001UV4XI8",
+      "B004P9FAK2"
+    ],
+    "product_count": 5,
+    "reviews": 3152,
+    "metadata_product_rows": 7,
+    "page_snapshots_for_mapped_products": 0,
+    "reader_snapshots_for_mapped_products": 0,
+    "page_snapshots_with_hp_title": [
+      {
+        "product_id": "0790767325",
+        "title": "Harry Potter and the Sorcerer's Stone Video: VHS format [VHS]"
+      },
+      {
+        "product_id": "079076735X",
+        "title": "Harry Potter and the Sorcerer's Stone Video: DVD Widescreen Format (Special)"
+      },
+      {
+        "product_id": "5550130718",
+        "title": "Harry Potter and the Sorcerer's Stone [USA] [VHS]"
+      },
+      {
+        "product_id": "B0009PRU6S",
+        "title": "Harry Potter and the Goblet of Fire"
+      }
+    ],
+    "note": "在已确认的电影实体中找到 4 部哈利波特电影、5 个确认映射的商品版本；这 5 个商品没有保存在本项目的实时页面快照（sup_page_product/sup_reader_product 均为 0），但有 7 条 UCSD 2018 元数据记录。页面快照中另有 4 个标题含 Harry Potter 的商品（第一部《魔法石》3 个不同网页：0790767325/079076735X/5550130718，以及《火焰杯》B0009PRU6S），它们没有被确认映射到电影实体，因此未参与作品合并。"
+  }
+}

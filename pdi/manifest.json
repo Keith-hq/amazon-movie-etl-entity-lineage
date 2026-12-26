@@ -1,0 +1,102 @@
+{
+  "artifact_version": "1.0.0",
+  "target_pdi": "9.4",
+  "platform": "Windows PowerShell",
+  "design": "PDI orchestration with explicit Python CLI adapter transformations",
+  "pdi_runtime_verified": false,
+  "runtime_verification_reason": "No passing runtime evidence matches all current executable artifacts; XML structural checks alone do not prove Kitchen/Pan execution",
+  "common_parameters": [
+    "PROJECT_ROOT",
+    "PYTHON_EXE",
+    "POWERSHELL_EXE",
+    "DB_PATH",
+    "SOURCE_PATH",
+    "SNAPSHOT_DIR",
+    "METADATA_PATH",
+    "REPORT_DIR",
+    "CRAWL_LIMIT"
+  ],
+  "transformations": {
+    "AUDIT": {
+      "description": "独立全源统计审计与gzip校验",
+      "command": "python -m amazon_etl source-audit --source SOURCE_PATH --output REPORT_DIR/source_audit.json",
+      "implementation": "versioned Python adapter"
+    },
+    "T01": {
+      "description": "评论流式解析、校验与隔离",
+      "command": "python -m amazon_etl stage --name T01",
+      "implementation": "versioned Python adapter"
+    },
+    "T02": {
+      "description": "全量产品采集清单核对",
+      "command": "python -m amazon_etl stage --name T02",
+      "implementation": "versioned Python adapter"
+    },
+    "T03": {
+      "description": "产品页面证据导出",
+      "command": "python -m amazon_etl stage --name T03",
+      "implementation": "versioned Python adapter"
+    },
+    "T04": {
+      "description": "页面六类分类核对",
+      "command": "python -m amazon_etl stage --name T04",
+      "implementation": "versioned Python adapter"
+    },
+    "T05": {
+      "description": "电影标准化与候选生成",
+      "command": "python -m amazon_etl stage --name T05",
+      "implementation": "versioned Python adapter"
+    },
+    "T06": {
+      "description": "电影合并决策",
+      "command": "python -m amazon_etl stage --name T06",
+      "implementation": "versioned Python adapter"
+    },
+    "T07": {
+      "description": "人物归一与消歧",
+      "command": "python -m amazon_etl stage --name T07",
+      "implementation": "versioned Python adapter"
+    },
+    "T08": {
+      "description": "上映信息候选",
+      "command": "python -m amazon_etl stage --name T08",
+      "implementation": "versioned Python adapter"
+    },
+    "T09": {
+      "description": "冲突处理与字段择优",
+      "command": "python -m amazon_etl stage --name T09",
+      "implementation": "versioned Python adapter"
+    },
+    "T10": {
+      "description": "评论清洗与逻辑去重",
+      "command": "python -m amazon_etl stage --name T10",
+      "implementation": "versioned Python adapter"
+    },
+    "T11": {
+      "description": "字段级血缘完整性核对",
+      "command": "python -m amazon_etl stage --name T11",
+      "implementation": "versioned Python adapter"
+    },
+    "T12": {
+      "description": "质量检查与统计",
+      "command": "python -m amazon_etl stage --name T12",
+      "implementation": "versioned Python adapter"
+    }
+  },
+  "jobs": {
+    "J00": "INIT -> J01 -> J02 -> T05..T12 -> SUPPLEMENT -> SNAP2006 -> REVIEWPARENT -> J03",
+    "J01": "AUDIT -> T01 -> T02",
+    "J02": "CRAWL (full inventory disposition, bounded Scrapy requests) -> T03 -> T04",
+    "J03": "VERIFY CLI with census SHA/count and full warehouse checks",
+    "SUPPLEMENT": "Transactional, source-hash checked import of parent-level candidates, IMDb credit evidence and edition review. No unverified product-work mapping is promoted.",
+    "SNAP2006": "Transactional import of source-hash checked historical SNAP product records for the previously uncovered inventory; product-work identities remain unresolved.",
+    "REVIEWPARENT": "Transactional import of source-hash checked review-to-parent relationships and parent metadata. Relationships are candidates, not confirmed product editions or works."
+  },
+  "failure_control": "ExecProcess.failwhennotsuccess=Y; each JOB/TRANS/SHELL entry has false hop to nonzero FAIL shell",
+  "official_xml_references": [
+    "https://github.com/pentaho/pentaho-kettle/tree/9.4/engine/src/main/java/org/pentaho/di/trans/steps/execprocess",
+    "https://github.com/pentaho/pentaho-kettle/tree/9.4/engine/src/main/java/org/pentaho/di/trans/steps/getvariable",
+    "https://github.com/pentaho/pentaho-kettle/tree/9.4/engine/src/main/java/org/pentaho/di/job/entries/shell",
+    "https://github.com/pentaho/pentaho-kettle/tree/9.4/engine/src/main/java/org/pentaho/di/job/entries/trans"
+  ]
+}

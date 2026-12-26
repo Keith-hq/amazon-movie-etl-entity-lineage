@@ -1,0 +1,467 @@
+{
+  "status": "passed",
+  "reviewed_at": "2026-11-08T11:01:58.538522+00:00",
+  "renderer": "Microsoft Word native Enhanced Metafile pages",
+  "source_manifest": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\word_pages.json",
+  "review_scope": "Every rendered page of both current V1.4.0 Word documents",
+  "review_checks": [
+    "All rendered pages visually inspected",
+    "Updated pages checked for clipping and text overlap",
+    "Tables checked for legibility across page breaks",
+    "Table of contents and page references checked after repagination"
+  ],
+  "documents": [
+    {
+      "path": "D:\\数据存储与管理\\docs\\项目技术文档_V1.4.0.docx",
+      "sha256": "9d6e5906ea624ae4636960639083ac8e7cb8fb67c13079bb6f157e497106591e",
+      "paragraphs": 552,
+      "tables": 21,
+      "pages": 60,
+      "toc_count": 1,
+      "visual_review": "passed",
+      "rendered_pages": [
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-001.png",
+          "sha256": "ef12e06435b8ebaee345d5170933598489ad7ee0fe7e21b91c0ff320e5d09f5d",
+          "bytes": 46420
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-002.png",
+          "sha256": "82efcb535f0f465807cb04d1c20e0cd72b04521fbee255fb33b44f7e5b242984",
+          "bytes": 124576
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-003.png",
+          "sha256": "2c08ca667d61da55113e835a0ef3627c269450a3cf48c94b216914700bae7d9b",
+          "bytes": 110341
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-004.png",
+          "sha256": "b9cbf9f2220b46a9d367a946cd64e2b9fabc5ecf11139bac25a655ca8f1ed99b",
+          "bytes": 70576
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-005.png",
+          "sha256": "b00a325dcddb2e45534d5cf422beea1cf9648ecc81303e0de323dffaa5f9deca",
+          "bytes": 110093
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-006.png",
+          "sha256": "c84844854bd582b3f1477b5b17c5abb1b8c4474124745103c355321ce62e5395",
+          "bytes": 129817
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-007.png",
+          "sha256": "dff48015af0bdbc623b97d25c9adaef95d969b3febc7dfa3ecf601f089ec9eae",
+          "bytes": 106497
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-008.png",
+          "sha256": "0c1de1e2e97d85893ab164aa500cd2688e7e7fcbdddfc21ecd127366655cbf6d",
+          "bytes": 126336
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-009.png",
+          "sha256": "0db1f254b0f49e72774ab66aef26aaedadafb2f7dbd4f3eb1c02efe2023731b3",
+          "bytes": 148772
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-010.png",
+          "sha256": "959526fd65a77338925b9f4d460c931180d4593213b4f876499e4cb2b07f04f7",
+          "bytes": 149688
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-011.png",
+          "sha256": "ff5813c7a0206d24f9da3b6acb0e2a237d52fabffd94abd8c696f172a3d7f91c",
+          "bytes": 73543
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-012.png",
+          "sha256": "eb3d3b63b7146e4a1769383faf5187b7f2241c05db33a493fab33696eb79370d",
+          "bytes": 129303
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-013.png",
+          "sha256": "9929804a56b4f0d52dc9584604f24a054642ed47eeed1e01547c5faa15f51d36",
+          "bytes": 123557
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-014.png",
+          "sha256": "5ed1e841ed4dda4239fdd79938ff42698bcb62b58c82879a1411a6080ce34299",
+          "bytes": 134461
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-015.png",
+          "sha256": "8a5c12bafd02789e05f44f1739e90f5e5fa952c7390f75a6d92b043ef7e1aea3",
+          "bytes": 118794
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-016.png",
+          "sha256": "743b7bb03a397be6caf89cd817c3583cf70395ddb925b5bbad8c8909e46a0a39",
+          "bytes": 110811
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-017.png",
+          "sha256": "7ddcf0be7ec674eeb9a5ff7add5b5a1e80616f5cbfdbe706d24417c1e66872a5",
+          "bytes": 108463
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-018.png",
+          "sha256": "2ae3a420dc1bb6df8c6dd73f123858927b99c5edbabd2c22e339e1e0f9789875",
+          "bytes": 132090
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-019.png",
+          "sha256": "7b6967be571201571015aff38b11c5730bfc3c5bda37617ea0714580662c3284",
+          "bytes": 144595
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-020.png",
+          "sha256": "e30f484ead1144ecbac1cbb91f9898f6c975dbca5b4e86ad74335d4e6e407c9d",
+          "bytes": 152230
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-021.png",
+          "sha256": "23fc435f23e371b52fa75eb5654ee17bba7c1ef8b07775bcc1a812361a4ce1f9",
+          "bytes": 88835
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-022.png",
+          "sha256": "efc6f26e2f0210ea8372979f4bb1dc23d4554d53e560afc3aecda68883ad5c3a",
+          "bytes": 112923
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-023.png",
+          "sha256": "b3511b7529df1f467e6b9e9660e79e7a77230b7f1ea1e9750938f36b5f866d58",
+          "bytes": 95794
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-024.png",
+          "sha256": "393cc878bfb828bd11d13fc80ed5302955d3efa45f20c993caba93fc8bc93f77",
+          "bytes": 230528
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-025.png",
+          "sha256": "8a12ab588428dd3ee698df68e7d9bdbc654c435fe98856e95abd8379370964c0",
+          "bytes": 162938
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-026.png",
+          "sha256": "70b4c04c410ab247eb57bdeb013f9412ffcf812fb3afd7ed5d3068488b8357d2",
+          "bytes": 114418
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-027.png",
+          "sha256": "b2781f287110d929bca5041848a3479fd8e48bfc8324375d6f4a3ca41466685d",
+          "bytes": 108714
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-028.png",
+          "sha256": "c9587a2d034b53d3581f997aacc46a1047b0a3bd02bf153f93e27ac7dae4bd63",
+          "bytes": 92105
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-029.png",
+          "sha256": "cc32e0490794cdffaa6a44c73da3500bf987a0a8f5259cb8ee188a1f37f5f320",
+          "bytes": 104615
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-030.png",
+          "sha256": "51b3245eaa71e2f4c9e1229aea92b9000ffb25effc452f5ad70da6a4fba4e7d5",
+          "bytes": 70200
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-031.png",
+          "sha256": "32f5b03ddfb5b110a767cc6d40c911bc9cc0500919d1835a299ea931883e41f9",
+          "bytes": 89426
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-032.png",
+          "sha256": "dc0dc86e0cf9186ce46e32744801f038cfe566f38dc4429eadcd4ab4292f1a1f",
+          "bytes": 87144
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-033.png",
+          "sha256": "ed91bf5bae303d54949ae003a4be05c58f9a90f95d081594dc9d664f7fa168f6",
+          "bytes": 94075
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-034.png",
+          "sha256": "caf1e7be877f9f3d6a592ed2ebb4a45503fc6f7337c866a0b769901b1a68494b",
+          "bytes": 91161
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-035.png",
+          "sha256": "5677ee09f787786dd3c2f97979f920421e038e4ac608bfd80d28a09018e876aa",
+          "bytes": 161272
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-036.png",
+          "sha256": "3a8b30679694b89a87b7818e73a858936a9058b20250c7101467d447feed8440",
+          "bytes": 107522
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-037.png",
+          "sha256": "5b3546d61edd422a863d0940d3785dfd9c1d81bda3cb043546d8cebd9fadcf5d",
+          "bytes": 125149
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-038.png",
+          "sha256": "fefa12041d60ddeb79b92c9973c0fa043f4db6447297f50a8c5fe1ccc84f2c9f",
+          "bytes": 130593
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-039.png",
+          "sha256": "7926bbd4bc788d761e6130f80affa5043bd5895fe384476fd86a6543160c6be1",
+          "bytes": 74625
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-040.png",
+          "sha256": "1be8757a9258888ac6f47a780a7b6c2ed52d315e38fc6e8aa3e1aa7b914474a9",
+          "bytes": 157111
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-041.png",
+          "sha256": "4741908b7df7b07ae3b3bbedf27b5e5b51617e08f2250725f7f174f66ff3e620",
+          "bytes": 129913
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-042.png",
+          "sha256": "02ab44161632017a8dd9c0b0b6e930ac43411a419d9b08625efd5b795933ab5e",
+          "bytes": 150383
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-043.png",
+          "sha256": "2a24cd9fa9c53e66baa339dc014b45d52709f16751a3600efec9cb54fc536ebb",
+          "bytes": 106320
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-044.png",
+          "sha256": "cc131ac596b5f4b297d172825d3b88ce1ac30759c5de8d392661159adf6e9144",
+          "bytes": 121890
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-045.png",
+          "sha256": "f8edf7d3bc29f31e4e8323709c0215c6c805cbba89bc062892bb6f86bfb47292",
+          "bytes": 119754
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-046.png",
+          "sha256": "8a023bdb18ad6855b247af83c691d9b0f7cac340fe07f7905d16e9d81f54f1c7",
+          "bytes": 119353
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-047.png",
+          "sha256": "5d00644804dab38fb4a64ef2c517c85aa1ab7db1f6165ecc3b1c5221e6979549",
+          "bytes": 120673
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-048.png",
+          "sha256": "b24c6677a9ef1286aabc0189ecd7624bf0a8823adc01e6c99995249f638d143b",
+          "bytes": 129649
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-049.png",
+          "sha256": "1e235477e73449b993f89ed96203c837b6b8b356faa7d325c644fb0bb8d918a3",
+          "bytes": 47699
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-050.png",
+          "sha256": "d27ee1f7eff55c44d5cae2242808edc0d1914a4c00c29cd05e9eb94494c559e7",
+          "bytes": 129101
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-051.png",
+          "sha256": "81d8474a156b163d3dc58b6fef6c7149dea68b3f1c8cb5bbc08a0c44f2ae029d",
+          "bytes": 151875
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-052.png",
+          "sha256": "f36ba39117a5829f73696c612fc6191bfa1ee619007b47e8717e448c05d3258a",
+          "bytes": 121622
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-053.png",
+          "sha256": "6db22f23eb06c457dfbce7abfe48c55839ac94e80e7f1b546f25f24c0c6e1f66",
+          "bytes": 128096
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-054.png",
+          "sha256": "906c51f834f835feb852c7965ff6e91167112b32896316603a32dec7f21df84a",
+          "bytes": 121415
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-055.png",
+          "sha256": "a1730c6655b70ea78d84e426576f2bdf9e4d6aed6ea43276465dd4d560b9b085",
+          "bytes": 94057
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-056.png",
+          "sha256": "9f4406e931062d092a9b7ba30edd8d3430d8550de6ea32e2f598ea02d1aaf20a",
+          "bytes": 124598
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-057.png",
+          "sha256": "db6046a1d2e0a5925a6b6f9d25832515c13bb3ce7e4aea7e3cbd1f24a159bb53",
+          "bytes": 109551
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-058.png",
+          "sha256": "a426e3760264aa46610af41f534e212078470d1f65aebbb4ad3383b386d30213",
+          "bytes": 135448
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-059.png",
+          "sha256": "3bc81d8f39097c69e31081b18fb38aa6950ed5110c7f7c76caabaab452fdb93f",
+          "bytes": 161515
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-1\\page-060.png",
+          "sha256": "e0cce00f433df2d20887ff345bf1934f2cacda702d0bd5bc93cd3d4a3360c4db",
+          "bytes": 140482
+        }
+      ]
+    },
+    {
+      "path": "D:\\数据存储与管理\\docs\\Amazon电影评论ETL项目报告_V1.4.0.docx",
+      "sha256": "346f999e4ef1e480aec0884c0465b25bfd6d9a5ecd2bcb6a74513dbf16a8e0b5",
+      "paragraphs": 127,
+      "tables": 16,
+      "pages": 26,
+      "toc_count": 1,
+      "visual_review": "passed",
+      "rendered_pages": [
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-001.png",
+          "sha256": "80062d75cf51c75db0127f3ef917d1a1a516fb66146bbf616fbdc1edbac9eab5",
+          "bytes": 82694
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-002.png",
+          "sha256": "1e37bbb5799c3ae3bef5792f3b59e36f3edeb99e37c87d16f225e565961472c4",
+          "bytes": 76618
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-003.png",
+          "sha256": "f20f0a091a6312a62572375f5d8863655a583b527a8f9588aaaaea04fe19bc56",
+          "bytes": 52705
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-004.png",
+          "sha256": "661bdffa31327c59423dee5ee7ee5a88cf78c448609b073006bebffcd680d205",
+          "bytes": 143338
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-005.png",
+          "sha256": "152dcf77b8a0f34a28b2d6e1f61f076d1991da914cd5dce5ef2a20cf06734c1d",
+          "bytes": 119438
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-006.png",
+          "sha256": "855383c34bfd130e3a3b7b4f06f1a474fecfa72a9e3c77ba6b2722eb158ae64a",
+          "bytes": 100839
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-007.png",
+          "sha256": "a1ed5b3963eeb847f5dcf9125f9e49cec3aab58fc29fa88255acbac7a08d07ef",
+          "bytes": 111859
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-008.png",
+          "sha256": "062b20319a1529925a8ce956e4b5161c55a3de838d0f06aec37308adee30e4c4",
+          "bytes": 213015
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-009.png",
+          "sha256": "b507ef1f122b2810e6306fe92d8cfc8286f63b39c4e3a1f10200e8589399e401",
+          "bytes": 92050
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-010.png",
+          "sha256": "b5f9f8f66fe488bace043a61fa5d5288c6010dfb02f309ed50b3c53fa1794a3d",
+          "bytes": 83168
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-011.png",
+          "sha256": "73d0d5c9cc4d09dfdc4de8ae17572ee54552149f0ed8b77bfc8c70fcde50128d",
+          "bytes": 81722
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-012.png",
+          "sha256": "3cbb0c82f5bcfdd7a39aec2c7f0700be837628c59d04476214b7269b0c0bd269",
+          "bytes": 99206
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-013.png",
+          "sha256": "746d909357875e5ad3c3cbb57b0d9951bc9cb6557d240659141a797d068a0b84",
+          "bytes": 99242
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-014.png",
+          "sha256": "b95cc8ae1835e5583c2ff75f6f68d40437bcf4e4c09253a9bfad216a8ecd554c",
+          "bytes": 165983
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-015.png",
+          "sha256": "7434d3fa3fccb083e0ac1ca80994db709a423123b5c735587a1ad9fdad5ac500",
+          "bytes": 102235
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-016.png",
+          "sha256": "e1e2512fa12ebe940dec9d4bf4f27bf9ebc71845879a698cd838c919507401ff",
+          "bytes": 118534
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-017.png",
+          "sha256": "128fbf18eef4aa9aacf16db12861a6bd01a1d5d4d5c4e936c11793478524a896",
+          "bytes": 93907
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-018.png",
+          "sha256": "b2b288c48c25a2aa58e25ced12d8358ffbe8d0e96f04b314570dd8d493dac162",
+          "bytes": 137941
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-019.png",
+          "sha256": "c639a14a8cb0f49ae5d62cf4c6decf1991295e6ca611a00cd635f8fc121bfa85",
+          "bytes": 99137
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-020.png",
+          "sha256": "745eda6753a821dc85598705d53c89a8326171505fd2afd911dd64e6381eb73e",
+          "bytes": 154539
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-021.png",
+          "sha256": "6faa00b0bc00afbfc86ca4655a1d26a9a07aad84210f5a7e818b73736ad86c64",
+          "bytes": 143237
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-022.png",
+          "sha256": "8f075ab0c3c9278902508ce68312e1e793082d1d1ee73e736c8aff0534195661",
+          "bytes": 130315
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-023.png",
+          "sha256": "c08dbfc80137f40c9ed61fba821fad14b81e0f6be92a284bf97b2849bb221548",
+          "bytes": 130759
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-024.png",
+          "sha256": "7e33ee5b82504cb444c51ecbc021eda43ea248927707f2b595f47700f7cd787d",
+          "bytes": 155755
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-025.png",
+          "sha256": "40d5bb9553835afa4e5370e1a7a7c068aa0c15c64b2a85b8d97d53ad29064e31",
+          "bytes": 161276
+        },
+        {
+          "path": "D:\\数据存储与管理\\reports\\internal\\docx-qa\\20261108-184659-193\\document-2\\page-026.png",
+          "sha256": "c7c88172a6b32a090ec7626519e7a551ab5e5ea16e0efdbb83aa566a1d3d5a26",
+          "bytes": 67837
+        }
+      ]
+    }
+  ]
+}

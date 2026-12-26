@@ -1,0 +1,326 @@
+{
+  "generated_at": "2026-11-07T11:03:33.800434+00:00",
+  "db": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+  "scope": "production_full_corpus",
+  "counts": {
+    "reviews": 7911684,
+    "products": 253059,
+    "users": 889176,
+    "logical_reviews": 7906538,
+    "quarantine": 0,
+    "review_mapping": 7911684,
+    "quality_issues": 93
+  },
+  "baseline": {
+    "reviews": {
+      "expected": 7911684,
+      "actual": 7911684,
+      "matches": true
+    },
+    "products": {
+      "expected": 253059,
+      "actual": 253059,
+      "matches": true
+    },
+    "users": {
+      "expected": 889176,
+      "actual": 889176,
+      "matches": true
+    }
+  },
+  "checks": [
+    {
+      "name": "sqlite_integrity",
+      "passed": true,
+      "details": [
+        "ok"
+      ]
+    },
+    {
+      "name": "foreign_keys",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "record_accounting",
+      "passed": true,
+      "details": {
+        "read": 7911684,
+        "valid": 7911684,
+        "quarantine": 0
+      }
+    },
+    {
+      "name": "all_sources_complete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_duplicate_source_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "mapping_complete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "mapping_consistent",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_cross_product_dedup",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_orphan_canonical_review",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_record_in_both_valid_and_quarantine",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "score_domain",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "helpfulness_domain",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "utc_semantics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "raw_locator",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_4b6ee09ea488",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "crawl_states_exhaustive",
+      "passed": true,
+      "details": {
+        "blocked": 11,
+        "not_collected": 252947,
+        "not_found": 11,
+        "parse_failed": 90
+      }
+    },
+    {
+      "name": "classification_states",
+      "passed": true,
+      "details": {
+        "collection": 788,
+        "concert_other": 1426,
+        "movie": 8983,
+        "series": 2844,
+        "uncertain": 239018
+      }
+    },
+    {
+      "name": "uncollected_has_reason",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "independent_source_census",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "source_files": [
+    {
+      "file_id": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+      "sha256": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+      "path": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz",
+      "url": "https://snap.stanford.edu/data/movies.txt.gz",
+      "bytes": 3321791660,
+      "acquired_at": "2026-10-24T16:32:23+00:00",
+      "encoding": "latin-1",
+      "encoding_decision": "Strict UTF-8 fails at decompressed byte 446514; Latin-1 is a reversible byte-to-codepoint mapping. Original compressed bytes remain authoritative; no bytes discarded.",
+      "uncompressed_bytes": 9332887470,
+      "gzip_verified": 1,
+      "status": "complete",
+      "parser_version": "snap-stream-v1.0.1",
+      "record_count": 7911684,
+      "valid_count": 7911684,
+      "quarantine_count": 0,
+      "completed_at": "2026-10-25T16:34:36+00:00",
+      "error": null
+    }
+  ],
+  "duplicate_reviews": 5146,
+  "crawl_status": {
+    "blocked": 11,
+    "not_collected": 252947,
+    "not_found": 11,
+    "parse_failed": 90
+  },
+  "classification": {
+    "collection": 788,
+    "concert_other": 1426,
+    "movie": 8983,
+    "series": 2844,
+    "uncertain": 239018
+  },
+  "review_time_range": {
+    "earliest": "1997-08-20T00:00:00+00:00",
+    "latest": "2012-10-25T00:00:00+00:00"
+  },
+  "raw_review_release_ready": true,
+  "entity": {
+    "movie": 8903,
+    "person": 12733,
+    "product_movie": 36048,
+    "movie_person": 37972,
+    "field_assertion": 2034294,
+    "field_selection": 659372,
+    "merge_decision": 75844,
+    "source_record": 155441,
+    "checks": [
+      {
+        "name": "normalized_assertions_have_parents",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "current_selection_matches_candidate",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_title_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_original_title_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_release_year_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_release_date_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_release_precision_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_release_region_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_release_type_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_date_semantics_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "movie_imdb_id_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "person_canonical_name_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "person_external_id_has_lineage",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "no_fixture_in_production",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "year_not_fabricated_to_date",
+        "passed": true,
+        "errors": 0
+      },
+      {
+        "name": "release_semantics_not_product_date",
+        "passed": true,
+        "errors": 0
+      }
+    ],
+    "human_evaluation_status": "pending_independent_human_labels",
+    "production_approved": false
+  },
+  "independent_source_audit": {
+    "passed": true,
+    "path": "D:\\数据存储与管理\\reports\\closure_20261107\\production\\source_audit.json",
+    "errors": [],
+    "sha256": "0e13feef97c12d75e91fcec3508d2caa43f4bf58c37d1c72f5678ea2e3f02fe5",
+    "census": {
+      "method": "Independent streaming line-prefix/order and record-boundary census; does not import ETL record parser",
+      "source": "D:\\datasets\\amazon-movie-etl-entity-lineage\\raw\\movies.txt.gz",
+      "sha256": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+      "bytes": 3321791660,
+      "gzip_crc_verified": true,
+      "counts": {
+        "reviews": 7911684,
+        "products": 253059,
+        "users": 889176
+      },
+      "field_counts": {
+        "product/productId": 7911684,
+        "review/userId": 7911684,
+        "review/profileName": 7911684,
+        "review/helpfulness": 7911684,
+        "review/score": 7911684,
+        "review/time": 7911684,
+        "review/summary": 7911684,
+        "review/text": 7911684
+      },
+      "malformed_blocks": 0,
+      "malformed_examples": [],
+      "malformed_example_limit": 100,
+      "blank_product_ids": false,
+      "blank_user_ids": false,
+      "official_baseline": {
+        "reviews": 7911684,
+        "products": 253059,
+        "users": 889176
+      },
+      "official_baseline_matches": true,
+      "certification_ready": true,
+      "elapsed_s": 314.55
+    },
+    "actual_source_sha256": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715"
+  },
+  "limitations": [
+    "Raw review certification does not certify movie or person matching.",
+    "An official count mismatch blocks publication; no count is adjusted to fit a target.",
+    "Independent human entity evaluation is mandatory before integrated entities are approved."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "classification": "collection",
+  "movies": [
+    {
+      "imdb_id": "tt9000001",
+      "title": "Synthetic Work 1",
+      "year": 2001
+    },
+    {
+      "imdb_id": "tt9000002",
+      "title": "Synthetic Work 2",
+      "year": 2002
+    }
+  ],
+  "notice": "SYNTHETIC TEST ONLY; not crawled data or human evaluation",
+  "product_id": "SYNCOLLECT",
+  "synthetic": true
+}

@@ -1,0 +1,174 @@
+{
+  "passed": true,
+  "db": "D:\\datasets\\amazon-movie-etl-entity-lineage\\acceptance_20261107\\warehouse.sqlite",
+  "bindings": {
+    "movie_id": "mov_55abade1bb932bc120a7ddbc",
+    "person_id": "per_0054f2183f3a7b3cb7de3259",
+    "field_name": "title",
+    "source_review_id": "1262897b6d515ca81d519a1fae63e2ce7625534bf30cd2bca0e8da667a941c12",
+    "product_id": "0578047861"
+  },
+  "queries": [
+    {
+      "query_number": 1,
+      "executed": true,
+      "row_count": 3,
+      "sample": [
+        {
+          "product_id": "B0000TPA4C",
+          "classification": "movie",
+          "relation_type": "edition_of",
+          "match_status": "confirmed",
+          "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "snapshot_sha256": "1a51f126625f234ecaa409293c4e1f9dfc09c59a4cd12c91afe0ee7ed4aa9946"
+        },
+        {
+          "product_id": "B000E6ESEO",
+          "classification": "movie",
+          "relation_type": "edition_of",
+          "match_status": "confirmed",
+          "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "snapshot_sha256": "1a51f126625f234ecaa409293c4e1f9dfc09c59a4cd12c91afe0ee7ed4aa9946"
+        },
+        {
+          "product_id": "B001G7Q186",
+          "classification": "movie",
+          "relation_type": "edition_of",
+          "match_status": "confirmed",
+          "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "snapshot_sha256": "1a51f126625f234ecaa409293c4e1f9dfc09c59a4cd12c91afe0ee7ed4aa9946"
+        }
+      ],
+      "returned_rows_sha256": "143691ff33c1e2fc7e9a41af14cffce709b8bbb6dbabcb16300bb99ccdcaba65"
+    },
+    {
+      "query_number": 2,
+      "executed": true,
+      "row_count": 1,
+      "sample": [
+        {
+          "movie_id": "mov_23d1e6b1bf5481ad5e3fcbcc",
+          "title": "Hidden Desire",
+          "person_id": "per_0054f2183f3a7b3cb7de3259",
+          "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "snapshot_sha256": "77790fffc55ae63b9f630172efc3e739b40b26b0a66f2f2373303e5fd41f8927"
+        }
+      ],
+      "returned_rows_sha256": "8bcb49639fab1bfdaf1756b21d4da834e5995d441dcc0632328e6bed2708efcb"
+    },
+    {
+      "query_number": 3,
+      "executed": true,
+      "row_count": 0,
+      "sample": [],
+      "returned_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "query_number": 4,
+      "executed": true,
+      "row_count": 24,
+      "sample": [
+        {
+          "entity_id": "mov_55abade1bb932bc120a7ddbc",
+          "field_name": "title",
+          "decision": "selected",
+          "reason": "Highest validated score(authority,date_precision_length)=(90, 0); acquired_at is retained for audit, not a semantic tie-breaker; majority and ingestion order do not decide",
+          "raw_value": "\"Planet of the Apes\"",
+          "normalized_value": "\"Planet of the Apes\"",
+          "assertion_id": "9af100406b45ed581298abe21676c88807e8f709149a044b2fbaa4b0a851e1f0",
+          "selected_assertion_id": "086832690e867694b42c1238b9d1d2da61ad1b3d920ba599d08c9a5e10524828",
+          "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+          "snapshot_sha256": "eb8507b631068bba33c7a7d419dd0da774eedac4f19b6f7816145c7f2aaa4cf0"
+        },
+        {
+          "entity_id": "mov_55abade1bb932bc120a7ddbc",
+          "field_name": "title",
+          "decision": "selected",
+          "reason": "Highest validated score(authority,date_precision_length)=(90, 0); acquired_at is retained for audit, not a semantic tie-breaker; majority and ingestion order do not decide",
+          "raw_value": "\"Planet of the Apes\"",
+          "normalized_value": "\"Planet of the Apes\"",
+          "assertion_id": "422a44ada506e45969c24f845dcbcc2596f7789af296b6a9e5892159b828b4a1",
+          "selected_assertion_id": "086832690e867694b42c1238b9d1d2da61ad1b3d920ba599d08c9a5e10524828",
+          "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Movies_and_TV.json.gz",
+          "snapshot_sha256": "eb8507b631068bba33c7a7d419dd0da774eedac4f19b6f7816145c7f2aaa4cf0"
+        },
+        {
+          "entity_id": "mov_55abade1bb932bc120a7ddbc",
+          "field_name": "title",
+          "decision": "selected",
+          "reason": "Highest validated score(authority,date_precision_length)=(90, 0); acquired_at is retained for audit, not a semantic tie-breaker; majority and ingestion order do not decide",
+          "raw_value": "\"Planet of the Apes\"",
+          "normalized_value": "\"Planet of the Apes\"",
+          "assertion_id": "f5e0d4f019045cae1ac0e50eb43be856e01e0c6e5dc572254ef108ac33e9d46a",
+          "selected_assertion_id": "086832690e867694b42c1238b9d1d2da61ad1b3d920ba599d08c9a5e10524828",
+          "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+          "snapshot_sha256": "1a51f126625f234ecaa409293c4e1f9dfc09c59a4cd12c91afe0ee7ed4aa9946"
+        }
+      ],
+      "returned_rows_sha256": "ad9f97697d307bbf33282595ec73a7ba8cb1daf78142d650b0b92190eb6638cb"
+    },
+    {
+      "query_number": 5,
+      "executed": true,
+      "row_count": 253059,
+      "sample": [
+        {
+          "product_id": "0001489305",
+          "logical_review_count": 1,
+          "mean_score": 4.0
+        },
+        {
+          "product_id": "0001501348",
+          "logical_review_count": 2,
+          "mean_score": 5.0
+        },
+        {
+          "product_id": "0001516035",
+          "logical_review_count": 1,
+          "mean_score": 5.0
+        }
+      ],
+      "returned_rows_sha256": "bd74ab3c28b6bdfe98f76d561d5dd0ad0c395d0cb721200f54e34e08fc9be83c"
+    },
+    {
+      "query_number": 6,
+      "executed": true,
+      "row_count": 8903,
+      "sample": [
+        {
+          "movie_id": "mov_00046dbaae104df62abd0fc7",
+          "logical_review_count": 1,
+          "mean_score": 3.0
+        },
+        {
+          "movie_id": "mov_00126f844f9a505797d192ee",
+          "logical_review_count": 22,
+          "mean_score": 3.4545454545454546
+        },
+        {
+          "movie_id": "mov_00162bfc64f1dbcbbab65a59",
+          "logical_review_count": 7,
+          "mean_score": 1.4285714285714286
+        }
+      ],
+      "returned_rows_sha256": "c66eb743dba5097d3719c4dde6d046a3738a7b4df87a036c5769afcd8617097b"
+    },
+    {
+      "query_number": 7,
+      "executed": true,
+      "row_count": 1,
+      "sample": [
+        {
+          "source_review_id": "1262897b6d515ca81d519a1fae63e2ce7625534bf30cd2bca0e8da667a941c12",
+          "product_id": "0578047861",
+          "file_id": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+          "record_number": 7109753,
+          "movie_id": "mov_9a0097e156802df5a5d75d83",
+          "match_status": "confirmed"
+        }
+      ],
+      "returned_rows_sha256": "96eb83e7aec8c1d1c29764b84a6a1969309e4e974f740f33717cbc5f35427391"
+    }
+  ],
+  "note": "Entity-derived scores are exploratory until independent human acceptance."
+}

@@ -1,0 +1,261 @@
+{
+  "works": 28,
+  "principal_rows": 299,
+  "people": 290,
+  "variants": [
+    {
+      "product": "B000PKG8TM",
+      "title": "Cashback",
+      "tconst": "tt0460740",
+      "field": "Directors",
+      "source_name": "Sean Ellis",
+      "canonical_name": "Sean Biggerstaff",
+      "nconst": "nm0081801",
+      "category": "actor",
+      "match": 1
+    },
+    {
+      "product": "B000PKG8TM",
+      "title": "Cashback",
+      "tconst": "tt0460740",
+      "field": "Directors",
+      "source_name": "Sean Ellis",
+      "canonical_name": "Erica Ellis",
+      "nconst": "nm2931729",
+      "category": "actress",
+      "match": 1
+    },
+    {
+      "product": "B000PKG8TM",
+      "title": "Cashback",
+      "tconst": "tt0460740",
+      "field": "Actors",
+      "source_name": "Erica Ellis",
+      "canonical_name": "Stan Ellis",
+      "nconst": "nm2861090",
+      "category": "actor",
+      "match": 1
+    },
+    {
+      "product": "B000PKG8TM",
+      "title": "Cashback",
+      "tconst": "tt0460740",
+      "field": "Directors",
+      "source_name": "Sean Ellis",
+      "canonical_name": "Stan Ellis",
+      "nconst": "nm2861090",
+      "category": "actor",
+      "match": 1
+    },
+    {
+      "product": "B000PKG8TM",
+      "title": "Cashback",
+      "tconst": "tt0460740",
+      "field": "Actors",
+      "source_name": "Sean Biggerstaff",
+      "canonical_name": "Sean Ellis",
+      "nconst": "nm1193346",
+      "category": "director",
+      "match": 1
+    },
+    {
+      "product": "B000PKG8TM",
+      "title": "Cashback",
+      "tconst": "tt0460740",
+      "field": "Actors",
+      "source_name": "Erica Ellis",
+      "canonical_name": "Sean Ellis",
+      "nconst": "nm1193346",
+      "category": "director",
+      "match": 1
+    },
+    {
+      "product": "B000YAA68C",
+      "title": "P.S. I Love You",
+      "tconst": "tt0431308",
+      "field": "Actors",
+      "source_name": "Jr. Harry Connick",
+      "canonical_name": "Harry Connick Jr.",
+      "nconst": "nm0001065",
+      "category": "actor",
+      "match": 3
+    },
+    {
+      "product": "B000ZECQ08",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "tconst": "tt0417741",
+      "field": "Actors",
+      "source_name": "Elarica Gallacher",
+      "canonical_name": "Elarica Johnson",
+      "nconst": "nm2917590",
+      "category": "actress",
+      "match": 1
+    },
+    {
+      "product": "B001FB55YE",
+      "title": "RocknRolla",
+      "tconst": "tt1032755",
+      "field": "Actors",
+      "source_name": "Thandie Newton",
+      "canonical_name": "Thandiwe Newton",
+      "nconst": "nm0628601",
+      "category": "actress",
+      "match": 1
+    },
+    {
+      "product": "B001FB55YE",
+      "title": "RocknRolla",
+      "tconst": "tt1032755",
+      "field": "Actors",
+      "source_name": "Tom Wilkinson",
+      "canonical_name": "Tom Hardy",
+      "nconst": "nm0362766",
+      "category": "actor",
+      "match": 1
+    },
+    {
+      "product": "B004KNO77A",
+      "title": "Breaking Up Is Hard to Do",
+      "tconst": "tt1684868",
+      "field": "Actors",
+      "source_name": "Che Broadway",
+      "canonical_name": "Jackson Che",
+      "nconst": "nm3403461",
+      "category": "actor",
+      "match": 1
+    },
+    {
+      "product": "B004KNO784",
+      "title": "The Violent Kind",
+      "tconst": "tt1472195",
+      "field": "Actors",
+      "source_name": "Christina Prousalis",
+      "canonical_name": "Christina McDowell",
+      "nconst": "nm1876480",
+      "category": "actress",
+      "match": 1
+    },
+    {
+      "product": "B0055CP9BI",
+      "title": "True Legend",
+      "tconst": "tt1425257",
+      "field": "Actors",
+      "source_name": "Vincent Zhao",
+      "canonical_name": "Wenzhuo Zhao",
+      "nconst": "nm0158414",
+      "category": "actor",
+      "match": 1
+    },
+    {
+      "product": "B0055CP9BI",
+      "title": "True Legend",
+      "tconst": "tt1425257",
+      "field": "Actors",
+      "source_name": "Vincent Zhao",
+      "canonical_name": "Wenzhuo Zhao",
+      "nconst": "nm0158414",
+      "category": "actor",
+      "match": 1
+    },
+    {
+      "product": "B0055CP9BI",
+      "title": "True Legend",
+      "tconst": "tt1425257",
+      "field": "Actors",
+      "source_name": "Zhou Xun",
+      "canonical_name": "Xun Zhou",
+      "nconst": "nm0955782",
+      "category": "actress",
+      "match": 2
+    },
+    {
+      "product": "B005G02LD8",
+      "title": "Chillerama",
+      "tconst": "tt1727252",
+      "field": "Directors",
+      "source_name": "Adam Green",
+      "canonical_name": "Adam Rifkin",
+      "nconst": "nm0726472",
+      "category": "actor",
+      "match": 1
+    },
+    {
+      "product": "B005G02LD8",
+      "title": "Chillerama",
+      "tconst": "tt1727252",
+      "field": "Directors",
+      "source_name": "Adam Rifkin",
+      "canonical_name": "Adam Green",
+      "nconst": "nm1697112",
+      "category": "director",
+      "match": 1
+    },
+    {
+      "product": "B005G02LD8",
+      "title": "Chillerama",
+      "tconst": "tt1727252",
+      "field": "Directors",
+      "source_name": "Adam Green",
+      "canonical_name": "Adam Rifkin",
+      "nconst": "nm0726472",
+      "category": "director",
+      "match": 1
+    },
+    {
+      "product": "B005LS4MW8",
+      "title": "He's Mine Not Yours",
+      "tconst": "tt1954498",
+      "field": "Actors",
+      "source_name": "Carl Payne",
+      "canonical_name": "Carl Anthony Payne II",
+      "nconst": "nm0668241",
+      "category": "actor",
+      "match": 2
+    },
+    {
+      "product": "B005NKIPWC",
+      "title": "The Double",
+      "tconst": "tt1646980",
+      "field": "Actors",
+      "source_name": "Odette Yustman",
+      "canonical_name": "Odette Annable",
+      "nconst": "nm0951148",
+      "category": "actress",
+      "match": 1
+    },
+    {
+      "product": "B005VU9LMM",
+      "title": "The Moment of Truth",
+      "tconst": "tt0059459",
+      "field": "Actors",
+      "source_name": "Miguel Mate",
+      "canonical_name": "Miguel Mateo 'Miguel��n'",
+      "nconst": "nm0558245",
+      "category": "actor",
+      "match": 1
+    },
+    {
+      "product": "B006ML50YC",
+      "title": "Letter Never Sent",
+      "tconst": "tt0053106",
+      "field": "Actors",
+      "source_name": "Tatyana Samojlova",
+      "canonical_name": "Tatyana Samoylova",
+      "nconst": "nm0759967",
+      "category": "actress",
+      "match": 1
+    },
+    {
+      "product": "B006ML50YC",
+      "title": "Letter Never Sent",
+      "tconst": "tt0053106",
+      "field": "Actors",
+      "source_name": "Vasili Livanov",
+      "canonical_name": "Vasiliy Livanov",
+      "nconst": "nm0515106",
+      "category": "actor",
+      "match": 1
+    }
+  ],
+  "variant_count": 23
+}

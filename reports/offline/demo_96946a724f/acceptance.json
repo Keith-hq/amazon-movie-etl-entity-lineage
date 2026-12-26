@@ -1,0 +1,343 @@
+{
+  "scope": "synthetic_fixture_only",
+  "db": "C:\\Users\\34894\\OneDrive\\桌面\\数据存储与管理\\reports\\offline\\demo_96946a724f\\demo.sqlite",
+  "interrupted": {
+    "file_id": "5fce3b96b8fcc8b25deb4f4f8dbf17efe0deedfac4ff6575cd0d7f4bbcaf2eac",
+    "run_id": "12f93b62-dbc8-4c1a-9167-99950d40fa23",
+    "status": "interrupted",
+    "record_count": 3,
+    "valid_count": 3,
+    "quarantine_count": 0,
+    "duplicate_count": 1,
+    "issue_count": 0,
+    "inserted_count": 3,
+    "encoding": "utf-8",
+    "gzip_verified": true,
+    "elapsed_seconds": 0.007
+  },
+  "resumed": {
+    "file_id": "5fce3b96b8fcc8b25deb4f4f8dbf17efe0deedfac4ff6575cd0d7f4bbcaf2eac",
+    "run_id": "f0570302-b3b8-4ed4-bc34-1c8ee89fd8c0",
+    "status": "complete",
+    "record_count": 24,
+    "valid_count": 24,
+    "quarantine_count": 0,
+    "duplicate_count": 1,
+    "issue_count": 0,
+    "inserted_count": 21,
+    "encoding": "utf-8",
+    "gzip_verified": true,
+    "elapsed_seconds": 0.017
+  },
+  "repeat": {
+    "file_id": "5fce3b96b8fcc8b25deb4f4f8dbf17efe0deedfac4ff6575cd0d7f4bbcaf2eac",
+    "run_id": "746c1731-01d4-4358-a90a-d227ea5e8196",
+    "status": "noop",
+    "record_count": 24,
+    "valid_count": 24,
+    "quarantine_count": 0,
+    "duplicate_count": 1,
+    "issue_count": 0,
+    "inserted_count": 0,
+    "encoding": "utf-8",
+    "gzip_verified": true,
+    "elapsed_seconds": 0.003
+  },
+  "entity_first": {
+    "run_id": "entity_56a77f2cce4048cf99d761a39522611d",
+    "status": "completed",
+    "input_sha256": "343419e52d41345509cbbc8bf64144ef38603e813418fc10e4efeb3e971b9cd3",
+    "inserted_count": 37,
+    "updated_count": 0,
+    "quarantined_count": 0,
+    "merged_count": 17
+  },
+  "entity_repeat": {
+    "run_id": "entity_54c08311a46e43a0abc1089ce3c2fcc7",
+    "status": "completed",
+    "input_sha256": "343419e52d41345509cbbc8bf64144ef38603e813418fc10e4efeb3e971b9cd3",
+    "inserted_count": 0,
+    "updated_count": 0,
+    "quarantined_count": 0,
+    "merged_count": 0
+  },
+  "counts_before": {
+    "review": 24,
+    "product": 23,
+    "logical_review": 23,
+    "review_mapping": 24,
+    "movie": 16,
+    "person": 21,
+    "product_movie": 23,
+    "movie_person": 31,
+    "field_assertion": 854,
+    "assertion_edge": 427,
+    "field_selection": 316,
+    "merge_decision": 59
+  },
+  "counts_after": {
+    "review": 24,
+    "product": 23,
+    "logical_review": 23,
+    "review_mapping": 24,
+    "movie": 16,
+    "person": 21,
+    "product_movie": 23,
+    "movie_person": 31,
+    "field_assertion": 854,
+    "assertion_edge": 427,
+    "field_selection": 316,
+    "merge_decision": 59
+  },
+  "idempotent": true,
+  "recovery_record_accounting": true,
+  "lineage": {
+    "entity_type": "movie",
+    "entity_id": "mov_00455bae07c2e9d3f7e20509",
+    "field_name": "title",
+    "final_values": [
+      "Synthetic Same Title 4"
+    ],
+    "selections": [
+      {
+        "selection_id": "91df31e19e3e55ae0ea55b64c48b3bad4a58f7c3147fef8e576d3fbebac36f2f",
+        "entity_type": "movie",
+        "entity_id": "mov_00455bae07c2e9d3f7e20509",
+        "field_name": "title",
+        "selected_assertion_id": "11f2168a8191be036a7d51ba1fb62f15e271cd8b898359c2845f9c3cbf1c9996",
+        "normalized_value": "\"Synthetic Same Title 4\"",
+        "candidate_assertion_ids": "[\"11f2168a8191be036a7d51ba1fb62f15e271cd8b898359c2845f9c3cbf1c9996\"]",
+        "decision": "selected",
+        "reason": "Highest field-compatible source authority=40; independent of majority or ingestion order",
+        "rule_version": "1.0.0",
+        "run_id": "entity_56a77f2cce4048cf99d761a39522611d",
+        "created_at": "2026-10-24T15:39:00.053490+00:00",
+        "is_current": 1
+      }
+    ],
+    "candidates": [
+      {
+        "assertion_id": "685e8057e090b81dbef8b1ea66a6165a6e413f3fa3db38f00b2a0caec124bd09",
+        "entity_type": "movie",
+        "entity_id": "mov_00455bae07c2e9d3f7e20509",
+        "field_name": "title",
+        "raw_value": "\"Synthetic Same Title 4\"",
+        "normalized_value": "\"Synthetic Same Title 4\"",
+        "source_record_id": "src_b4b0e981d877659dc815f122b14e4bf3",
+        "field_locator": "movies[0].title",
+        "stage": "extracted",
+        "operation": "extract",
+        "rule_id": "normalize_v1",
+        "rule_version": "1.0.0",
+        "run_id": "entity_56a77f2cce4048cf99d761a39522611d",
+        "created_at": "2026-10-24T15:39:00.046032+00:00",
+        "confidence": 1.0,
+        "quality_status": "observed",
+        "missing_reason": null,
+        "evidence_json": "{\"date_semantics\":null,\"identity_rule\":\"New corroborated identity; no existing compatible work\"}",
+        "source_id": "synthetic:SYNN00004A",
+        "source_kind": "synthetic_fixture",
+        "url": "https://example.invalid/synthetic/SYNN00004A",
+        "snapshot_sha256": "69e02ab242d399128d55d079a638b9f33d2f05f773c3e8ef67d85596df193053",
+        "payload_sha256": "6390e14079c734115efd964653002d2e0b925505e70914c02778583717f0f268",
+        "acquired_at": "2026-10-24T00:00:00+00:00",
+        "record_locator": "$",
+        "source_current": 1,
+        "adopted": false,
+        "parents": []
+      },
+      {
+        "assertion_id": "11f2168a8191be036a7d51ba1fb62f15e271cd8b898359c2845f9c3cbf1c9996",
+        "entity_type": "movie",
+        "entity_id": "mov_00455bae07c2e9d3f7e20509",
+        "field_name": "title",
+        "raw_value": "\"Synthetic Same Title 4\"",
+        "normalized_value": "\"Synthetic Same Title 4\"",
+        "source_record_id": "src_b4b0e981d877659dc815f122b14e4bf3",
+        "field_locator": "movies[0].title",
+        "stage": "normalized",
+        "operation": "normalize",
+        "rule_id": "normalize_v1",
+        "rule_version": "1.0.0",
+        "run_id": "entity_56a77f2cce4048cf99d761a39522611d",
+        "created_at": "2026-10-24T15:39:00.046051+00:00",
+        "confidence": 1.0,
+        "quality_status": "observed",
+        "missing_reason": null,
+        "evidence_json": "{\"date_semantics\":null,\"identity_rule\":\"New corroborated identity; no existing compatible work\"}",
+        "source_id": "synthetic:SYNN00004A",
+        "source_kind": "synthetic_fixture",
+        "url": "https://example.invalid/synthetic/SYNN00004A",
+        "snapshot_sha256": "69e02ab242d399128d55d079a638b9f33d2f05f773c3e8ef67d85596df193053",
+        "payload_sha256": "6390e14079c734115efd964653002d2e0b925505e70914c02778583717f0f268",
+        "acquired_at": "2026-10-24T00:00:00+00:00",
+        "record_locator": "$",
+        "source_current": 1,
+        "adopted": true,
+        "parents": [
+          "685e8057e090b81dbef8b1ea66a6165a6e413f3fa3db38f00b2a0caec124bd09"
+        ]
+      }
+    ]
+  },
+  "source_impact": [
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "cast",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "date_semantics",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "directors",
+      "currently_selected": 1
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "directors",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "genres",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "imdb_id",
+      "currently_selected": 1
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "imdb_id",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "original_title",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "release_date",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "release_precision",
+      "currently_selected": 1
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "release_precision",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "release_region",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "release_type",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "release_year",
+      "currently_selected": 1
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "release_year",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "starring",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "title",
+      "currently_selected": 1
+    },
+    {
+      "entity_type": "movie",
+      "entity_id": "mov_a64c90a73720f50d5feddbbf",
+      "field_name": "title",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "person",
+      "entity_id": "per_364b73da5117ff658c35aa4e",
+      "field_name": "canonical_name",
+      "currently_selected": 1
+    },
+    {
+      "entity_type": "person",
+      "entity_id": "per_364b73da5117ff658c35aa4e",
+      "field_name": "canonical_name",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "person",
+      "entity_id": "per_364b73da5117ff658c35aa4e",
+      "field_name": "external_id",
+      "currently_selected": 1
+    },
+    {
+      "entity_type": "person",
+      "entity_id": "per_364b73da5117ff658c35aa4e",
+      "field_name": "external_id",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "product",
+      "entity_id": "SYNN00005B",
+      "field_name": "classification",
+      "currently_selected": 1
+    },
+    {
+      "entity_type": "product",
+      "entity_id": "SYNN00005B",
+      "field_name": "classification",
+      "currently_selected": 0
+    },
+    {
+      "entity_type": "product",
+      "entity_id": "SYNN00005B",
+      "field_name": "title",
+      "currently_selected": 1
+    },
+    {
+      "entity_type": "product",
+      "entity_id": "SYNN00005B",
+      "field_name": "title",
+      "currently_selected": 0
+    }
+  ],
+  "quality_checks_passed": true,
+  "note": "Software acceptance on synthetic fixtures does not certify real entity matching or full corpus counts."
+}
