@@ -102,6 +102,8 @@ Movie 节点带 `review_count`、`avg_score` 预聚合属性；Review 节点带 
 
 图表：`reports/figures/benchmark_all_queries.png`、`reports/figures/benchmark_category_avg.png`。
 
+> 可随仓库分发的数据：`data/samples/` 提供全量维表/桥表 CSV、完整的电影关联评论事实 `fact_movie_review.csv`（252,525 行）以及全量评论事实的 10 万行随机抽样（详见 `data/samples/README.md`）。完整 2.16 GB SQLite、636 MB Parquet 与 Neo4j 存储不进入 Git，按第 7 节脚本重建。
+
 ## 5. 数据治理体系（`data/governance/`）
 
 - **质量规则** `quality_report.json`：22 条规则全部通过（完整性、唯一性、参照完整性、有效性、一致性），包括官方统计对账（评论 7,911,684 / 用户 889,176）、主键唯一、0 孤儿外键、评分/年份/星期取值域、上映日期精度治理（8,903 部全部 `release_precision='year'`、`release_date` 为空，不虚构月日）、映射仅 confirmed、人物姓名缺失兜底、同名人物独立 ID（71 组同名）、待确认分类单列、演员覆盖有限告警。
