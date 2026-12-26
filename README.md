@@ -93,3 +93,15 @@ python -m venv .venv
 新增电影134对、人物120对均已按用户明确授权代录；抽样前固定规则、实体排除清单、原始AI初评及正式人工确认分别保存。有来源身份编号的主指标均为100%；去编号诊断两类正例召回均为0，不能据此宣称纯文本匹配或总体准确率为100%。见 `evaluation/final_holdout/README.md`。
 
 全253,059条产品清单已有状态和原因；252,947条网络请求仍延期，域名暂停证据不能当作逐条访问过。逐条清单和真实请求日志见 `reports/closure_20261107/production/acquisition/`。数据库、评论源、元数据与IMDb文件的实际哈希和恢复入口见同目录上级 `data_handoff.json`。
+
+## 期末大作业：三存储模型数据仓库（dw_project）
+
+`dw_project/` 为课程期末大作业的完整实现，复用本仓库的 ODS 数据（`D:/datasets/amazon-movie-etl-entity-lineage/warehouse.sqlite`）：
+
+- 关系型星型模型（SQLite，`fact_review` 7,911,684 行，其中电影关联评论 252,525 条）；
+- 基于 Spark 的分布式文件型仓库（Parquet，按 `review_year` 分区，Spark 3.5.5 local[4]）；
+- 图数据库（Neo4j 4.4.40，Movie/Person/Genre/Product/Review 节点与 HAS_REVIEW/DIRECTED/ACTED_IN/HAS_GENRE/EDITION_OF 关系）；
+- 统一 22 条查询（时间/名称/导演/演员/合作/类型/评分/组合/溯源），三后端结果 22/22 一致；
+- 性能基准、数据治理（22 条质量规则全部通过、元数据目录、血缘、溯源答案）与 Flask Web 展现界面（`http://127.0.0.1:5050`）。
+
+详见 [dw_project/README.md](dw_project/README.md) 与 `dw_project/docs/Amazon电影数据仓库_项目报告与技术文档_V1.0.0.docx`。大文件（数据库、Parquet、Neo4j 运行时、虚拟环境、交付压缩包、原始证据 JSONL/CSV）不纳入 Git，已在 `.gitignore` 中排除。
