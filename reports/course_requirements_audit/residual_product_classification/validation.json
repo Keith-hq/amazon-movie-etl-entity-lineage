@@ -1,0 +1,9 @@
+{
+  "input_asins": 137905,
+  "partition_is_complete_and_disjoint": true,
+  "unchanged_per_asin_snap_row_counts": true,
+  "classification_evidence_records": 7677,
+  "imdb_work_rows_checked_against_raw_tsv": 3189,
+  "snap_evidence_row_references_verified": 6144,
+  "whole_dataset_product_total": 253059
+}

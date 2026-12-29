@@ -1,0 +1,350 @@
+{
+  "generated_at": "2026-12-29T23:32:08",
+  "non_movie": {
+    "explicit_non_movie_products": 35257,
+    "explicit_non_movie_reviews": 830606,
+    "classification_counts": {
+      "uncertain": 130228,
+      "movie": 87574,
+      "non_movie": 17616,
+      "series": 12071,
+      "concert_other": 3079,
+      "collection": 2491
+    },
+    "classification_raw_counts": {
+      "pending": 228284,
+      "movie": 18536,
+      "television_series": 3145,
+      "non_movie": 2035,
+      "compilation": 992,
+      "concert_or_other": 67
+    },
+    "note": "classification 为统一词表（pending→uncertain, television_series→series, compilation→collection, concert_or_other→concert_other）；explicit non-movie = series/concert_other/collection/non_movie；uncertain 证据不足保留待确认，不计入电影。"
+  },
+  "harry_potter": {
+    "movies": [
+      {
+        "movie_id": "imdb:tt0241527",
+        "title": "Harry Potter and the Sorcerer's Stone",
+        "release_year": 2001,
+        "imdb_id": "tt0241527"
+      },
+      {
+        "movie_id": "imdb:tt0295297",
+        "title": "Harry Potter and the Chamber of Secrets",
+        "release_year": 2002,
+        "imdb_id": "tt0295297"
+      },
+      {
+        "movie_id": "imdb:tt0304141",
+        "title": "Harry Potter and the Prisoner of Azkaban",
+        "release_year": 2004,
+        "imdb_id": "tt0304141"
+      },
+      {
+        "movie_id": "imdb:tt0330373",
+        "title": "Harry Potter and the Goblet of Fire",
+        "release_year": 2005,
+        "imdb_id": "tt0330373"
+      },
+      {
+        "movie_id": "imdb:tt0373889",
+        "title": "Harry Potter and the Order of the Phoenix",
+        "release_year": 2007,
+        "imdb_id": "tt0373889"
+      },
+      {
+        "movie_id": "imdb:tt0417741",
+        "title": "Harry Potter and the Half-Blood Prince",
+        "release_year": 2009,
+        "imdb_id": "tt0417741"
+      },
+      {
+        "movie_id": "imdb:tt0926084",
+        "title": "Harry Potter and the Deathly Hallows: Part 1",
+        "release_year": 2010,
+        "imdb_id": "tt0926084"
+      },
+      {
+        "movie_id": "imdb:tt1201607",
+        "title": "Harry Potter and the Deathly Hallows: Part 2",
+        "release_year": 2011,
+        "imdb_id": "tt1201607"
+      }
+    ],
+    "movie_count": 8,
+    "products": [
+      "0790767325",
+      "079076735X",
+      "5550130718",
+      "B00006FMGE",
+      "B00006FMGF",
+      "B00007146M",
+      "B00007146N",
+      "B00008DDXM",
+      "B00063AO16",
+      "B0008KLW7M",
+      "B000E1MXVE",
+      "B000MX23UA",
+      "B0030AM4TC",
+      "B004GJYRPK",
+      "B004WQ1Z0C",
+      "B006CUZ8S6",
+      "B0097GUQPW",
+      "B00005RDQ0",
+      "B00008DDXB",
+      "B00008DDXC",
+      "B00008DDXL",
+      "B00008DZ81",
+      "B000W10FWU",
+      "B0024NSG34",
+      "B004WQ304G",
+      "B00005JMAH",
+      "B0002TT0NM",
+      "B0002TT0NW",
+      "B0002VEQEI",
+      "B000W745CU",
+      "B003EYVY0E",
+      "B0009PRU6S",
+      "B000E1MTYK",
+      "B000E6EK2Y",
+      "B000E6EK3S",
+      "B000GOVLNK",
+      "B000HKY9W8",
+      "B000W72D1K",
+      "B0024NSG3O",
+      "B003EYVY0Y",
+      "B000E6EK3I",
+      "B00005JPI2",
+      "B000W7F5SS",
+      "B000W7GFG4",
+      "B000W7GKWI",
+      "B0010SQYE2",
+      "B0012GE91W",
+      "B0024NSG48",
+      "B004P9FAJS",
+      "B004P9FAKW",
+      "B001G2MB2G",
+      "B004GJYRAK",
+      "B004OOJ1Y4",
+      "B000ZECQ08",
+      "B000ZELISO",
+      "B002PMV9FG",
+      "B002PMV9K6",
+      "B002RVCD46",
+      "B002RVCD6O",
+      "B004GJYR7S",
+      "B004P9FAK2",
+      "B004P9FAL6",
+      "B00308TGGS",
+      "B00308WOJY",
+      "B0030VWR8Y",
+      "B004WO8MF0",
+      "B001UV4XI8",
+      "B004MPEFBE",
+      "B004WMKSH2",
+      "B004WO774M",
+      "B004WX8HFG",
+      "B004OBQDH0",
+      "B004WO6BPS",
+      "B004WQ1LLA",
+      "B0064ORVCQ",
+      "B006AM4UUS",
+      "B006FXJVHY",
+      "B008UZ7MUI",
+      "B001UV4XIS",
+      "B001UV4XJ2",
+      "B005O30Y5Y",
+      "B0062NARCA",
+      "B00667KMUO",
+      "B007S6NLV4"
+    ],
+    "product_count": 84,
+    "reviews": 23689,
+    "metadata_product_rows": 9,
+    "page_snapshots_for_mapped_products": 4,
+    "reader_snapshots_for_mapped_products": 0,
+    "page_snapshots_with_hp_title": [
+      {
+        "product_id": "0790767325",
+        "title": "Harry Potter and the Sorcerer's Stone Video: VHS format [VHS]",
+        "url": "https://www.amazon.co.uk/dp/0790767325"
+      },
+      {
+        "product_id": "079076735X",
+        "title": "Harry Potter and the Sorcerer's Stone Video: DVD Widescreen Format (Special)",
+        "url": "https://www.amazon.co.uk/dp/079076735X"
+      },
+      {
+        "product_id": "5550130718",
+        "title": "Harry Potter and the Sorcerer's Stone [USA] [VHS]",
+        "url": "https://www.amazon.es/dp/5550130718"
+      },
+      {
+        "product_id": "B0009PRU6S",
+        "title": "Harry Potter and the Goblet of Fire",
+        "url": "https://www.amazon.com/dp/B0009PRU6S"
+      }
+    ],
+    "first_film_page_evidence": {
+      "imdb_id": "tt0241527",
+      "candidate_page_count": 3,
+      "confirmed_merged_page_count": 3,
+      "candidate_pages": [
+        {
+          "product_id": "0790767325",
+          "title": "Harry Potter and the Sorcerer's Stone Video: VHS format [VHS]",
+          "url": "https://www.amazon.co.uk/dp/0790767325"
+        },
+        {
+          "product_id": "079076735X",
+          "title": "Harry Potter and the Sorcerer's Stone Video: DVD Widescreen Format (Special)",
+          "url": "https://www.amazon.co.uk/dp/079076735X"
+        },
+        {
+          "product_id": "5550130718",
+          "title": "Harry Potter and the Sorcerer's Stone [USA] [VHS]",
+          "url": "https://www.amazon.es/dp/5550130718"
+        }
+      ]
+    },
+    "note": "v2：电影实体来自同学 IMDb 锚定模型（title 来自 field_assertion），商品→作品映射来自 cm_product_movie（confirmed）。页面快照与 Reader 快照仍来自本项目采集。",
+    "exact_review_grain": {
+      "snap_rows": 23689,
+      "distinct_film_reviewer_time_score_summary_text": 2977,
+      "method": "同作品、同用户、同原始时间、同评分且摘要和正文完全相同的评论归为一组。原始评论仍保留。"
+    }
+  },
+  "catalog_reconciliation": {
+    "snapshot": "course-v4-audited",
+    "base": "D:\\数据存储与管理\\dw_project\\data\\course_v3\\verified\\dw_relational.sqlite",
+    "all_products": 253059,
+    "all_reviews": 7911684,
+    "feature_works": 32294,
+    "baseline_film_reviews": 1514882,
+    "added_verified_film_reviews": 463629,
+    "feature_review_facts": 1978511,
+    "added_imdb_works": 18010,
+    "classification": {
+      "collection": {
+        "products": 2491,
+        "reviews": 65426,
+        "film_reviews": 0
+      },
+      "concert_other": {
+        "products": 3079,
+        "reviews": 35833,
+        "film_reviews": 0
+      },
+      "movie": {
+        "products": 87574,
+        "reviews": 5657421,
+        "film_reviews": 1978511
+      },
+      "non_movie": {
+        "products": 17616,
+        "reviews": 334660,
+        "film_reviews": 0
+      },
+      "series": {
+        "products": 12071,
+        "reviews": 394687,
+        "film_reviews": 0
+      },
+      "uncertain": {
+        "products": 130228,
+        "reviews": 1423657,
+        "film_reviews": 0
+      }
+    },
+    "decision_inventory": "residual_product_classification",
+    "review_evidence": "film_review_attribution/review_attribution.sqlite"
+  },
+  "source_evidence_coverage": {
+    "total_products": 253059,
+    "covered_union": 218575,
+    "uncovered_products": 34484,
+    "source_tables": [
+      "sup_historical_record",
+      "sup_inventory_candidate",
+      "sup_snap_2006_product",
+      "sup_review_parent_link",
+      "sup_page_product",
+      "sup_snap_2014_product",
+      "sup_reader_product",
+      "sup_kaggle_product",
+      "sup_ucsd_all_product"
+    ],
+    "by_classification": {
+      "uncertain": {
+        "has_source_evidence": 103166,
+        "without_source_evidence": 27062
+      },
+      "collection": {
+        "has_source_evidence": 2484,
+        "without_source_evidence": 7
+      },
+      "movie": {
+        "has_source_evidence": 80353,
+        "without_source_evidence": 7221
+      },
+      "series": {
+        "has_source_evidence": 11991,
+        "without_source_evidence": 80
+      },
+      "non_movie": {
+        "has_source_evidence": 17510,
+        "without_source_evidence": 106
+      },
+      "concert_other": {
+        "has_source_evidence": 3071,
+        "without_source_evidence": 8
+      }
+    },
+    "scope": "Distinct ASINs with supplemental source records across the existing coverage audit tables."
+  },
+  "release_date_coverage": {
+    "snapshot": "course-v5-release-calendar",
+    "date_scope": "TMDB 作品资料登记的上映日，地区和发行方式未细分",
+    "total_movies": 32294,
+    "dated_movies": 25677,
+    "year_only_movies": 6617,
+    "coverage_percent": 79.51,
+    "unresolved": {
+      "conflicting_usable_dates": 2588,
+      "possible_year_placeholder": 1502,
+      "year_disagrees": 1866,
+      "no_matching_date_record": 541,
+      "missing_day": 120
+    },
+    "source_archives": [
+      {
+        "dataset": "The Movies Dataset, v7",
+        "url": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+        "archive": "tmdb_2017.zip",
+        "sha256": "4f6086e64fed4e9a465eb3926ef7a071a94e569c8af297f5d2854cc759baea8c",
+        "matched_works_with_candidate_date": 17701,
+        "input_counts": {
+          "target_imdb_rows": 19726,
+          "year_disagrees": 893,
+          "possible_year_placeholder": 1049,
+          "unreleased_in_source": 65,
+          "missing_day": 6
+        }
+      },
+      {
+        "dataset": "Full TMDB Movies Dataset",
+        "url": "https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies",
+        "archive": "tmdb_bulk.zip",
+        "sha256": "7640a88424f6b48fab9c0854155d93d90a6921f4ed13f7989afacd190c1fda3a",
+        "matched_works_with_candidate_date": 27967,
+        "input_counts": {
+          "target_imdb_rows": 31778,
+          "year_disagrees": 2148,
+          "possible_year_placeholder": 1519,
+          "missing_day": 132
+        }
+      }
+    ]
+  }
+}

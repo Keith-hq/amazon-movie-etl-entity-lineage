@@ -36,6 +36,12 @@ const store = {
 const BACKENDS = { sqlite: 'SQLite', spark: 'Spark', neo4j: 'Neo4j' };
 const BKEYS = Object.keys(BACKENDS);
 const VIEW_TITLES = { overview: '首页', workbench: '查询工作台', bench: '性能对比', gov: '数据质量', prov: '数据溯源' };
+const SUBPAGES = {
+  'overview/examples': { title: '示例查询', heading: '#example-title' },
+  'gov/catalog': { title: '表目录', tab: 'catalog' },
+  'gov/lineage': { title: '数据流程', tab: 'lineage' },
+  'prov/case': { title: '匹配案例', heading: '#prov-case-title' },
+};
 const EXAMPLE_DESCRIPTIONS = {
   Q01: '统计项目数据中指定年份上映的电影，结果会显示电影总数。',
   Q02: '按英文片名搜索，看看每部电影对应多少个商品版本。',
@@ -43,9 +49,11 @@ const EXAMPLE_DESCRIPTIONS = {
 };
 const RESULT_LABELS = {
   movie_id: '电影编号', title: '片名', release_year: '上映年份', versions: '商品版本数',
-  movies: '电影数', person_id: '影人编号', name: '姓名', director: '导演', actor: '演员',
+  movies: '电影数', dated_movies: '日期明确的电影数', scope_movies: '统计范围电影数',
+  person_id: '影人编号', name: '姓名', director: '导演', actor: '演员',
   director_id: '导演编号', actor_id: '演员编号', actor_a: '演员 A', actor_b: '演员 B',
-  actor_a_id: '演员 A 编号', actor_b_id: '演员 B 编号', avg_score: '平均评分', reviews: '评论数',
+  actor_a_id: '演员 A 编号', actor_b_id: '演员 B 编号', actor_c_id: '演员 C 编号', actor_c: '演员 C',
+  avg_score: '平均评分', reviews: '评论数',
   year: '年份', quarter: '季度', positive_reviews: '好评数', genre: '类型',
   classification: '商品分类', products: '商品数', score: '评分',
 };
@@ -127,41 +135,73 @@ function toggleSidebar() {
   $('.nav-btn.active').focus();
 }
 
-function switchView(view, focusTitle = false) {
+function switchView(view, subpage) {
   $$('.view').forEach(section => {
     const active = section.id === 'view-' + view;
     section.classList.toggle('active', active);
     section.hidden = !active;
   });
-  $$('.nav-btn').forEach(link => {
-    const active = link.dataset.view === view;
+  const routeHash = '#' + (subpage || view);
+  const destination = SUBPAGES[subpage];
+  const links = $$('.nav-btn');
+  const currentLink = links.find(link => link.hash === routeHash) || links.find(link => link.hash === '#' + view);
+  links.forEach(link => {
+    const active = link === currentLink;
     link.classList.toggle('active', active);
-    if (active) link.setAttribute('aria-current', 'page');
+    if (active) link.setAttribute('aria-current', destination?.heading && link.hash === routeHash ? 'location' : 'page');
     else link.removeAttribute('aria-current');
   });
-  $('.crumb-current').textContent = VIEW_TITLES[view];
-  document.title = VIEW_TITLES[view] + ' | 电影数据工作台';
+  const title = destination?.title || VIEW_TITLES[view];
+  $('.crumb-current').textContent = title;
+  document.title = title + ' | 电影数据工作台';
   store.set('dw.view', view);
   closeSidebar();
-  if (focusTitle) {
-    window.scrollTo(0, 0);
-    $('#title-' + view).focus({ preventScroll: true });
-  }
+}
+
+function selectGovernanceTab(name) {
+  $$('#gov-tabs .seg-btn').forEach(tab => {
+    const active = tab.dataset.tab === name;
+    tab.classList.toggle('active', active);
+    if (active) tab.setAttribute('aria-current', 'page');
+    else tab.removeAttribute('aria-current');
+    $('#gov-' + tab.dataset.tab).hidden = !active;
+  });
+}
+
+function scrollToSection(selector, focus = false) {
+  const heading = $(selector);
+  if (!heading) return false;
+  if (focus) heading.focus({ preventScroll: true });
+  heading.scrollIntoView({ block: 'start' });
+  return true;
 }
 
 function readRoute() {
-  const [view, queryId] = location.hash.slice(1).split('/');
+  const [view, detail] = location.hash.slice(1).split('/');
+  const path = view + '/' + detail;
   return {
     view: Object.hasOwn(VIEW_TITLES, view) ? view : null,
-    example: view === 'workbench' && /^Q\d{2}$/.test(queryId) ? queryId : null,
+    subpage: Object.hasOwn(SUBPAGES, path) ? path : null,
+    example: view === 'workbench' && /^Q\d{2}$/.test(detail) ? detail : null,
   };
 }
 
 function applyRoute(focusTitle = false) {
-  const { view, example } = readRoute();
+  const { view, subpage, example } = readRoute();
   const saved = store.get('dw.view', 'overview');
   const fallback = !focusTitle && Object.hasOwn(VIEW_TITLES, saved) ? saved : 'overview';
-  switchView(view || fallback, focusTitle);
+  const destination = view || fallback;
+  const details = SUBPAGES[subpage];
+  const alreadyInGovernance = !$('#view-gov').hidden;
+  switchView(destination, subpage);
+  if (destination === 'gov') selectGovernanceTab(details?.tab || 'quality');
+  const jumped = details?.heading && scrollToSection(details.heading, focusTitle);
+  if (focusTitle && !jumped) {
+    window.scrollTo(0, 0);
+    const heading = destination === 'gov' && alreadyInGovernance
+      ? $('#gov-tabs .seg-btn.active') : $('#title-' + destination);
+    heading.focus({ preventScroll: true });
+  }
   if (example && state.byId[example]) openExample(example);
 }
 
@@ -271,6 +311,17 @@ function syncPicker() {
   toggle.firstChild.textContent = state.pickerOpen ? '收起问题列表 ' : '展开问题列表 ';
 }
 
+function renderQueryParam(param, index, value) {
+  const attrs = `id="q-param-${index}" data-p="${esc(param.name)}" data-t="${esc(param.type)}"`;
+  const control = param.choices
+    ? `<select ${attrs}>${param.choices.map(option =>
+      `<option value="${esc(option.value)}"${String(option.value) === String(value) ? ' selected' : ''}>${esc(option.label)}</option>`
+    ).join('')}</select>`
+    : `<input ${attrs} type="${param.type === 'str' ? 'text' : 'number'}" step="${param.type === 'float' ? 'any' : '1'}"
+      ${param.min == null ? '' : `min="${esc(param.min)}"`} ${param.max == null ? '' : `max="${esc(param.max)}"`} value="${esc(value)}">`;
+  return `<div class="param"><label for="q-param-${index}">${esc(param.label)}</label>${control}</div>`;
+}
+
 function selectQuery(id, { fromPicker = false, example = false } = {}) {
   const query = state.byId[id];
   if (!query) return;
@@ -295,12 +346,9 @@ function selectQuery(id, { fromPicker = false, example = false } = {}) {
       <span class="qid">${esc(query.id)}</span><h2 id="q-title" tabindex="-1">${esc(query.title)}</h2>
       <span class="tag">${esc(query.category)}</span>
     </div><p>${esc((example && EXAMPLE_DESCRIPTIONS[id]) || query.description)}</p>`;
-    $('#q-params').innerHTML = (query.params || []).map((param, index) => `<div class="param">
-      <label for="q-param-${index}">${esc(param.label)}</label>
-      <input id="q-param-${index}" type="${param.type === 'str' ? 'text' : 'number'}"
-        step="${param.type === 'float' ? 'any' : '1'}" data-p="${esc(param.name)}" data-t="${esc(param.type)}"
-        value="${esc(example ? param.default : (state.prefs['p_' + id + '_' + param.name] ?? param.default))}">
-    </div>`).join('');
+    $('#q-params').innerHTML = (query.params || []).map((param, index) => renderQueryParam(
+      param, index, example ? param.default : (state.prefs['p_' + id + '_' + param.name] ?? param.default),
+    )).join('');
     const picks = example ? BKEYS : (state.prefs.backends || BKEYS);
     $$('#backend-picks input').forEach(input => { input.checked = picks.includes(input.value); });
     $('#run-btn').disabled = state.running;
@@ -317,7 +365,7 @@ function selectQuery(id, { fromPicker = false, example = false } = {}) {
 
 function collectParams() {
   const params = {};
-  $$('#q-params input').forEach(input => {
+  $$('#q-params [data-p]').forEach(input => {
     if (!input.value) return;
     params[input.dataset.p] = input.dataset.t === 'str' ? input.value : Number(input.value);
   });
@@ -341,14 +389,14 @@ async function runQuery() {
     showMsg('err', '请至少选择一个查询引擎。');
     return;
   }
-  const invalid = $$('#q-params input').find(input => !input.validity.valid);
+  const invalid = $$('#q-params [data-p]').find(input => !input.validity.valid);
   if (invalid) {
     invalid.reportValidity();
     return;
   }
 
   const params = collectParams();
-  $$('#q-params input').forEach(input => {
+  $$('#q-params [data-p]').forEach(input => {
     state.prefs['p_' + query.id + '_' + input.dataset.p] = input.value;
   });
   state.prefs.backends = backends;
@@ -514,6 +562,11 @@ function renderResBody() {
   const overview = aggregate ? '<div class="answer-strip">' + metricMarkup(cols.map(col => ({
     label: RESULT_LABELS[col] || col, value: fmtNumCell(rows[0][col]),
   }))) + '</div>' : '';
+  const { dated_movies: dated, scope_movies: total } = rows[0];
+  const dateCoverage = dated == null || total == null ? '' : `<p class="result-meta muted">${total > 0
+    ? `上映日期覆盖率 ${(dated * 100 / total).toFixed(1)}%（${fmtInt(dated)} / ${fmtInt(total)} 部）${dated > 0
+      ? `，另有 ${fmtInt(total - dated)} 部的月份、季度和星期未知。` : '，这一范围暂无可用于统计的上映日期。'}`
+    : '这一年份暂无收录电影。'}</p>`;
   const displayed = result.rows.length < result.row_count
     ? '显示前 ' + fmtInt(result.rows.length) + ' 行，共 ' + fmtInt(result.row_count) + ' 行'
     : '共 ' + fmtInt(result.row_count) + ' 行';
@@ -533,7 +586,7 @@ function renderResBody() {
       return '<td class="' + (numeric.has(col) ? 'num' : col.endsWith('_id') ? 'result-id' : '') + '">' + text + '</td>';
     }).join('') + '</tr>').join('')}</tbody></table></div>`;
   const wasOpen = $('#res-body details')?.open;
-  $('#res-body').innerHTML = overview + (aggregate
+  $('#res-body').innerHTML = overview + dateCoverage + (aggregate
     ? '<details class="result-details"' + (wasOpen ? ' open' : '') + '><summary>查看原始结果表</summary>' + table + '</details>'
     : table);
   $$('#res-body .sortable button').forEach(button => {
@@ -585,7 +638,7 @@ async function loadHistory() {
         }
         const entry = rows[Number(button.dataset.i)];
         selectQuery(entry.id);
-        $$('#q-params input').forEach(input => {
+        $$('#q-params [data-p]').forEach(input => {
           if (Object.hasOwn(entry.params || {}, input.dataset.p)) input.value = entry.params[input.dataset.p];
         });
         $('#q-title').focus();
@@ -637,6 +690,7 @@ async function loadBenchmark() {
     });
     const details = [
       state.bench.generated_at ? '基准日期 ' + String(state.bench.generated_at).slice(0, 10) : '',
+      state.bench.previous_results ? '沿用上一快照 ' + state.bench.previous_results + ' 题的实测记录' : '',
       state.bench.warmups != null ? '预热 ' + state.bench.warmups + ' 次' : '',
       state.bench.repeats != null ? '每题测量 ' + state.bench.repeats + ' 次' : '',
     ].filter(Boolean);
@@ -769,6 +823,8 @@ async function loadGovernance() {
   renderCatalog(data.metadata_catalog);
   renderLineage(data.lineage);
   renderProvenance(data.provenance);
+  const { subpage } = readRoute();
+  if (subpage === 'prov/case') scrollToSection(SUBPAGES[subpage].heading, true);
 }
 
 function renderQuality(report) {
@@ -954,24 +1010,29 @@ function renderProvenance(provenance) {
   </section>`;
   const hp = provenance.harry_potter;
   const example = hp ? `<section class="panel prov-panel">
-    <header class="panel-head"><div><h2>看一个真实的匹配案例</h2><p>哈利·波特系列。下方以本项目确认的商品与电影关联记录为准。</p></div>
+    <header class="panel-head"><div><h2 id="prov-case-title" tabindex="-1">看一个真实的匹配案例</h2><p>哈利·波特系列。下方以本项目确认的商品与电影关联记录为准。</p></div>
       <a class="text-link" href="#workbench/Q02">试查这些电影 <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
     </header>
     <div class="hp-path" aria-label="关联链路">
       <span><b>${fmtInt(hp.product_count)}</b> 个已匹配商品</span>
       <span><b>${fmtInt(hp.movie_count)}</b> 部关联电影</span>
-      <span><b>${fmtInt(hp.reviews)}</b> 条相关评论</span>
+      <span><b>${fmtInt(hp.reviews)}</b> 条 SNAP 原始评论行</span>
+      ${hp.exact_review_grain ? `<span><b>${fmtInt(hp.exact_review_grain.distinct_film_reviewer_time_score_summary_text)}</b> 组完全相同评论归并后</span>` : ''}
     </div>
     <div class="hp-flex">
       <ol class="timeline">${(hp.movies || []).map(movie => `<li class="tl-item">
         <span class="tl-year">${esc(movie.release_year ?? missing)}</span><strong>${esc(movie.title)}</strong><span class="tl-id">${esc(movie.movie_id)}</span>
       </li>`).join('') || '<li class="empty">暂无影片映射明细。</li>'}</ol>
       <div class="hp-note"><h3>映射证据</h3>
-        <p>商品和电影的对应关系来自人工确认记录，电影可用 IMDb 编号核对。</p>
+        <p>商品和电影的对应关系可用原始网页、IMDb 编号和匹配证据核对。</p>
         <dl class="evidence-values">
           <div><dt>商品元数据</dt><dd>${fmtInt(hp.metadata_product_rows)} 行</dd></div>
           <div><dt>标题含「哈利波特」的网页快照</dt><dd>${fmtInt(hp.page_snapshots_with_hp_title?.length)} 条</dd></div>
           <div><dt>可关联到已匹配商品的网页快照</dt><dd>${fmtInt(hp.page_snapshots_for_mapped_products)} 条</dd></div>
+          ${hp.first_film_page_evidence ? `
+            <div><dt>《魔法石》候选网页</dt><dd>${fmtInt(hp.first_film_page_evidence.candidate_page_count)} 个</dd></div>
+            <div><dt>《魔法石》已确认归并网页</dt><dd>${fmtInt(hp.first_film_page_evidence.confirmed_merged_page_count)} 个</dd></div>
+          ` : ''}
         </dl>
         ${hp.products?.length ? `<details class="evidence-products">
           <summary>核对商品编号（ASIN）</summary>
@@ -979,7 +1040,7 @@ function renderProvenance(provenance) {
         </details>` : ''}
       </div>
     </div>
-  </section>` : '<div class="panel"><p class="empty">暂无商品与电影映射示例。</p></div>';
+  </section>` : '<section class="panel prov-panel"><h2 id="prov-case-title" tabindex="-1">匹配案例</h2><p class="empty">暂无商品与电影映射示例。</p></section>';
   $('#prov-content').innerHTML = summary + '<div class="prov-summary">' + classification + highlights + '</div>' + example;
 }
 
@@ -1001,20 +1062,63 @@ function downloadCSV(name, text) {
   setTimeout(() => URL.revokeObjectURL(link.href), 2000);
 }
 
+async function loadEvidence(event) {
+  event.preventDefault();
+  const kind = $('#evidence-type').value;
+  const value = $('#evidence-id').value.trim();
+  const target = $('#evidence-result');
+  if (!value) return;
+  statusMessage('#evidence-result', '正在查找证据…');
+  try {
+    const result = await api('/api/evidence/' + kind + '/' + encodeURIComponent(value));
+    if (kind === 'product') {
+      const { product, decision } = result;
+      const category = PROV_NAMES[product.classification] || product.classification;
+      target.innerHTML = '<p><strong>' + esc(product.product_id) + ' · ' + esc(category) + '</strong>' +
+        (product.title ? '<br>' + esc(product.title) : '') + '</p>';
+      if (decision) {
+        target.insertAdjacentHTML('beforeend', '<p>SNAP 评论 ' + fmtInt(decision.reviews) +
+          ' 条，关联电影 ' + fmtInt(decision.film_reviews) + ' 条。</p>' +
+          '<details><summary>查看规则、来源和匹配依据</summary><pre class="evidence-text">' +
+          esc(JSON.stringify(decision, null, 2)) + '</pre></details>');
+      }
+      const buttons = result.sample_reviews.map(id =>
+        '<button type="button" class="ghost-btn" data-evidence-review="' + esc(id) + '">' + esc(id) + '</button>');
+      target.insertAdjacentHTML('beforeend', '<p>评论示例</p><div class="params">' + buttons.join('') + '</div>');
+    } else {
+      target.innerHTML = '<p><strong>' + esc(result.summary || '原始评论') + '</strong></p>' +
+        '<p>用户 ' + esc(result.profile_name || result.reviewer_id || '未提供') + ' · 评分 ' + esc(result.score) +
+        ' · 有用票 ' + esc(result.helpfulness_raw || '未提供') + ' · ' + esc(result.review_time_utc) + '</p>' +
+        '<p class="evidence-text">' + esc(result.review_text || '') + '</p>' +
+        '<p>SNAP 记录序号 ' + fmtInt(result.record_number) + '，第 ' +
+        fmtInt(result.raw_start_line) + '–' + fmtInt(result.raw_end_line) + ' 行。</p>' +
+        '<details><summary>查看源文件校验值和位置</summary><p class="evidence-text">' +
+        esc(result.source_url) + '<br>' + esc(result.source_sha256) + '<br>字节范围 ' +
+        fmtInt(result.raw_start_offset) + '–' + fmtInt(result.raw_end_offset) + '</p></details>';
+    }
+  } catch (error) {
+    statusMessage('#evidence-result', error.message);
+  }
+}
+
 function init() {
   const urlTheme = new URLSearchParams(location.search).get('theme');
   applyTheme(['dark', 'light'].includes(urlTheme) ? urlTheme : store.get('dw.theme', 'light'));
   $('#theme-btn').onclick = () => applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
   $('#nav-toggle').onclick = toggleSidebar;
+  $('#sidebar-close').onclick = () => closeSidebar(true);
   $('#sidebar-mask').onclick = () => closeSidebar(true);
   compactNav.addEventListener('change', () => closeSidebar());
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && $('#sidebar').classList.contains('open')) closeSidebar(true);
   });
-  $$('.nav-btn').forEach(link => {
+  $$('#sidebar a').forEach(link => {
     link.addEventListener('click', event => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      if (location.hash === link.hash) switchView(link.dataset.view, true);
+      if (location.hash === link.hash) {
+        event.preventDefault();
+        applyRoute(true);
+      }
     });
   });
 
@@ -1061,6 +1165,14 @@ function init() {
     if (event.key === 'Enter' && !event.isComposing) runQuery();
   };
   $('#run-btn').onclick = runQuery;
+  $('#evidence-form').onsubmit = loadEvidence;
+  $('#evidence-result').onclick = event => {
+    const button = event.target.closest('[data-evidence-review]');
+    if (!button) return;
+    $('#evidence-type').value = 'review';
+    $('#evidence-id').value = button.dataset.evidenceReview;
+    $('#evidence-form').requestSubmit();
+  };
   $('#result-jump').onclick = () => {
     const title = state.result && Object.values(state.result.backends).some(result => result.ok)
       ? $('#timing-title') : $('#result-title');
@@ -1095,18 +1207,6 @@ function init() {
     renderBench();
     $('#bench-wins [data-winner="' + winner + '"]').focus();
   };
-  const govTabs = $$('#gov-tabs .seg-btn');
-  govTabs.forEach(button => {
-    button.onclick = () => {
-      govTabs.forEach(tab => {
-        const active = tab === button;
-        tab.classList.toggle('active', active);
-        tab.setAttribute('aria-pressed', String(active));
-        $('#gov-' + tab.dataset.tab).hidden = !active;
-      });
-    };
-  });
-
   applyRoute();
   window.addEventListener('hashchange', () => applyRoute(true));
   loadOverview();

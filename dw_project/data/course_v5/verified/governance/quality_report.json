@@ -1,0 +1,308 @@
+{
+  "generated_at": "2026-12-29T23:32:09",
+  "checks_total": 30,
+  "checks_passed": 30,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "id": "DQ01",
+      "name": "评论事实表行数等于官方统计",
+      "dimension": "完整性",
+      "rule": "fact_review = 7,911,684",
+      "expected": 7911684,
+      "actual": 7911684,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ02",
+      "name": "评论主键唯一",
+      "dimension": "唯一性",
+      "rule": "COUNT(*)=COUNT(DISTINCT review_id)",
+      "expected": 7911684,
+      "actual": 7911684,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ03",
+      "name": "评论用户数等于官方统计",
+      "dimension": "完整性",
+      "rule": "DISTINCT reviewer_id = 889,176",
+      "expected": 889176,
+      "actual": 889176,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ04_dim_movie",
+      "name": "dim_movie 主键唯一",
+      "dimension": "唯一性",
+      "rule": "movie_id 无重复",
+      "expected": 32294,
+      "actual": 32294,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ04_dim_person",
+      "name": "dim_person 主键唯一",
+      "dimension": "唯一性",
+      "rule": "person_id 无重复",
+      "expected": 159094,
+      "actual": 159094,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ04_dim_product",
+      "name": "dim_product 主键唯一",
+      "dimension": "唯一性",
+      "rule": "product_id 无重复",
+      "expected": 253059,
+      "actual": 253059,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ04_dim_genre",
+      "name": "dim_genre 主键唯一",
+      "dimension": "唯一性",
+      "rule": "genre 无重复",
+      "expected": 25,
+      "actual": 25,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ05",
+      "name": "事实表 movie_id 外键有效",
+      "dimension": "参照完整性",
+      "rule": "孤儿事实 = 0",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ06",
+      "name": "电影-人物桥表 person_id 外键有效",
+      "dimension": "参照完整性",
+      "rule": "孤儿行 = 0",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ07",
+      "name": "电影-人物桥表 movie_id 外键有效",
+      "dimension": "参照完整性",
+      "rule": "孤儿行 = 0",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ08",
+      "name": "电影-类型桥表 genre 外键有效",
+      "dimension": "参照完整性",
+      "rule": "孤儿行 = 0",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ09",
+      "name": "商品-电影桥表 product_id 外键有效",
+      "dimension": "参照完整性",
+      "rule": "孤儿行 = 0",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ09b",
+      "name": "商品-电影桥表 movie_id 外键有效",
+      "dimension": "参照完整性",
+      "rule": "孤儿行 = 0",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ10",
+      "name": "评分取值域 1–5",
+      "dimension": "有效性",
+      "rule": "1 <= score <= 5",
+      "expected": "1..5",
+      "actual": "1.0..5.0",
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ11",
+      "name": "评论年份范围 1997–2012",
+      "dimension": "有效性",
+      "rule": "1997 <= review_year <= 2012",
+      "expected": "1997..2012",
+      "actual": "1997..2012",
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ12",
+      "name": "评论日期键有效",
+      "dimension": "有效性",
+      "rule": "date_key 在 dim_date 覆盖范围内",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ13",
+      "name": "星期字段取值域",
+      "dimension": "有效性",
+      "rule": "weekday ∈ 0..6",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ14",
+      "name": "上映日期精度治理：仅年份，不虚构月日",
+      "dimension": "一致性",
+      "rule": "release_date 全为空，precision=year 仅用于有年份的作品",
+      "expected": "32294 NULL / 32294 year",
+      "actual": "release_date NULL=32294, precision=year=32294, release_year 非空=32294",
+      "passed": true,
+      "severity": "medium"
+    },
+    {
+      "id": "DQ15",
+      "name": "商品-电影映射均为 confirmed",
+      "dimension": "一致性",
+      "rule": "仅装载 mapping_status=confirmed",
+      "expected": 87278,
+      "actual": 87278,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ16",
+      "name": "人物维度姓名有效（缺失以 person_id 兜底）",
+      "dimension": "完整性",
+      "rule": "canonical_name 非空",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "medium"
+    },
+    {
+      "id": "DQ17",
+      "name": "同名人物仍保留独立 person_id",
+      "dimension": "唯一性/消歧",
+      "rule": "按 person_id 主键计数，不按姓名合并",
+      "expected": "report",
+      "actual": "2460 组同名",
+      "passed": true,
+      "severity": "medium"
+    },
+    {
+      "id": "DQ18",
+      "name": "待确认分类单独统计，不计入电影",
+      "dimension": "有效性",
+      "rule": "uncertain 不视为 movie",
+      "expected": "uncertain",
+      "actual": "130228 uncertain / 35257 explicit non-movie",
+      "passed": true,
+      "severity": "medium"
+    },
+    {
+      "id": "DQ19",
+      "name": "演员名单覆盖（来源为 IMDb principal cast）",
+      "dimension": "完整性",
+      "rule": "report",
+      "expected": "report",
+      "actual": "30465/32294 movies have cast",
+      "passed": true,
+      "severity": "medium"
+    },
+    {
+      "id": "DQ20",
+      "name": "电影标题覆盖",
+      "dimension": "完整性",
+      "rule": "所有电影有标题",
+      "expected": 32294,
+      "actual": 32294,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ21",
+      "name": "电影维度范围",
+      "dimension": "有效性",
+      "rule": "IMDb titleType = movie",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ22",
+      "name": "评论作品归属与证据一致",
+      "dimension": "一致性",
+      "rule": "电影商品且有同一已确认映射",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ23",
+      "name": "全量 ASIN 逐条有分类决策",
+      "dimension": "完整性",
+      "rule": "决策行与商品维度逐条一致",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ24",
+      "name": "有用票数检查",
+      "dimension": "有效性",
+      "rule": "0 <= 有用票 <= 总票数",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ25",
+      "name": "补充评价归属按 SNAP 记录逐条一致",
+      "dimension": "一致性",
+      "rule": "ASIN 与作品归属一致",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "DQ30",
+      "name": "日级上映日期和统计结果三端一致",
+      "dimension": "一致性",
+      "rule": "按 IMDb 作品核对日期证据，并验证月份、季度及七个星期选项",
+      "expected": 25677,
+      "actual": 25677,
+      "passed": true,
+      "severity": "high"
+    }
+  ]
+}

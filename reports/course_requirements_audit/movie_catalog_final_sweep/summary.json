@@ -1,0 +1,120 @@
+{
+  "input_pending": 142899,
+  "source_snap_review_rows": 2145289,
+  "amazon_asins_with_parent_link": 80559,
+  "amazon_asins_with_parent_title": 69455,
+  "candidate_bearing_asins": 72333,
+  "asins_screened_by_review_matcher": 71159,
+  "additional_catalogue_title_candidate_links": 155,
+  "later_edition_recheck_passes": [
+    {
+      "inspected": 2690,
+      "new_movie_asins": 287
+    },
+    {
+      "inspected": 2533,
+      "new_movie_asins": 17
+    },
+    {
+      "inspected": 2516,
+      "new_movie_asins": 0
+    },
+    {
+      "inspected": 2553,
+      "new_movie_asins": 221,
+      "check": "explicit_disc_and_structured_format_v2"
+    },
+    {
+      "inspected": 2332,
+      "new_movie_asins": 0,
+      "check": "explicit_disc_and_structured_format_v2"
+    },
+    {
+      "inspected": 2651,
+      "new_movie_asins": 338,
+      "check": "explicit_disc_and_structured_format_v3"
+    },
+    {
+      "inspected": 2379,
+      "new_movie_asins": 9,
+      "check": "explicit_disc_and_structured_format_v3"
+    },
+    {
+      "inspected": 2370,
+      "new_movie_asins": 0,
+      "check": "explicit_disc_and_structured_format_v3"
+    }
+  ],
+  "later_edition_recheck_confirmed": 872,
+  "rounds": [
+    {
+      "round": 1,
+      "input_asins": 142899,
+      "new_movie_asins": 4916
+    },
+    {
+      "round": 2,
+      "input_asins": 137983,
+      "new_movie_asins": 78
+    },
+    {
+      "round": 3,
+      "input_asins": 137905,
+      "new_movie_asins": 0
+    }
+  ],
+  "added": 4994,
+  "remaining_pending": 137905,
+  "new_movie_associated_snap_rows": 559013,
+  "distinct_movie_asins_after_this_sweep": 56850,
+  "distinct_films_after_this_sweep": 21339,
+  "rule_counts": {
+    "single_work_edition_and_independent_feature_reviews": 2803,
+    "single_work_edition_and_independent_verified_shared_reviews": 224,
+    "specific_feature_review_corroborates_single_work_edition": 902,
+    "explicit_single_film_retail_edition_despite_mixed_review_pool": 544,
+    "exact_catalogue_physical_edition_and_independent_imdb_credits": 72,
+    "catalogue_director_two_cast_and_feature_review": 90,
+    "spelling_variant_with_two_specific_reviews_and_verified_shared_pool": 24,
+    "single_film_catalogue_with_confirmed_disc_mentions_and_shared_pool": 50,
+    "multiple_independent_disc_reviews_with_content_verified_shared_pool": 68,
+    "explicit_disc_reviews_and_dominant_exact_feature_pool": 210,
+    "independent_purchase_version_reviews_with_verified_same_film_pool": 7
+  },
+  "remaining_reasons": {
+    "insufficient_independent_edition_or_subject_evidence": 60611,
+    "no_work_candidate_from_available_sources": 69754,
+    "review_indicates_multi_work_product": 4027,
+    "catalog_explicit_multi_work_or_non_film": 1240,
+    "ambiguous_video_or_unsupported_work_type": 623,
+    "conflicting_product_type": 72,
+    "supported_imdb_work_is_not_a_feature": 641,
+    "multiple_independently_supported_works": 389,
+    "conflicting_verified_review_pools": 380,
+    "film_identity_conflicts_with_product_type": 51,
+    "verified_shared_review_points_to_other_work": 53,
+    "competing_film_specific_comment_evidence": 64
+  },
+  "source_manifests": {
+    "reviews_Movies_and_TV_2023.jsonl.gz": {
+      "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Movies_and_TV.jsonl.gz",
+      "bytes": 2396672075,
+      "etag": "\"8eda504b-62bdb98a3af62\"",
+      "chunk_size": 16777216,
+      "last_modified": "Fri, 17 Jan 2025 00:00:18 GMT",
+      "sha256": "b63c192d3382f1cda7a5a99b2c21e2f79760a5b2b58c887d9455fa4a12d49824",
+      "gzip_crc_verified": true,
+      "acquired_at": "2026-12-14T07:58:47.336686+00:00"
+    },
+    "meta_Movies_and_TV_2023.jsonl.gz": {
+      "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_Movies_and_TV.jsonl.gz",
+      "bytes": 271381871,
+      "etag": "\"102cf56f-62bda619713b9\"",
+      "last_modified": "Thu, 16 Jan 2025 22:33:20 GMT",
+      "chunk_size": 16777216,
+      "sha256": "0afbb248ddb00c012c3e2c1e68505b7cd28b02a2c83fb4421ff0c71ad5a48b8d",
+      "acquired_at": "2026-12-14T05:17:49.2770685+00:00",
+      "integrity": "HTTP size/range/ETag and SHA256 verified; gzip CRC pending ingestion"
+    }
+  }
+}

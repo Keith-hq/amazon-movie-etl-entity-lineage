@@ -1,0 +1,112 @@
+{
+  "format": "parquet",
+  "compression": "snappy",
+  "partition_columns": {
+    "fact_review": {
+      "year": "int32"
+    }
+  },
+  "tables": {
+    "dim_movie": {
+      "movie_id": "string",
+      "title": "string",
+      "original_title": "string",
+      "release_year": "int32",
+      "release_date": "string",
+      "release_precision": "string",
+      "imdb_id": "string",
+      "quality_status": "string",
+      "title_type": "string"
+    },
+    "dim_person": {
+      "person_id": "string",
+      "canonical_name": "string",
+      "external_id": "string"
+    },
+    "dim_genre": {
+      "genre": "string"
+    },
+    "dim_product": {
+      "product_id": "string",
+      "classification": "string",
+      "classification_raw": "string",
+      "crawl_status": "string"
+    },
+    "dim_date": {
+      "date_key": "int32",
+      "date": "string",
+      "year": "int32",
+      "quarter": "int32",
+      "month": "int32",
+      "day": "int32",
+      "weekday": "int32",
+      "weekday_name": "string",
+      "is_weekend": "int32"
+    },
+    "bridge_movie_genre": {
+      "movie_id": "string",
+      "genre": "string"
+    },
+    "bridge_movie_person": {
+      "movie_id": "string",
+      "person_id": "string",
+      "role": "string",
+      "billing_order": "int32"
+    },
+    "bridge_product_movie": {
+      "product_id": "string",
+      "movie_id": "string",
+      "relation_type": "string",
+      "match_status": "string"
+    },
+    "catalog_decision": {
+      "product_id": "string",
+      "old_classification": "string",
+      "classification": "string",
+      "movie_id": "string",
+      "reason": "string",
+      "sources_json": "string",
+      "evidence_json": "string",
+      "rule_version": "string",
+      "subtype": "string"
+    },
+    "catalog_review_coverage": {
+      "product_id": "string",
+      "classification": "string",
+      "reason": "string",
+      "reviews": "int64",
+      "film_reviews": "int64"
+    },
+    "audit_review_attribution": {
+      "review_id": "string",
+      "snap_record_number": "int64",
+      "product_id": "string",
+      "movie_id": "string",
+      "reason": "string",
+      "anchor_asin": "string",
+      "anchor_snap_record_number": "int64",
+      "edition_check": "string"
+    },
+    "fact_review": {
+      "review_id": "string",
+      "product_id": "string",
+      "movie_id": "string",
+      "reviewer_id": "string",
+      "score": "double",
+      "review_date_key": "int32",
+      "helpful_votes": "int32",
+      "total_votes": "int32",
+      "review_year": "int32",
+      "review_quarter": "int32",
+      "review_month": "int32",
+      "weekday": "int32"
+    },
+    "movie_release_evidence": {
+      "movie_id": "string",
+      "imdb_id": "string",
+      "release_date": "string",
+      "date_basis": "string",
+      "sources_json": "string"
+    }
+  }
+}

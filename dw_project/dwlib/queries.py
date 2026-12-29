@@ -12,10 +12,107 @@ a confirmed movie (``movie_id IS NOT NULL`` / ``:Review`` nodes only).
 """
 from __future__ import annotations
 
+
+def _release_calendar_query(query_id, title, period, label, choices, default, sqlite_period, spark_period,
+                            graph_period, all_years=False):
+    """Count feature works with an exact recorded release date in the chosen period."""
+    year_label = '上映年份（0 表示全部年份）' if all_years else '上映年份'
+    relational = f"""
+        WITH totals AS (
+            SELECT COUNT(*) AS scope_movies, COUNT(release_date) AS dated_movies,
+                   COUNT(CASE WHEN {sqlite_period} = :{period} THEN 1 END) AS matches
+            FROM (
+                SELECT CASE WHEN release_precision = 'day' THEN release_date END AS release_date
+                FROM dim_movie WHERE :year = 0 OR release_year = :year
+            )
+        )
+        SELECT CASE WHEN dated_movies > 0 THEN matches END AS movies, dated_movies, scope_movies
+        FROM totals
+    """
+    spark = relational.replace(sqlite_period, spark_period).replace(':year', '{year}').replace(
+        f':{period}', '{' + period + '}',
+    )
+    return {
+        'id': query_id, 'title': title, 'category': '时间',
+        'description': '按 IMDb 作品去重。以电影资料来源登记的上映日期统计，同时显示可精确到日的作品覆盖率。',
+        'params': [
+            {'name': 'year', 'label': year_label, 'type': 'int', 'default': 0 if all_years else 2001,
+             'min': 0 if all_years else 1, 'max': 9999},
+            {'name': period, 'label': label, 'type': 'int', 'default': default,
+             'choices': [{'value': i, 'label': text} for i, text in enumerate(choices, 1)]},
+        ],
+        'sqlite': relational,
+        'spark': spark,
+        'cypher': f"""
+            MATCH (m:Movie)
+            WHERE $year = 0 OR m.release_year = $year
+            WITH CASE WHEN m.release_precision = 'day' AND m.release_date IS NOT NULL
+                 THEN date(m.release_date) END AS release_date
+            WITH count(*) AS scope_movies, count(release_date) AS dated_movies,
+                 count(CASE WHEN release_date.{graph_period} = ${period} THEN 1 END) AS matches
+            RETURN CASE WHEN dated_movies > 0 THEN matches END AS movies, dated_movies, scope_movies
+        """,
+    }
+
+
+def _cast_group_query(size: int) -> dict:
+    """Rank distinct co-star groups by reviews of shared films in one genre."""
+    actors = 'abc'[:size]
+    ids = ', '.join(f'{actor}.person_id AS actor_{actor}_id' for actor in actors)
+    ids_in_order = ', '.join(f'actor_{actor}_id' for actor in actors)
+    names = ', '.join(f'p{actor}.canonical_name AS actor_{actor}' for actor in actors)
+    cast_joins = ' '.join(
+        f"JOIN bridge_movie_person {actor} ON {actor}.movie_id = f.movie_id AND {actor}.role = 'cast'"
+        for actor in actors
+    )
+    person_joins = ' '.join(
+        f'JOIN dim_person p{actor} ON p{actor}.person_id = ranked.actor_{actor}_id'
+        for actor in actors
+    )
+    ordered = ' AND '.join(f'{left}.person_id < {right}.person_id' for left, right in zip(actors, actors[1:]))
+    order_by = f'ORDER BY reviews DESC, movies DESC, {ids_in_order}'
+    relational = f"""
+        WITH film_reviews AS (
+            SELECT g.movie_id, COUNT(r.movie_id) AS reviews
+            FROM bridge_movie_genre g
+            JOIN fact_review r ON r.movie_id = g.movie_id
+            WHERE g.genre = :genre
+            GROUP BY g.movie_id
+        ), ranked AS (
+            SELECT {ids}, COUNT(*) AS movies, SUM(f.reviews) AS reviews
+            FROM film_reviews f {cast_joins}
+            WHERE {ordered}
+            GROUP BY {', '.join(f'{actor}.person_id' for actor in actors)}
+            {order_by} LIMIT 10
+        )
+        SELECT {ids_in_order}, {names}, movies, reviews
+        FROM ranked {person_joins} {order_by}
+    """
+    graph_cast = ', '.join(f'({actor}:Person)-[:ACTED_IN]->(m)' for actor in actors)
+    graph_names = ', '.join(f'{actor}.name AS actor_{actor}' for actor in actors)
+    group = '两人' if size == 2 else '三人'
+    return {
+        'id': 'Q23' if size == 2 else 'Q24',
+        'title': f'某类型电影最受关注的{group}演员组合',
+        'category': '组合查询',
+        'description': f'找出共同出演指定类型电影的{group}组合。按这些共同作品的确认关联评论总数排名，最多显示 10 组。无关联评论的作品不参与。并列时按共同作品数和演员编号排列。',
+        'params': [{'name': 'genre', 'label': '电影类型', 'type': 'str', 'default': 'Action'}],
+        'sqlite': relational,
+        'spark': relational.replace(':genre', '{genre}'),
+        'cypher': (
+            'MATCH (:Genre {name: $genre})<-[:HAS_GENRE]-(m:Movie)-[:HAS_REVIEW]->(r:Review) '
+            'WITH m, count(r) AS film_reviews '
+            f'MATCH {graph_cast} WHERE {ordered} '
+            f'WITH {", ".join(actors)}, count(m) AS movies, sum(film_reviews) AS reviews '
+            f'RETURN {ids}, {graph_names}, movies, reviews {order_by} LIMIT 10'
+        ),
+    }
+
+
 QUERIES = [
     {
         'id': 'Q01', 'title': '某年上映电影数量', 'category': '时间',
-        'description': '统计 release_year 等于给定年份的电影作品数（上映年份精度为年）。',
+        'description': '按已知上映年份统计电影作品数，包含仅有年份资料的作品。',
         'params': [{'name': 'year', 'label': '年份', 'type': 'int', 'default': 2008}],
         'sqlite': 'SELECT COUNT(*) AS movies FROM dim_movie WHERE release_year = :year',
         'spark': 'SELECT COUNT(*) AS movies FROM dim_movie WHERE release_year = {year}',
@@ -187,12 +284,13 @@ QUERIES = [
     },
     {
         'id': 'Q13', 'title': '某年各季度电影评论数', 'category': '时间',
-        'description': '按评论时间的季度统计（上映日期只有年份精度，故季度/月度统计使用评论时间，见治理说明）。',
+        'description': '按评论发表时间的季度统计正片评论数。按上映季度统计作品数请使用 Q27。',
         'params': [{'name': 'year', 'label': '年份', 'type': 'int', 'default': 2008}],
         'sqlite': ("SELECT review_quarter AS quarter, COUNT(*) AS reviews FROM fact_review "
                    "WHERE movie_id IS NOT NULL AND review_year = :year GROUP BY review_quarter ORDER BY quarter"),
         'spark': ("SELECT review_quarter AS quarter, COUNT(*) AS reviews FROM fact_review "
-                  "WHERE movie_id IS NOT NULL AND review_year = {year} GROUP BY review_quarter ORDER BY quarter"),
+                  "WHERE movie_id IS NOT NULL AND fact_review.year = {year} AND review_year = {year} "
+                  "GROUP BY review_quarter ORDER BY quarter"),
         'cypher': ("MATCH (r:Review) WHERE r.review_year = $year "
                    "RETURN r.review_quarter AS quarter, count(*) AS reviews ORDER BY quarter"),
     },
@@ -204,7 +302,7 @@ QUERIES = [
         'sqlite': ("SELECT COUNT(*) AS reviews FROM fact_review WHERE movie_id IS NOT NULL "
                    "AND review_year = :year AND review_month = :month"),
         'spark': ("SELECT COUNT(*) AS reviews FROM fact_review WHERE movie_id IS NOT NULL "
-                  "AND review_year = {year} AND review_month = {month}"),
+                  "AND fact_review.year = {year} AND review_year = {year} AND review_month = {month}"),
         'cypher': ("MATCH (r:Review) WHERE r.review_year = $year AND r.review_month = $month RETURN count(r) AS reviews"),
     },
     {
@@ -302,6 +400,49 @@ QUERIES = [
         'spark': 'SELECT release_year AS year, COUNT(*) AS movies FROM dim_movie GROUP BY release_year ORDER BY year',
         'cypher': 'MATCH (m:Movie) RETURN m.release_year AS year, count(m) AS movies ORDER BY year',
     },
+    _cast_group_query(2),
+    _cast_group_query(3),
+    {
+        'id': 'Q25', 'title': '某演员首位署名电影数量', 'category': '演员',
+        'description': '统计该演员在已有演员名单中排在首位或并列首位的电影数。首位署名是主演近似口径，依赖 IMDb 名单覆盖和排序。',
+        'params': [{'name': 'name', 'label': '演员姓名', 'type': 'str', 'default': 'Amitabh Bachchan'}],
+        'sqlite': (
+            "SELECT COUNT(DISTINCT c.movie_id) AS movies FROM bridge_movie_person c "
+            "JOIN dim_person p ON p.person_id = c.person_id "
+            "WHERE p.canonical_name = :name AND c.role = 'cast' AND c.billing_order IS NOT NULL "
+            "AND NOT EXISTS (SELECT 1 FROM bridge_movie_person earlier "
+            "WHERE earlier.movie_id = c.movie_id AND earlier.role = 'cast' AND earlier.billing_order < c.billing_order)"
+        ),
+        'spark': (
+            "WITH first_credit AS (SELECT movie_id, MIN(billing_order) AS slot "
+            "FROM bridge_movie_person WHERE role = 'cast' GROUP BY movie_id) "
+            "SELECT COUNT(DISTINCT c.movie_id) AS movies FROM bridge_movie_person c "
+            "JOIN first_credit lead ON lead.movie_id = c.movie_id AND lead.slot = c.billing_order "
+            "JOIN dim_person p ON p.person_id = c.person_id WHERE c.role = 'cast' AND p.canonical_name = {name}"
+        ),
+        'cypher': (
+            "MATCH (p:Person {name: $name})-[c:ACTED_IN]->(m:Movie) WHERE c.billing_order IS NOT NULL "
+            "AND NOT EXISTS { MATCH ()-[earlier:ACTED_IN]->(m) WHERE earlier.billing_order < c.billing_order } "
+            "RETURN count(DISTINCT m) AS movies"
+        ),
+    },
+    _release_calendar_query(
+        'Q26', '某年某月上映的电影数', 'month', '上映月份',
+        [f'{month} 月' for month in range(1, 13)], 11,
+        "CAST(strftime('%m', release_date) AS INTEGER)", 'month(to_date(release_date))', 'month',
+    ),
+    _release_calendar_query(
+        'Q27', '某年某季度上映的电影数', 'quarter', '上映季度',
+        [f'第 {quarter} 季度' for quarter in range(1, 5)], 4,
+        "((CAST(strftime('%m', release_date) AS INTEGER) - 1) / 3 + 1)",
+        'quarter(to_date(release_date))', 'quarter',
+    ),
+    _release_calendar_query(
+        'Q28', '按星期几统计上映电影数', 'weekday', '上映星期',
+        ['星期' + day for day in '一二三四五六日'], 2,
+        "((CAST(strftime('%w', release_date) AS INTEGER) + 6) % 7 + 1)",
+        '(pmod(dayofweek(to_date(release_date)) + 5, 7) + 1)', 'dayOfWeek', all_years=True,
+    ),
 ]
 
 BY_ID = {q['id']: q for q in QUERIES}
@@ -341,6 +482,11 @@ def normalise_params(query: dict, provided: dict | None) -> dict:
             out[p['name']] = float(raw)
         else:
             out[p['name']] = str(raw)
+        value = out[p['name']]
+        if 'choices' in p and value not in {option['value'] for option in p['choices']}:
+            raise ValueError(f'{p["label"]}超出可选范围')
+        if ('min' in p and value < p['min']) or ('max' in p and value > p['max']):
+            raise ValueError(f'{p["label"]}超出有效范围')
     if 'keyword' in out:
         out['pattern'] = '%' + out['keyword'] + '%'
     return out

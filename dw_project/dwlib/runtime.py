@@ -2,29 +2,45 @@
 from __future__ import annotations
 
 import os
+import json
 import sqlite3
 import sys
+import tempfile
 import time
 from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REL_DB = str(ROOT / 'data' / 'relational_v2' / 'dw_relational.sqlite')
-PARQUET = os.environ.get('DW_PARQUET', r'D:\datasets\dw_parquet_v2\warehouse')
-NEO4J_URI = os.environ.get('DW_NEO4J_URI', 'bolt://127.0.0.1:7687')
+RELEASE_FILE = ROOT / 'data' / 'active_release.json'
+RELEASE = json.loads(RELEASE_FILE.read_text(encoding='utf-8-sig')) if RELEASE_FILE.is_file() else {}
+REL_DB = os.environ.get('DW_REL_DB', str(ROOT / RELEASE.get('relational', 'data/relational_v2/dw_relational.sqlite')))
+PARQUET = os.environ.get('DW_PARQUET', str(ROOT / RELEASE.get('parquet', r'D:\datasets\dw_parquet_v2\warehouse')))
+NEO4J_URI = os.environ.get('DW_NEO4J_URI', RELEASE.get('neo4j_uri', 'bolt://127.0.0.1:7687'))
+ODS_DB = Path(os.environ.get('DW_ODS_DB', r'D:\datasets\amazon-movie-etl-entity-lineage\warehouse.sqlite'))
+GOVERNANCE = ROOT / RELEASE.get('governance', 'data/governance')
+BENCHMARKS = ROOT / RELEASE.get('benchmarks', 'data/benchmarks')
+GRAPH_REPORT = ROOT / RELEASE.get('graph_report', 'data/graph_v2/load_report.json')
+SPARK_TEMP_ROOT = ROOT / '.venv'
+SPARK_TEMP = os.environ.get('DW_SPARK_TEMP', str(
+    (SPARK_TEMP_ROOT if SPARK_TEMP_ROOT.is_dir() else Path(tempfile.gettempdir())) / '.spark-tmp'
+))
+WINDOWS_SPARK_HOME = Path(r'D:\datasets\dw_venv\Lib\site-packages\pyspark')
 SPARK_ENV = {
-    'TEMP': r'D:\datasets\dw_tmp', 'TMP': r'D:\datasets\dw_tmp',
+    'TEMP': SPARK_TEMP, 'TMP': SPARK_TEMP,
     'JAVA_HOME': r'D:\tools\amazon-etl\java\temurin-11.0.32.1\jdk-11.0.32.1+1-jre',
     'HADOOP_HOME': r'D:\datasets\dw_hadoop',
 }
 TABLE_VIEWS = ['dim_movie', 'dim_person', 'dim_genre', 'dim_product', 'dim_date', 'bridge_movie_genre',
                'bridge_movie_person', 'bridge_product_movie', 'fact_review']
+AUDIT_VIEWS = ['catalog_decision', 'catalog_review_coverage', 'audit_review_attribution', 'movie_release_evidence']
 
 
 def prepare_env():
     for k, v in SPARK_ENV.items():
         os.environ[k] = v
     os.makedirs(SPARK_ENV['TEMP'], exist_ok=True)
+    if os.name == 'nt' and WINDOWS_SPARK_HOME.is_dir():
+        os.environ.setdefault('SPARK_HOME', str(WINDOWS_SPARK_HOME))
     os.environ['PATH'] = os.pathsep.join([
         os.path.join(SPARK_ENV['JAVA_HOME'], 'bin'),
         os.path.join(SPARK_ENV['HADOOP_HOME'], 'bin'),
@@ -35,7 +51,7 @@ def prepare_env():
 
 
 def sqlite_connect():
-    con = sqlite3.connect(REL_DB, check_same_thread=False)
+    con = sqlite3.connect(Path(REL_DB).resolve().as_uri() + '?mode=ro', uri=True, check_same_thread=False)
     con.execute('PRAGMA temp_store=MEMORY')
     con.execute('PRAGMA cache_size=-200000')
     con.execute('PRAGMA mmap_size=1073741824')
@@ -57,6 +73,10 @@ def create_spark():
     spark.sparkContext.setLogLevel('ERROR')
     for table in TABLE_VIEWS:
         spark.read.parquet(os.path.join(PARQUET, table)).createOrReplaceTempView(table)
+    for table in AUDIT_VIEWS:
+        location = Path(PARQUET) / table
+        if location.is_dir():
+            spark.read.parquet(str(location)).createOrReplaceTempView(table)
     return spark
 
 

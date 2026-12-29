@@ -1,0 +1,45 @@
+{
+  "snapshot": "course-v4-audited",
+  "base": "D:\\数据存储与管理\\dw_project\\data\\course_v3\\verified\\dw_relational.sqlite",
+  "all_products": 253059,
+  "all_reviews": 7911684,
+  "feature_works": 32294,
+  "baseline_film_reviews": 1514882,
+  "added_verified_film_reviews": 463629,
+  "feature_review_facts": 1978511,
+  "added_imdb_works": 18010,
+  "classification": {
+    "collection": {
+      "products": 2491,
+      "reviews": 65426,
+      "film_reviews": 0
+    },
+    "concert_other": {
+      "products": 3079,
+      "reviews": 35833,
+      "film_reviews": 0
+    },
+    "movie": {
+      "products": 87574,
+      "reviews": 5657421,
+      "film_reviews": 1978511
+    },
+    "non_movie": {
+      "products": 17616,
+      "reviews": 334660,
+      "film_reviews": 0
+    },
+    "series": {
+      "products": 12071,
+      "reviews": 394687,
+      "film_reviews": 0
+    },
+    "uncertain": {
+      "products": 130228,
+      "reviews": 1423657,
+      "film_reviews": 0
+    }
+  },
+  "decision_inventory": "residual_product_classification",
+  "review_evidence": "film_review_attribution/review_attribution.sqlite"
+}

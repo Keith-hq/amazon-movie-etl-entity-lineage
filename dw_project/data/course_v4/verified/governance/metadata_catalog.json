@@ -1,0 +1,86 @@
+[
+  {
+    "table": "dim_movie",
+    "layer": "DWD",
+    "grain": "one row per movie work (imdb:tt…)",
+    "rows": 32294,
+    "description": "电影作品维表：标题、原片名、上映年份、IMDb ID、title_type（来自同学 IMDb 锚定实体）"
+  },
+  {
+    "table": "dim_person",
+    "layer": "DWD",
+    "grain": "one row per person (imdb:nm…)",
+    "rows": 159094,
+    "description": "人物维表：姓名、IMDb 人物 ID"
+  },
+  {
+    "table": "dim_genre",
+    "layer": "DWD",
+    "grain": "one row per genre",
+    "rows": 25,
+    "description": "类型维表（28 类）"
+  },
+  {
+    "table": "dim_product",
+    "layer": "DWD",
+    "grain": "one row per ASIN product",
+    "rows": 253059,
+    "description": "商品维表：classification（统一词表）+ classification_raw（同学原词表）+ 采集状态"
+  },
+  {
+    "table": "dim_date",
+    "layer": "DWD",
+    "grain": "one row per calendar day",
+    "rows": 6209,
+    "description": "日期维表 1997-01-01..2013-12-31"
+  },
+  {
+    "table": "bridge_movie_genre",
+    "layer": "DWD",
+    "grain": "movie x genre",
+    "rows": 72193,
+    "description": "电影-类型桥表"
+  },
+  {
+    "table": "bridge_movie_person",
+    "layer": "DWD",
+    "grain": "movie x person x role",
+    "rows": 332639,
+    "description": "电影-人物桥表（cast=actor, director, other）"
+  },
+  {
+    "table": "bridge_product_movie",
+    "layer": "DWD",
+    "grain": "product x movie",
+    "rows": 87278,
+    "description": "已确认的商品与作品映射"
+  },
+  {
+    "table": "fact_review",
+    "layer": "DWS",
+    "grain": "one row per review",
+    "rows": 7911684,
+    "description": "原始评论与已核实的正片作品归属"
+  },
+  {
+    "table": "catalog_decision",
+    "layer": "DWD",
+    "grain": "one row per ASIN",
+    "rows": 253059,
+    "description": "商品分类、细类、来源定位及判定依据"
+  },
+  {
+    "table": "catalog_review_coverage",
+    "layer": "DWD",
+    "grain": "one row per ASIN",
+    "rows": 253059,
+    "description": "每个商品的原始评论与正片归属行数"
+  },
+  {
+    "table": "audit_review_attribution",
+    "layer": "DWD",
+    "grain": "one row per newly attributed review",
+    "rows": 463629,
+    "description": "已核实评论的 SNAP 记录号与作品归属"
+  }
+]

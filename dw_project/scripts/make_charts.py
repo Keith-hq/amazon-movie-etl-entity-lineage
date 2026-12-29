@@ -18,7 +18,7 @@ fig, ax = plt.subplots(figsize=(16, 6))
 for i, (b, c) in enumerate([('sqlite', '#2563eb'), ('spark', '#ea580c'), ('neo4j', '#059669')]):
     ax.bar(x + (i - 1) * w, [max(e['backends'][b]['median_ms'], 0.01) for e in rows], width=w, color=c, label={'sqlite': 'SQLite 星型模型', 'spark': 'Spark + Parquet', 'neo4j': 'Neo4j 图数据库'}[b])
 ax.set_yscale('log'); ax.set_ylabel('中位执行时间 (ms, 对数刻度)'); ax.set_xticks(x); ax.set_xticklabels(ids, rotation=0, fontsize=9)
-ax.set_title('22 条查询在三种存储模型上的中位执行时间（预热 1 次 + 计时 3 次）'); ax.grid(axis='y', alpha=.3); ax.legend(loc='upper right')
+ax.set_title(f'{len(rows)} 条查询在三种存储模型上的中位执行时间（预热 {res["warmups"]} 次 + 计时 {res["repeats"]} 次）'); ax.grid(axis='y', alpha=.3); ax.legend(loc='upper right')
 fig.tight_layout(); fig.savefig(figdir / 'benchmark_all_queries.png', dpi=130); plt.close(fig)
 
 cats = {}

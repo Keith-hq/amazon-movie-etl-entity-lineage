@@ -1,0 +1,191 @@
+{
+  "generated_at": "2026-12-29T01:14:54",
+  "repeats": 5,
+  "warmups_per_variant": 1,
+  "same_data": "One active warehouse snapshot; identical answer required for each before/after pair",
+  "results": {
+    "sqlite": {
+      "answer": 612,
+      "runs_ms": {
+        "before": [
+          1.1368,
+          1.0731,
+          1.0448,
+          1.0047,
+          0.9866
+        ],
+        "after": [
+          0.1146,
+          0.0833,
+          0.0997,
+          0.1085,
+          0.0932
+        ]
+      },
+      "medians_ms": {
+        "before": 1.0448,
+        "after": 0.0997
+      },
+      "plans": {
+        "before": [
+          "SCAN dim_movie"
+        ],
+        "after": [
+          "SEARCH dim_movie USING COVERING INDEX idx_dim_movie_year (release_year=?)"
+        ]
+      }
+    },
+    "spark": {
+      "answer": 124140,
+      "runs_ms": {
+        "before": [
+          684.0378,
+          709.3296,
+          694.3029,
+          518.0487,
+          475.8344
+        ],
+        "after": [
+          369.418,
+          344.2732,
+          431.2349,
+          673.6807,
+          340.7376
+        ]
+      },
+      "medians_ms": {
+        "before": 684.0378,
+        "after": 369.418
+      },
+      "plans": {
+        "before": "AdaptiveSparkPlan isFinalPlan=false\n+- HashAggregate(keys=[], functions=[sum(CASE WHEN ((review_year#80 = 2008) AND isnotnull(movie_id#74)) THEN 1 ELSE 0 END)], output=[sum(CASE WHEN ((review_year = 2008) AND (movie_id IS NOT NULL)) THEN 1 ELSE 0 END)#171L])\n   +- Exchange SinglePartition, ENSURE_REQUIREMENTS, [plan_id=616]\n      +- HashAggregate(keys=[], functions=[partial_sum(CASE WHEN ((review_year#80 = 2008) AND isnotnull(movie_id#74)) THEN 1 ELSE 0 END)], output=[sum#174L])\n         +- Project [movie_id#74, review_year#80]\n            +- FileScan parquet [movie_id#74,review_year#80,year#84] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/datasets/dw_parquet_course_v3/warehouse/fact_review], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<movie_id:string,review_year:int>\n",
+        "after": "AdaptiveSparkPlan isFinalPlan=false\n+- HashAggregate(keys=[], functions=[count(1)], output=[count(1)#176L])\n   +- Exchange SinglePartition, ENSURE_REQUIREMENTS, [plan_id=633]\n      +- HashAggregate(keys=[], functions=[partial_count(1)], output=[count#179L])\n         +- Project\n            +- Filter ((isnotnull(review_year#80) AND (review_year#80 = 2008)) AND isnotnull(movie_id#74))\n               +- FileScan parquet [movie_id#74,review_year#80,year#84] Batched: true, DataFilters: [isnotnull(review_year#80), (review_year#80 = 2008), isnotnull(movie_id#74)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/D:/datasets/dw_parquet_course_v3/warehouse/fact_review], PartitionFilters: [isnotnull(year#84), (year#84 = 2008)], PushedFilters: [IsNotNull(review_year), EqualTo(review_year,2008), IsNotNull(movie_id)], ReadSchema: struct<movie_id:string,review_year:int>\n"
+      }
+    },
+    "neo4j": {
+      "answer": "Harry Potter and the Prisoner of Azkaban",
+      "runs_ms": {
+        "before": [
+          14.8475,
+          14.7494,
+          15.7742,
+          17.349,
+          16.7172
+        ],
+        "after": [
+          5.7888,
+          5.1043,
+          5.9668,
+          6.253,
+          5.6679
+        ]
+      },
+      "medians_ms": {
+        "before": 15.7742,
+        "after": 5.7888
+      },
+      "plans": {
+        "before": {
+          "args": {
+            "planner-impl": "IDP",
+            "Details": "title",
+            "planner-version": "4.4",
+            "runtime-version": "4.4",
+            "runtime": "INTERPRETED",
+            "runtime-impl": "INTERPRETED",
+            "version": "CYPHER 4.4",
+            "EstimatedRows": 10713.0,
+            "planner": "COST"
+          },
+          "operatorType": "ProduceResults@neo4j",
+          "children": [
+            {
+              "args": {
+                "EstimatedRows": 10713.0,
+                "Details": "m.title AS title"
+              },
+              "operatorType": "Projection@neo4j",
+              "children": [
+                {
+                  "args": {
+                    "EstimatedRows": 10713.0,
+                    "Details": "coalesce(m.movie_id, \"\") = $id"
+                  },
+                  "operatorType": "Filter@neo4j",
+                  "children": [
+                    {
+                      "args": {
+                        "EstimatedRows": 14284.0,
+                        "Details": "m:Movie"
+                      },
+                      "operatorType": "NodeByLabelScan@neo4j",
+                      "children": [],
+                      "identifiers": [
+                        "m"
+                      ]
+                    }
+                  ],
+                  "identifiers": [
+                    "m"
+                  ]
+                }
+              ],
+              "identifiers": [
+                "m",
+                "title"
+              ]
+            }
+          ],
+          "identifiers": [
+            "m",
+            "title"
+          ]
+        },
+        "after": {
+          "args": {
+            "planner-impl": "IDP",
+            "Details": "title",
+            "planner-version": "4.4",
+            "runtime-version": "4.4",
+            "runtime": "INTERPRETED",
+            "runtime-impl": "INTERPRETED",
+            "version": "CYPHER 4.4",
+            "EstimatedRows": 1.0,
+            "planner": "COST"
+          },
+          "operatorType": "ProduceResults@neo4j",
+          "children": [
+            {
+              "args": {
+                "EstimatedRows": 1.0,
+                "Details": "m.title AS title"
+              },
+              "operatorType": "Projection@neo4j",
+              "children": [
+                {
+                  "args": {
+                    "EstimatedRows": 1.0,
+                    "Details": "UNIQUE m:Movie(movie_id) WHERE movie_id = $id"
+                  },
+                  "operatorType": "NodeUniqueIndexSeek@neo4j",
+                  "children": [],
+                  "identifiers": [
+                    "m"
+                  ]
+                }
+              ],
+              "identifiers": [
+                "m",
+                "title"
+              ]
+            }
+          ],
+          "identifiers": [
+            "m",
+            "title"
+          ]
+        }
+      }
+    }
+  }
+}

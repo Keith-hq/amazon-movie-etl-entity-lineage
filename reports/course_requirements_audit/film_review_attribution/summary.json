@@ -1,0 +1,47 @@
+{
+  "version": "film-review-attribution-1",
+  "previous_identified_movie_asins": 48677,
+  "additional_movie_asins": 3179,
+  "total_movie_asins": 51856,
+  "distinct_films": 20406,
+  "source_review_rows": 3549760,
+  "new_edition_rows_in_shared_review_scan": 228513,
+  "review_decisions": {
+    "pending": 3082913,
+    "feature_confirmed": 463629,
+    "non_feature_context": 3218
+  },
+  "reason_counts": {
+    "pending:same_work_shared_text_without_feature_proof": 2934553,
+    "pending:no_film_specific_text": 40954,
+    "pending:insufficient_work_specific_text": 81430,
+    "feature_confirmed:direct_feature_text_and_verified_shared_review": 445147,
+    "pending:bundle_or_series_context": 6504,
+    "pending:shared_text_has_conflicting_work_mappings": 17644,
+    "feature_confirmed:focal_title_and_credited_person_or_character": 11873,
+    "non_feature_context:explicit_extras_or_unwatched": 3218,
+    "feature_confirmed:title_and_multiple_work_specific_details": 6358,
+    "pending:title_in_comparison": 1627,
+    "pending:before_release_or_missing_date": 188,
+    "feature_confirmed:same_text_as_content_verified_film_review": 251,
+    "pending:other_imdb_link_requires_review": 13
+  },
+  "edition_checks": {
+    "pending:review_has_no_explicit_format": 2921248,
+    "pending:catalog_format_missing": 109899,
+    "pending:compatible_format": 15392,
+    "feature_confirmed:review_has_no_explicit_format": 442511,
+    "feature_confirmed:compatible_format": 1882,
+    "pending:review_names_multiple_formats": 698,
+    "feature_confirmed:catalog_format_missing": 14287,
+    "non_feature_context:review_has_no_explicit_format": 2985,
+    "pending:format_conflict": 35676,
+    "feature_confirmed:format_conflict": 4885,
+    "non_feature_context:catalog_format_missing": 153,
+    "feature_confirmed:review_names_multiple_formats": 64,
+    "non_feature_context:compatible_format": 19,
+    "non_feature_context:format_conflict": 61
+  },
+  "verified_fingerprint_groups_among_long_reviews": 93594,
+  "asins_with_catalog_format_evidence": 17561
+}

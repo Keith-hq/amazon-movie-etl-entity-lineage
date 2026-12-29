@@ -1,6 +1,14 @@
 # Amazon 电影数据仓库大项目（v2：同学补充数据升级版）
 
-本目录是期末大作业「数据仓库大项目」的完整实现。**v2 在 v1 基础上并入同学数据包的 IMDb 锚定实体模型与全量目录元数据**（见 `data/supplement/classmate_20261226/README.md`），用新数据重建了关系型星型模型、Parquet 文件仓库与 Neo4j 属性图，重跑 22 条统一查询、三端基准、数据治理与 Web 界面。
+## 课程复核发布 v3
+
+当前工作台通过 `data/active_release.json` 读取已核对的 v3 快照。电影维度仅收录 IMDb 的 `movie` 类型，电视电影、剧集、视频类和冲突映射从电影统计范围移出。电影评论 **1,514,882** 条，电影作品 **14,284** 部，待确认 **206,156** 个商品。仓库仍保留 SNAP 的 **7,911,684** 条原始评论。三端的 25 条默认业务查询和四项新增治理检查均通过。
+
+大文件输入和构建、Pentaho 运行证据及复现命令见 [课程验收复现步骤](../reports/course_requirements_audit/replay.md)。当前基准、分类报告、按评论量排序的待确认 ASIN 和哈利波特溯源见 `data/course_v3/verified/`。以下各节保留 v2 作为历史基线。
+
+---
+
+本目录是期末大作业「数据仓库大项目」的实现。**v2 在 v1 基础上并入同学数据包的 IMDb 锚定实体模型与全量目录元数据**（见 `data/supplement/classmate_20261226/README.md`），以同一份数据构建关系型星型模型、Parquet 文件仓库与 Neo4j 属性图，提供 25 条统一查询、三端基准、数据治理与 Web 界面。
 
 ## 1. 数据来源（v2）
 
@@ -48,16 +56,16 @@
 - 节点：Movie 18,619、Person 103,729、Genre 28、Product 253,059、Review **456,129**。
 - 关系：HAS_REVIEW 456,129、DIRECTED 24,739、ACTED_IN 163,647、HAS_GENRE 40,076、EDITION_OF 19,038。
 
-## 3. 统一查询目录（22 条，`dwlib/queries.py`）
+## 3. 统一查询目录（25 条，`dwlib/queries.py`）
 
-三方言（SQLite / Spark SQL / Cypher）实现，v2 对涉及人物/作品身份的查询增加 `person_id`、`movie_id` 列（避免同名人物/同名电影被合并），排序加入 ID 作为稳定次序。22/22 条查询三后端结果一致（排序后逐行比较，数值容差 0.001）。
+三方言（SQLite / Spark SQL / Cypher）实现，v2 对涉及人物/作品身份的查询增加 `person_id`、`movie_id` 列（避免同名人物/同名电影被合并），排序加入 ID 作为稳定次序。25/25 条查询三后端结果一致（排序后逐行比较，数值容差 0.001）。
 
 | 类别 | 查询 |
 |---|---|
 | 时间 | Q01 某年上映电影数（2008→869）；Q12 各年电影评论数；Q13 某年各季度；Q14 某年某月；Q15 某星期几；Q22 各上映年份电影数 |
 | 名称 | Q02 片名关键字 → 电影及版本数（Harry Potter→5 部） |
-| 导演/演员 | Q03 某导演执导数（Sam Newfield→24）；Q04 某演员参演数（Amitabh Bachchan→30）；Q06 执导最多导演 Top10（Joseph Kane 30）；Q07 参演最多演员 Top10（Eric Roberts 49、Christopher Lee 47） |
-| 合作关系 | Q08 导演-演员合作 Top10（Joseph Kane–Roy Rogers 15）；Q09 演员-演员合作 Top10（Roy Rogers–Trigger 21） |
+| 导演与演员 | Q03 导演执导数、Q04 演员参演数、Q06 导演执导排行、Q07 演员参演排行、Q25 演员首位署名作品数（作为主演的近似口径） |
+| 合作关系 | Q08 导演与演员合作排行、Q09 演员合作排行、Q23 与 Q24 指定类型下按共同作品评论量排序的两人和三人演员组合 |
 | 类型 | Q05 某类型电影数（Action→2,819）；Q18 各类型排行（Drama 9,315、Comedy 5,228） |
 | 用户评价 | Q10 平均分≥3 且评论数≥5 Top10（Looking for Ms. Locklear 5.0/32）；Q11 评论最多 Top10（Planet of the Apes 1,888/4.394）；Q16 正面评价最多 Top10（Planet of the Apes 1,612）；Q21 评分分布（1 星 43,531 …） |
 | 组合 | Q17 类型+年份区间（Drama 2000–2010：3,390 部 / 108,128 评论 / 3.895） |
@@ -69,24 +77,24 @@
 
 | 指标 | SQLite | Spark + Parquet | Neo4j |
 |---|---:|---:|---:|
-| v2 中位耗时之和 (ms) | 47,981.4 | 21,778.8 | **12,785.8** |
-| v2 中位数的中位数 (ms) | 323.2 | 544.0 | **183.2** |
-| v2 最快查询数（22 条） | **13** | 2 | 7 |
+| v2 中位耗时之和 (ms) | **20,935.9** | 23,253.0 | 25,396.4 |
+| v2 中位数的中位数 (ms) | 295.88 | 565.00 | **211.48** |
+| v2 最快查询数（25 条） | **18** | 2 | 5 |
 | v1 对照：中位耗时之和 (ms) | 21,489.2 | 14,964.2 | 3,052.8 |
 | v1 对照：最快查询数 | 14 | 0 | 8 |
 
-- 数据量变大（电影 2.1 倍、人物 8.2 倍、电影评论 1.8 倍）后，Neo4j 在跨评论聚合（Q12–Q16、Q21）上仍最快；SQLite 在点查/小聚合上最快（0.07–82 ms，13 条最快），但 7.9M 行全表聚合 Q12 达 25.2 s；Spark 单机 `local[4]` 在本轮拿到 2 条最快（Q12 359 ms、Q14 173 ms），其余受 JVM/调度固定开销影响。
+- 本轮 SQLite 在多项点查和维度聚合中最快。Spark 在按月统计评论与正面评价排行（Q14、Q16）中最快，Neo4j 在按年统计评论（Q12）中最快。v1 和 v2 的数据与题目集合不同。受控优化对照见 `data/benchmarks/optimization_ablation.json`，记录同一 v2 快照下的覆盖索引、分区裁剪和唯一键定位实测。
 - 图表：`reports/figures/benchmark_all_queries.png`、`benchmark_category_avg.png`（由 `scripts/make_charts.py` 重绘）。
 
 ## 5. 数据治理（`data/governance/`，v2）
 
-- `quality_report.json`：**24 条规则全部通过**（评论/用户官方对账、主键唯一、外键 0 孤儿、评分/年份/星期取值域、上映日期精度、confirmed 映射、姓名兜底、同名人物独立 ID、待确认分类单列、标题覆盖 18,619/18,619 等）。
+- `quality_report.json`：24 项记录，包括 21 项可执行规则和 3 项覆盖与映射观察。
 - `metadata_catalog.json`：9 张 DW 表（层/粒度/行数/说明）。
-- `lineage.json`：21 节点、36 条边（SNAP/同学导出/字段导出/Kaggle/UCSD-all → DW → Parquet/Neo4j → 查询目录 → Web）。
+- `lineage.json`：19 个节点、34 条边，从 SNAP 和补充证据经数据仓库与查询目录连到 Web。
 - **溯源答案**（`provenance.json`）：
   - 非电影数据：显式非电影商品 **6,239** 个（series 3,145 + non_movie 2,035 + collection 992 + concert_other 67），对应评论 **149,267** 条；uncertain 228,284 个商品保留待确认。
   - 哈利波特系列：v2 找到 **5 部**电影（Prisoner of Azkaban 2004、Goblet of Fire 2005、Order of the Phoenix 2007、Half-Blood Prince 2009、Deathly Hallows Part 1 2010），确认映射商品版本 **6 个**（B00005JMAH、B000E6EK3S、B00005JPI2、B000ZECQ08、B004P9FAK2、B001UV4XI8），评论 3,710 条，UCSD 2018 元数据 8 条；这些商品的实时页面快照 sup_page_product / sup_reader_product 仍为 0 / 0。
-  - 页面快照中标题含 Harry Potter 的 4 个商品（《魔法石》3 个网页 0790767325 / 079076735X / 5550130718，以及 B0009PRU6S《火焰杯》）仍未确认映射到电影实体，只作页面证据保留。
+  - 页面快照中标题含 Harry Potter 的商品有 4 个。其中《魔法石》有 3 个候选网页（0790767325、079076735X、5550130718），确认归并到对应电影的网页数为 0。
 
 ## 6. Web 展现界面
 
@@ -114,6 +122,7 @@ dw_project\.venv\Scripts\python.exe -B -u dw_project\scripts\check_cypher.py
 D:\datasets\dw_venv\Scripts\python.exe -B -u dw_project\scripts\spark_check.py
 # 5) 基准（约 8 分钟）与图表
 D:\datasets\dw_venv\Scripts\python.exe -B -u dw_project\scripts\benchmark.py --repeats 3 --warmups 1
+D:\datasets\dw_venv\Scripts\python.exe -B -u dw_project\scripts\benchmark_optimizations.py
 dw_project\.venv\Scripts\python.exe -B -u dw_project\scripts\make_charts.py
 # 6) 治理（主环境 Python 3.13，可打开 25GB ODS）
 .\.venv\Scripts\python.exe -B -u dw_project\scripts\governance.py
@@ -127,7 +136,7 @@ D:\datasets\dw_venv\Scripts\python.exe -B -u dw_project\web\app.py
 
 ```
 dw_project/
-  dwlib/queries.py, runtime.py        # 22 条查询三方言 + 运行时（v2 路径）
+  dwlib/queries.py, runtime.py        # 25 条查询三方言 + 运行时（v2 路径）
   scripts/build_relational_v2.py      # v2 关系型星型模型
   scripts/build_file_dw.py, load_graph.py, check_*.py, spark_check.py
   scripts/benchmark.py, make_charts.py, governance.py, export_samples.py, make_report_docx.py

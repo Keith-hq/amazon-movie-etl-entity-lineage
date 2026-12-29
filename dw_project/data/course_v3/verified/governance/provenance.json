@@ -1,0 +1,238 @@
+{
+  "generated_at": "2026-12-29T01:20:56",
+  "non_movie": {
+    "explicit_non_movie_products": 17346,
+    "explicit_non_movie_reviews": 406055,
+    "classification_counts": {
+      "uncertain": 206156,
+      "movie": 29557,
+      "series": 7120,
+      "non_movie": 6263,
+      "collection": 2392,
+      "concert_other": 1571
+    },
+    "classification_raw_counts": {
+      "pending": 228284,
+      "movie": 18536,
+      "television_series": 3145,
+      "non_movie": 2035,
+      "compilation": 992,
+      "concert_or_other": 67
+    },
+    "note": "classification 为统一词表（pending→uncertain, television_series→series, compilation→collection, concert_or_other→concert_other）；explicit non-movie = series/concert_other/collection/non_movie；uncertain 证据不足保留待确认，不计入电影。"
+  },
+  "harry_potter": {
+    "movies": [
+      {
+        "movie_id": "imdb:tt0241527",
+        "title": "Harry Potter and the Sorcerer's Stone",
+        "release_year": 2001,
+        "imdb_id": "tt0241527"
+      },
+      {
+        "movie_id": "imdb:tt0304141",
+        "title": "Harry Potter and the Prisoner of Azkaban",
+        "release_year": 2004,
+        "imdb_id": "tt0304141"
+      },
+      {
+        "movie_id": "imdb:tt0330373",
+        "title": "Harry Potter and the Goblet of Fire",
+        "release_year": 2005,
+        "imdb_id": "tt0330373"
+      },
+      {
+        "movie_id": "imdb:tt0373889",
+        "title": "Harry Potter and the Order of the Phoenix",
+        "release_year": 2007,
+        "imdb_id": "tt0373889"
+      },
+      {
+        "movie_id": "imdb:tt0417741",
+        "title": "Harry Potter and the Half-Blood Prince",
+        "release_year": 2009,
+        "imdb_id": "tt0417741"
+      },
+      {
+        "movie_id": "imdb:tt0926084",
+        "title": "Harry Potter and the Deathly Hallows: Part 1",
+        "release_year": 2010,
+        "imdb_id": "tt0926084"
+      }
+    ],
+    "movie_count": 6,
+    "products": [
+      "0790767325",
+      "079076735X",
+      "5550130718",
+      "B00005JMAH",
+      "B0002TT0NM",
+      "B0002TT0NW",
+      "B0002VEQEI",
+      "B000W745CU",
+      "B003EYVY0E",
+      "B0009PRU6S",
+      "B000E1MTYK",
+      "B000E6EK2Y",
+      "B000E6EK3S",
+      "B000GOVLNK",
+      "B000HKY9W8",
+      "B000W72D1K",
+      "B0024NSG3O",
+      "B003EYVY0Y",
+      "B00005JPI2",
+      "B000W7F5SS",
+      "B000W7GFG4",
+      "B000W7GKWI",
+      "B0010SQYE2",
+      "B0012GE91W",
+      "B0024NSG48",
+      "B004P9FAJS",
+      "B004P9FAKW",
+      "B000ZECQ08",
+      "B000ZELISO",
+      "B002PMV9FG",
+      "B002PMV9K6",
+      "B002RVCD46",
+      "B002RVCD6O",
+      "B004GJYR7S",
+      "B004P9FAK2",
+      "B004P9FAL6",
+      "B001UV4XI8",
+      "B004MPEFBE",
+      "B004WMKSH2",
+      "B004WO774M",
+      "B004WX8HFG"
+    ],
+    "product_count": 41,
+    "reviews": 23360,
+    "metadata_product_rows": 8,
+    "page_snapshots_for_mapped_products": 4,
+    "reader_snapshots_for_mapped_products": 0,
+    "page_snapshots_with_hp_title": [
+      {
+        "product_id": "0790767325",
+        "title": "Harry Potter and the Sorcerer's Stone Video: VHS format [VHS]",
+        "url": "https://www.amazon.co.uk/dp/0790767325"
+      },
+      {
+        "product_id": "079076735X",
+        "title": "Harry Potter and the Sorcerer's Stone Video: DVD Widescreen Format (Special)",
+        "url": "https://www.amazon.co.uk/dp/079076735X"
+      },
+      {
+        "product_id": "5550130718",
+        "title": "Harry Potter and the Sorcerer's Stone [USA] [VHS]",
+        "url": "https://www.amazon.es/dp/5550130718"
+      },
+      {
+        "product_id": "B0009PRU6S",
+        "title": "Harry Potter and the Goblet of Fire",
+        "url": "https://www.amazon.com/dp/B0009PRU6S"
+      }
+    ],
+    "first_film_page_evidence": {
+      "imdb_id": "tt0241527",
+      "candidate_page_count": 3,
+      "confirmed_merged_page_count": 3,
+      "candidate_pages": [
+        {
+          "product_id": "0790767325",
+          "title": "Harry Potter and the Sorcerer's Stone Video: VHS format [VHS]",
+          "url": "https://www.amazon.co.uk/dp/0790767325"
+        },
+        {
+          "product_id": "079076735X",
+          "title": "Harry Potter and the Sorcerer's Stone Video: DVD Widescreen Format (Special)",
+          "url": "https://www.amazon.co.uk/dp/079076735X"
+        },
+        {
+          "product_id": "5550130718",
+          "title": "Harry Potter and the Sorcerer's Stone [USA] [VHS]",
+          "url": "https://www.amazon.es/dp/5550130718"
+        }
+      ]
+    },
+    "note": "v2：电影实体来自同学 IMDb 锚定模型（title 来自 field_assertion），商品→作品映射来自 cm_product_movie（confirmed）。页面快照与 Reader 快照仍来自本项目采集。",
+    "exact_review_grain": {
+      "snap_rows": 23360,
+      "distinct_film_reviewer_time_score_summary_text": 2967,
+      "method": "同作品、同用户、同原始时间、同评分且摘要和正文完全相同的评论归为一组。原始评论仍保留。"
+    }
+  },
+  "catalog_reconciliation": {
+    "baseline_products": {
+      "collection": 992,
+      "concert_other": 67,
+      "movie": 18536,
+      "non_movie": 2035,
+      "series": 3145,
+      "uncertain": 228284
+    },
+    "baseline_movie_dimension_by_imdb_type": {
+      "movie": 14127,
+      "tvMiniSeries": 324,
+      "tvMovie": 1879,
+      "tvSeries": 449,
+      "video": 1840
+    },
+    "baseline_non_feature_review_assignments_by_imdb_type": {
+      "tvMiniSeries": 11100,
+      "tvMovie": 21679,
+      "tvSeries": 7946,
+      "video": 25812
+    },
+    "baseline_assigned_reviews": 456129,
+    "all_reviews": 7911684,
+    "feature_works": 14284,
+    "added_ods_works": 156,
+    "added_verified_film_reviews": 1125804,
+    "classification": {
+      "collection": {
+        "products": 2392,
+        "reviews": 57655,
+        "film_reviews": 0
+      },
+      "concert_other": {
+        "products": 1571,
+        "reviews": 9465,
+        "film_reviews": 0
+      },
+      "movie": {
+        "products": 29557,
+        "reviews": 1519413,
+        "film_reviews": 1514882
+      },
+      "non_movie": {
+        "products": 6263,
+        "reviews": 76418,
+        "film_reviews": 0
+      },
+      "series": {
+        "products": 7120,
+        "reviews": 262517,
+        "film_reviews": 0
+      },
+      "uncertain": {
+        "products": 206156,
+        "reviews": 5986216,
+        "film_reviews": 0
+      }
+    },
+    "pending_with_catalog_evidence": 167668,
+    "decisions": {
+      "ambiguous_video_or_unsupported_work_type": 1866,
+      "confirmed_feature_identity": 14631,
+      "confirmed_imdb_tv_type": 809,
+      "conflicting_product_type": 72,
+      "existing_movie_class_without_verified_work": 291,
+      "existing_non_feature_class": 5417,
+      "explicit_non_feature_catalog_evidence": 9202,
+      "film_identity_conflicts_with_product_type": 51,
+      "insufficient_verified_evidence": 204167,
+      "page_title_director_and_shared_reviews": 3,
+      "television_film_outside_feature_scope": 1918,
+      "verified_title_and_shared_reviews": 14632
+    }
+  }
+}

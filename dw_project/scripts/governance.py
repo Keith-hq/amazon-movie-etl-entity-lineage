@@ -5,6 +5,7 @@ Outputs under dw_project/data/governance/:
 """
 from __future__ import annotations
 
+import argparse
 import json
 import sqlite3
 import time
@@ -20,11 +21,11 @@ def scalar(con, sql, *args):
     return con.execute(sql, args).fetchone()[0]
 
 
-def main():
-    OUT.mkdir(parents=True, exist_ok=True)
-    con = sqlite3.connect('file:' + str(REL).replace('\\', '/') + '?mode=ro', uri=True)
+def main(out=OUT, rel=REL, ods_path=ODS):
+    out.mkdir(parents=True, exist_ok=True)
+    con = sqlite3.connect(rel.resolve().as_uri() + '?mode=ro', uri=True)
     con.execute('PRAGMA temp_store=MEMORY'); con.execute('PRAGMA cache_size=-200000')
-    ods = sqlite3.connect('file:' + str(ODS).replace('\\', '/') + '?mode=ro', uri=True)
+    ods = sqlite3.connect(ods_path.resolve().as_uri() + '?mode=ro', uri=True)
     ods.execute('PRAGMA temp_store=MEMORY')
     checks = []
 
@@ -58,7 +59,7 @@ def main():
     check('DQ10', '评分取值域 1–5', '有效性', '1 <= score <= 5', '1..5', f'{smin}..{smax}', smin >= 1 and smax <= 5)
     ymin, ymax = con.execute('SELECT MIN(review_year), MAX(review_year) FROM fact_review').fetchone()
     check('DQ11', '评论年份范围 1997–2012', '有效性', '1997 <= review_year <= 2012', '1997..2012', f'{ymin}..{ymax}', ymin >= 1997 and ymax <= 2012)
-    bad_date = scalar(con, 'SELECT COUNT(*) FROM fact_review WHERE review_date_key NOT BETWEEN 19970101 AND 20131231')
+    bad_date = scalar(con, 'SELECT COUNT(*) FROM fact_review f WHERE NOT EXISTS (SELECT 1 FROM dim_date d WHERE d.date_key=f.review_date_key)')
     check('DQ12', '评论日期键有效', '有效性', 'date_key 在 dim_date 覆盖范围内', 0, bad_date, bad_date == 0)
     wd = scalar(con, 'SELECT COUNT(*) FROM fact_review WHERE weekday NOT BETWEEN 0 AND 6')
     check('DQ13', '星期字段取值域', '有效性', 'weekday ∈ 0..6', 0, wd, wd == 0)
@@ -70,12 +71,14 @@ def main():
           f'{nmov} NULL / {with_year} year', f'release_date NULL={null_release}, precision=year={year_prec}, release_year 非空={with_year}',
           null_release == nmov and year_prec == with_year, 'medium')
     mapped = scalar(con, 'SELECT COUNT(*) FROM bridge_product_movie')
+    confirmed = scalar(con, "SELECT COUNT(*) FROM bridge_product_movie WHERE match_status='confirmed'")
     check('DQ15', '商品-电影映射均为 confirmed', '一致性', '仅装载 mapping_status=confirmed', mapped,
-          scalar(con, "SELECT COUNT(*) FROM bridge_product_movie WHERE match_status='confirmed'"), True)
+          confirmed, confirmed == mapped)
     named = scalar(con, 'SELECT COUNT(*) FROM dim_person WHERE canonical_name IS NOT NULL AND canonical_name <> person_id')
     npersons = scalar(con, 'SELECT COUNT(*) FROM dim_person')
-    check('DQ16', '人物维度姓名非空（缺失以 person_id 兜底）', '完整性', 'canonical_name IS NOT NULL', 0,
-          f'unnamed={npersons - named} / {npersons}', True, 'medium')
+    empty_names = scalar(con, "SELECT COUNT(*) FROM dim_person WHERE canonical_name IS NULL OR TRIM(canonical_name)=''")
+    check('DQ16', '人物维度姓名有效（缺失以 person_id 兜底）', '完整性', 'canonical_name 非空', 0,
+          empty_names, empty_names == 0, 'medium')
     dup_names = scalar(con, 'SELECT COUNT(*) FROM (SELECT canonical_name FROM dim_person WHERE canonical_name <> person_id GROUP BY 1 HAVING COUNT(*) > 1)')
     check('DQ17', '同名人物仍保留独立 person_id', '唯一性/消歧', '按 person_id 主键计数，不按姓名合并', 'report', f'{dup_names} 组同名', True, 'medium')
     uncertain = scalar(con, "SELECT COUNT(*) FROM dim_product WHERE classification='uncertain'")
@@ -85,6 +88,34 @@ def main():
     check('DQ19', '演员名单覆盖（来源为 IMDb principal cast）', '完整性', 'report', 'report', f'{cast_cov}/{nmov} movies have cast', True, 'medium')
     title_cov = scalar(con, 'SELECT COUNT(*) FROM dim_movie WHERE title IS NOT NULL')
     check('DQ20', '电影标题覆盖', '完整性', '所有电影有标题', nmov, title_cov, title_cov == nmov)
+    corrected = scalar(con, "SELECT COUNT(*) FROM sqlite_master WHERE name='catalog_decision'") == 1
+    audited = scalar(con, "SELECT COUNT(*) FROM sqlite_master WHERE name='audit_review_attribution'") == 1
+    if corrected:
+        non_feature = scalar(con, "SELECT COUNT(*) FROM dim_movie WHERE title_type IS NOT 'movie'")
+        check('DQ21', '电影维度范围', '有效性', 'IMDb titleType = movie', 0, non_feature, non_feature == 0)
+        wrong_links = scalar(con, """
+            SELECT COUNT(*) FROM fact_review f LEFT JOIN bridge_product_movie b
+              ON f.product_id=b.product_id AND f.movie_id=b.movie_id
+            JOIN dim_product p ON f.product_id=p.product_id
+            WHERE f.movie_id IS NOT NULL AND (b.movie_id IS NULL OR p.classification IS NOT 'movie')
+        """)
+        check('DQ22', '评论作品归属与证据一致', '一致性', '电影商品且有同一已确认映射', 0, wrong_links, wrong_links == 0)
+        null_sources = scalar(con, """
+            SELECT COUNT(*) FROM dim_product p LEFT JOIN catalog_decision d USING(product_id)
+            WHERE d.product_id IS NULL OR d.classification IS NOT p.classification
+        """)
+        check('DQ23', '全量 ASIN 逐条有分类决策', '完整性', '决策行与商品维度逐条一致', 0, null_sources, null_sources == 0)
+        wrong_votes = scalar(con, """
+            SELECT COUNT(*) FROM fact_review WHERE helpful_votes < 0 OR total_votes < 0 OR helpful_votes > total_votes
+        """)
+        check('DQ24', '有用票数检查', '有效性', '0 <= 有用票 <= 总票数', 0, wrong_votes, wrong_votes == 0)
+    if audited:
+        wrong_attribution = scalar(con, """
+            SELECT COUNT(*) FROM audit_review_attribution a LEFT JOIN fact_review f USING(review_id)
+            WHERE f.product_id IS NOT a.product_id OR f.movie_id IS NOT a.movie_id
+        """)
+        check('DQ25', '补充评价归属按 SNAP 记录逐条一致', '一致性', 'ASIN 与作品归属一致',
+              0, wrong_attribution, wrong_attribution == 0)
     ok_count = sum(1 for c in checks if c['passed'])
 
     catalog = []
@@ -96,13 +127,21 @@ def main():
         ('dim_date', 'one row per calendar day', '日期维表 1997-01-01..2013-12-31'),
         ('bridge_movie_genre', 'movie x genre', '电影-类型桥表'),
         ('bridge_movie_person', 'movie x person x role', '电影-人物桥表（cast=actor, director, other）'),
-        ('bridge_product_movie', 'product x movie', '商品-作品确认映射（19,038，single_film_edition / film_series_member）'),
-        ('fact_review', 'one row per review', '评论事实表（7.9M），movie_id 由新的商品→作品映射解析'),
+        ('bridge_product_movie', 'product x movie', '已确认的商品与作品映射'),
+        ('fact_review', 'one row per review', '原始评论与已核实的正片作品归属'),
     ]:
         n = scalar(con, f'SELECT COUNT(*) FROM {table}')
         catalog.append({'table': table, 'layer': 'DWD' if table.startswith(('dim_', 'bridge_')) else 'DWS',
                         'grain': grain, 'rows': n, 'description': desc})
-    (OUT / 'metadata_catalog.json').write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding='utf-8')
+    if audited:
+        for table, grain, description in (
+            ('catalog_decision', 'one row per ASIN', '商品分类、细类、来源定位及判定依据'),
+            ('catalog_review_coverage', 'one row per ASIN', '每个商品的原始评论与正片归属行数'),
+            ('audit_review_attribution', 'one row per newly attributed review', '已核实评论的 SNAP 记录号与作品归属'),
+        ):
+            catalog.append({'table': table, 'layer': 'DWD', 'grain': grain,
+                            'rows': scalar(con, f'SELECT COUNT(*) FROM {table}'), 'description': description})
+    (out / 'metadata_catalog.json').write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding='utf-8')
 
     lineage = {
         'nodes': [
@@ -142,7 +181,7 @@ def main():
             ('file.parquet', 'app.queries', 'Spark SQL'), ('graph.neo4j', 'app.queries', 'Cypher'), ('dw.fact_review', 'app.queries', 'SQLite SQL'), ('app.queries', 'app.web', 'Flask API'),
         ],
     }
-    (OUT / 'lineage.json').write_text(json.dumps(lineage, ensure_ascii=False, indent=2), encoding='utf-8')
+    (out / 'lineage.json').write_text(json.dumps(lineage, ensure_ascii=False, indent=2), encoding='utf-8')
 
     # provenance
     q = lambda sql, *a: ods.execute(sql, a).fetchall()
@@ -155,7 +194,21 @@ def main():
     hp_pages = q(f"SELECT COUNT(*) FROM sup_page_product WHERE product_id IN ({ph})", *hp_products)[0][0] if hp_products else 0
     hp_reader = q(f"SELECT COUNT(*) FROM sup_reader_product WHERE product_id IN ({ph})", *hp_products)[0][0] if hp_products else 0
     hp_meta = q(f"SELECT COUNT(*) FROM metadata_product WHERE product_id IN ({ph})", *hp_products)[0][0] if hp_products else 0
-    hp_titles = q("SELECT product_id, title FROM sup_page_product WHERE title LIKE '%Harry Potter%'")
+    hp_titles = [
+        {'product_id': product, 'title': title, 'url': url}
+        for product, title, url in q(
+            "SELECT product_id, title, COALESCE(NULLIF(final_url, ''), source_url) "
+            "FROM sup_page_product WHERE title LIKE '%Harry Potter%' ORDER BY product_id")
+    ]
+    first_pages = [page for page in hp_titles if any(
+        name in page['title'].lower().replace('’', "'") for name in ("sorcerer's stone", "philosopher's stone")
+    )]
+    first_mappings = {row[0] for row in con.execute(
+        "SELECT b.product_id FROM bridge_product_movie b JOIN dim_movie m ON b.movie_id = m.movie_id "
+        "WHERE m.imdb_id = 'tt0241527' AND b.match_status = 'confirmed'"
+    )}
+    first_urls = {page['url'] for page in first_pages if page['url']}
+    merged_urls = {page['url'] for page in first_pages if page['url'] and page['product_id'] in first_mappings}
     provenance = {
         'generated_at': time.strftime('%Y-%m-%dT%H:%M:%S'),
         'non_movie': {
@@ -168,15 +221,64 @@ def main():
             'movies': hp_movies, 'movie_count': len(hp_movies), 'products': hp_products, 'product_count': len(hp_products),
             'reviews': hp_reviews, 'metadata_product_rows': hp_meta,
             'page_snapshots_for_mapped_products': hp_pages, 'reader_snapshots_for_mapped_products': hp_reader,
-            'page_snapshots_with_hp_title': [{'product_id': a, 'title': b} for a, b in hp_titles],
+            'page_snapshots_with_hp_title': hp_titles,
+            'first_film_page_evidence': {
+                'imdb_id': 'tt0241527', 'candidate_page_count': len(first_urls),
+                'confirmed_merged_page_count': len(merged_urls), 'candidate_pages': first_pages,
+            },
             'note': 'v2：电影实体来自同学 IMDb 锚定模型（title 来自 field_assertion），商品→作品映射来自 cm_product_movie（confirmed）。页面快照与 Reader 快照仍来自本项目采集。',
         },
     }
-    (OUT / 'provenance.json').write_text(json.dumps(provenance, ensure_ascii=False, indent=2), encoding='utf-8')
+    if corrected:
+        reconcile_path = rel.with_name('catalog_reconciliation.json')
+        provenance['catalog_reconciliation'] = json.loads(reconcile_path.read_text(encoding='utf-8'))
+        if hp_products:
+            feature_for_review = dict(con.execute(
+                f'SELECT review_id,movie_id FROM fact_review WHERE movie_id IN ({",".join("?" * len(hp_ids))})',
+                hp_ids))
+            exact_reviews = {
+                (feature_for_review[review_id], reviewer, when, score, summary, body)
+                for (review_id, reviewer, when, score, summary, body) in ods.execute(
+                    f"""SELECT source_review_id,reviewer_id,review_time,score,summary,review_text
+                        FROM review WHERE product_id IN ({ph})""", hp_products)
+                if review_id in feature_for_review
+            }
+            provenance['harry_potter']['exact_review_grain'] = {
+                'snap_rows': hp_reviews,
+                'distinct_film_reviewer_time_score_summary_text': len(exact_reviews),
+                'method': '同作品、同用户、同原始时间、同评分且摘要和正文完全相同的评论归为一组。原始评论仍保留。',
+            }
+        for node in lineage['nodes']:
+            if node['id'].startswith('dw.'):
+                name = node['id'].split('.', 1)[1]
+                entry = next((item for item in catalog if item['table'] == name), None)
+                if entry:
+                    node['desc'] = f'{name}（{entry["rows"]:,} 行）'
+        lineage['nodes'].append({'id': 'dw.catalog_decision', 'type': 'DWD', 'desc': '商品分类及作品归属决策'})
+        lineage['edges'].extend([
+            ('ods.warehouse', 'dw.catalog_decision', 'ASIN 与历史来源记录'),
+            ('classmate.exports', 'dw.catalog_decision', '确认作品候选'),
+            ('dw.catalog_decision', 'dw.dim_product', '分类择优'),
+            ('dw.catalog_decision', 'dw.bridge_product_movie', '单一已核实电影映射'),
+        ])
+        if audited:
+            lineage['nodes'].extend([
+                {'id': 'audit.catalogue', 'type': 'ETL', 'desc': '已发布的商品分类复核清单'},
+                {'id': 'audit.feature_reviews', 'type': 'ETL', 'desc': '按原始记录逐条核对的正片评价'},
+                {'id': 'dw.audit_review_attribution', 'type': 'DWD', 'desc': '补充归属证据与 SNAP 记录号'},
+            ])
+            lineage['edges'].extend([
+                ('audit.catalogue', 'dw.catalog_decision', '按 ASIN 验证并应用发布清单'),
+                ('audit.feature_reviews', 'dw.audit_review_attribution', '记录号与 ASIN 匹配原始评论'),
+                ('dw.audit_review_attribution', 'dw.fact_review', '只更新经证据确认的评论作品归属'),
+                ('dw.audit_review_attribution', 'file.parquet', '导出评论归属证据'),
+            ])
+        (out / 'lineage.json').write_text(json.dumps(lineage, ensure_ascii=False, indent=2), encoding='utf-8')
+    (out / 'provenance.json').write_text(json.dumps(provenance, ensure_ascii=False, indent=2), encoding='utf-8')
 
     quality = {'generated_at': time.strftime('%Y-%m-%dT%H:%M:%S'), 'checks_total': len(checks), 'checks_passed': ok_count,
                'checks_failed': len(checks) - ok_count, 'checks': checks}
-    (OUT / 'quality_report.json').write_text(json.dumps(quality, ensure_ascii=False, indent=2), encoding='utf-8')
+    (out / 'quality_report.json').write_text(json.dumps(quality, ensure_ascii=False, indent=2), encoding='utf-8')
     print(f'governance checks: {ok_count}/{len(checks)} passed')
     for c in checks:
         if not c['passed']:
@@ -189,4 +291,9 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--out', type=Path, default=OUT)
+    parser.add_argument('--rel', type=Path, default=REL)
+    parser.add_argument('--ods', type=Path, default=ODS)
+    args = parser.parse_args()
+    main(args.out, args.rel, args.ods)

@@ -1,0 +1,109 @@
+{
+  "rule_version": "residual-product-types-1",
+  "baseline": {
+    "movie": 86407,
+    "non_movie": 28747,
+    "pending": 137905
+  },
+  "input_pending": 137905,
+  "input_snap_review_rows": 1586276,
+  "new_movie_products": 1167,
+  "new_movie_products_with_exact_imdb_work": 1162,
+  "new_non_movie_products": 6510,
+  "new_product_counts_by_type": {
+    "series": 2723,
+    "fitness": 1552,
+    "music": 1471,
+    "movie": 1167,
+    "tv_movie": 391,
+    "instruction": 205,
+    "collection": 98,
+    "tv_special": 35,
+    "short": 30,
+    "game": 2,
+    "audio_book": 1,
+    "sport_event": 1,
+    "software": 1
+  },
+  "snap_rows_by_product_type_before_comment_attribution": {
+    "game": 786,
+    "series": 50538,
+    "fitness": 40273,
+    "collection": 7767,
+    "music": 25450,
+    "movie": 29235,
+    "tv_special": 863,
+    "tv_movie": 6300,
+    "audio_book": 152,
+    "instruction": 944,
+    "short": 270,
+    "sport_event": 40,
+    "software": 1
+  },
+  "new_decisions_addressed_previous_reasons": {
+    "insufficient_independent_edition_or_subject_evidence": 3258,
+    "review_indicates_multi_work_product": 410,
+    "conflicting_verified_review_pools": 9,
+    "multiple_independently_supported_works": 144,
+    "verified_shared_review_points_to_other_work": 8,
+    "competing_film_specific_comment_evidence": 18,
+    "ambiguous_video_or_unsupported_work_type": 29,
+    "supported_imdb_work_is_not_a_feature": 232,
+    "catalog_explicit_multi_work_or_non_film": 267,
+    "film_identity_conflicts_with_product_type": 24,
+    "no_work_candidate_from_available_sources": 3268,
+    "conflicting_product_type": 10
+  },
+  "remaining_by_recheck_reason": {
+    "no_new_independent_product_type_support": 127159,
+    "named_film_reviews_conflict_with_review_only_type": 5,
+    "category_only_with_no_product_specific_witness": 3033,
+    "independently_supported_work_types_conflict": 16,
+    "repeated_work_specific_film_reviews_conflict_with_retail_type": 3,
+    "exact_catalogue_product_type_conflict": 9,
+    "retail_runtime_conflicts_with_short_work": 3
+  },
+  "after": {
+    "movie": 87574,
+    "non_movie": 35257,
+    "pending": 130228
+  },
+  "additional_catalogue_sources": {
+    "amazon_2023_cds": {
+      "file": "meta_CDs_and_Vinyl.jsonl.gz",
+      "bytes": 236350962,
+      "exact_asin_rows_retained": 4632,
+      "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_CDs_and_Vinyl.jsonl.gz"
+    },
+    "amazon_2023_digital_music": {
+      "file": "meta_Digital_Music.jsonl.gz",
+      "bytes": 13815359,
+      "exact_asin_rows_retained": 15,
+      "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_Digital_Music.jsonl.gz"
+    },
+    "amazon_2023_video_games": {
+      "file": "meta_Video_Games.jsonl.gz",
+      "bytes": 103096082,
+      "exact_asin_rows_retained": 10,
+      "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_Video_Games.jsonl.gz"
+    },
+    "amazon_2023_software": {
+      "file": "meta_Software.jsonl.gz",
+      "bytes": 64165835,
+      "exact_asin_rows_retained": 0,
+      "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_Software.jsonl.gz"
+    },
+    "amazon_2023_other": {
+      "file": "meta_Unknown.jsonl.gz",
+      "bytes": 125523641,
+      "exact_asin_rows_retained": 1,
+      "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_Unknown.jsonl.gz"
+    },
+    "imdb_episode_relations": {
+      "file": "title.episode.tsv.gz",
+      "bytes": 56118574,
+      "url": "https://datasets.imdbws.com/title.episode.tsv.gz"
+    }
+  },
+  "scope": "Single IMDb movie products. TV movies and shorts are separate out-of-scope types. Product decisions do not attribute individual review rows to a feature."
+}

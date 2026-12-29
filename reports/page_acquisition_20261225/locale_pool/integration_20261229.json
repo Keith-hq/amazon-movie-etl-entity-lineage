@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-29T15:10:25.680986+00:00",
+  "outcomes_sha256": "21fc28a952e3a4ed36b9b03541ed4ec04146b1402e6019156d619a0270444c70",
+  "outcome_rows": 5426,
+  "outcome_products": 4621,
+  "verified_success": 4029,
+  "inserted_page_products": 18,
+  "inserted_page_fields": 218,
+  "alternate_success_evidence": 2,
+  "covered_before": 185859,
+  "covered_after": 193249,
+  "total_products": 253059,
+  "product_status_counts": {
+    "blocked": 251,
+    "not_collected": 242778,
+    "not_found": 1013,
+    "parse_failed": 107,
+    "success": 8910
+  },
+  "not_success_products": 244149,
+  "uncovered_products": 59810,
+  "scope": "Page titles and details are source evidence for the exact ASIN; classification does not confirm a work identity."
+}

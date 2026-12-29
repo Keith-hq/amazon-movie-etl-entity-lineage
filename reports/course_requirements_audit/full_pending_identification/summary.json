@@ -1,0 +1,179 @@
+{
+  "version": "pending-films-v1.1",
+  "source_release": "D:\\数据存储与管理\\dw_project\\data\\course_v3\\verified\\dw_relational.sqlite",
+  "groups": [
+    {
+      "review_band": "100+",
+      "catalog_in_original_snapshot": true,
+      "products": 11848,
+      "review_rows": 2683878,
+      "identified_other": 365,
+      "pending": 3813,
+      "pending_with_movie_candidate": 3810,
+      "identified_movie": 7490,
+      "review_rows_on_identified_movie_asins": 1701373,
+      "identified_series": 180
+    },
+    {
+      "review_band": "100+",
+      "catalog_in_original_snapshot": false,
+      "products": 4003,
+      "review_rows": 857219,
+      "pending": 1264,
+      "pending_with_movie_candidate": 1264,
+      "identified_movie": 2699,
+      "review_rows_on_identified_movie_asins": 563607,
+      "identified_other": 12,
+      "identified_series": 28
+    },
+    {
+      "review_band": "10–99",
+      "catalog_in_original_snapshot": true,
+      "products": 49583,
+      "review_rows": 1582540,
+      "identified_other": 3938,
+      "pending": 24178,
+      "pending_with_movie_candidate": 18520,
+      "identified_series": 1032,
+      "identified_movie": 20435,
+      "review_rows_on_identified_movie_asins": 763268
+    },
+    {
+      "review_band": "10–99",
+      "catalog_in_original_snapshot": false,
+      "products": 13531,
+      "review_rows": 476683,
+      "pending": 8270,
+      "pending_with_movie_candidate": 7037,
+      "identified_movie": 5073,
+      "review_rows_on_identified_movie_asins": 238791,
+      "identified_other": 117,
+      "identified_series": 71
+    },
+    {
+      "review_band": "1–9",
+      "catalog_in_original_snapshot": true,
+      "products": 106237,
+      "review_rows": 320711,
+      "pending": 88266,
+      "pending_with_movie_candidate": 26928,
+      "identified_other": 4621,
+      "identified_movie": 12449,
+      "review_rows_on_identified_movie_asins": 51651,
+      "identified_series": 901
+    },
+    {
+      "review_band": "1–9",
+      "catalog_in_original_snapshot": false,
+      "products": 20954,
+      "review_rows": 65185,
+      "pending": 20287,
+      "pending_with_movie_candidate": 7466,
+      "identified_movie": 531,
+      "review_rows_on_identified_movie_asins": 2557,
+      "identified_series": 16,
+      "identified_other": 120
+    }
+  ],
+  "total": {
+    "products": 206156,
+    "review_rows": 5986216,
+    "identified_other": 9173,
+    "pending": 146078,
+    "pending_with_movie_candidate": 65025,
+    "identified_movie": 48677,
+    "review_rows_on_identified_movie_asins": 3321247,
+    "identified_series": 2228
+  },
+  "distinct_identified_movies": 20074,
+  "evidence_rule_counts_overlapping": {
+    "exact_asin_catalog_title_and_imdb_credits": 26018,
+    "exact_asin_catalog_and_review_title_and_imdb_credit": 28329,
+    "exact_asin_catalog_and_independent_reviews_matching_multiple_characters": 7409,
+    "two_independent_review_titles_and_multiple_same_work_credits": 22035,
+    "exact_asin_catalog_and_two_direct_reviews_and_shared_anchor": 1748,
+    "exact_asin_catalog_title_and_three_shared_reviews": 2709,
+    "three_title_reviews_and_three_shared_reviews": 6796,
+    "film_specific_director_disambiguates_related_works": 570,
+    "exact_asin_catalog_year_and_review_title_year": 222,
+    "previous_individual_evidence_review": 38,
+    "exact_catalog_director_and_cast_despite_one_year_preview_offset": 93,
+    "explicit_imdb_link_with_independent_review_support": 29,
+    "focused_individual_evidence_review": 22
+  },
+  "remaining_reasons": {
+    "conflicting_supported_works": 5345,
+    "no_usable_work_clue": 38494,
+    "needs_independent_work_evidence": 72973,
+    "movie_hypothesis_without_product_evidence": 16844,
+    "possible_series_or_bundle": 12116,
+    "supported_reviews_conflict_with_catalog_title": 231,
+    "conflicting_shared_review_anchors": 71,
+    "case_review_evidence_insufficient": 3,
+    "previous_nonfeature_identity_needs_reconciliation": 1
+  },
+  "previous_sixty_case_sample_before_reuse": {
+    "cross_tabulation": {
+      "identified_movie:identified_movie": 24,
+      "identified_movie:pending": 14,
+      "identified_other:identified_other": 2,
+      "identified_other:pending": 12,
+      "identified_series:pending": 4,
+      "identified_series:identified_series": 1,
+      "pending:pending": 3
+    },
+    "disagreements": []
+  },
+  "focused_individual_evidence_review": {
+    "identified_movie:identified_movie": 10,
+    "pending:identified_movie": 12,
+    "pending:identified_other": 2
+  },
+  "source_coverage": {
+    "catalog_asins_with_usable_title": 169559,
+    "review_rows_scanned_for_pending": 5986216,
+    "asins_with_review_evidence_blocks": 150347,
+    "imdb_exact_and_alias_keys": 1482119,
+    "imdb_historical_work_rows": 1613930,
+    "imdb_alias_edges": 211564
+  },
+  "source_files": {
+    "movies.txt.gz": {
+      "url": "https://snap.stanford.edu/data/movies.txt.gz",
+      "sha256": "4b6ee09ea4880f3fb197b1407d45dfb08a892fbb48a9e7a2d74aa0572cdcc715",
+      "bytes": 3321791660
+    },
+    "title.basics.tsv.gz": {
+      "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+      "sha256": "a651030038a352ba561b3d625f1d41eeafaa2b4f62d86260bf95163bce33675f",
+      "bytes": 229134012
+    },
+    "title.akas.tsv.gz": {
+      "url": "https://datasets.imdbws.com/title.akas.tsv.gz",
+      "bytes": 529702598,
+      "sha256": "42deefca5568f9882a5f7fed17dd0863a90e1f7bacc8f221df46f652416a13e9"
+    },
+    "title.crew.tsv.gz": {
+      "sha256": "baac8386081d10a1c3b3dc9206ed172f608721d8525b279018499256b5caeca1",
+      "bytes": 83745626,
+      "records": 12893340,
+      "gzip_crc_valid": true,
+      "url": "https://datasets.imdbws.com/title.crew.tsv.gz"
+    },
+    "title.principals.tsv.gz": {
+      "sha256": "07bbd1a4049ba720a6af345ebb039e2814a60108962296f487fbd310c615157d",
+      "bytes": 789409421,
+      "records": 102643351,
+      "gzip_crc_valid": true,
+      "url": "https://datasets.imdbws.com/title.principals.tsv.gz"
+    },
+    "name.basics.tsv.gz": {
+      "sha256": "28b568fe1a88f73ffa59ad48652f2b6ce736fb57da805ff3a219d7d30737f4d8",
+      "bytes": 311847608,
+      "records": 15759432,
+      "gzip_crc_valid": true,
+      "url": "https://datasets.imdbws.com/name.basics.tsv.gz"
+    }
+  },
+  "scope": "Historical ASIN-to-work evidence. Associated SNAP row totals are not verified film reviews or edition equivalence."
+}

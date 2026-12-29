@@ -1,0 +1,43 @@
+{
+  "total_products": 253059,
+  "covered_union": 218575,
+  "uncovered_products": 34484,
+  "source_tables": [
+    "sup_historical_record",
+    "sup_inventory_candidate",
+    "sup_snap_2006_product",
+    "sup_review_parent_link",
+    "sup_page_product",
+    "sup_snap_2014_product",
+    "sup_reader_product",
+    "sup_kaggle_product",
+    "sup_ucsd_all_product"
+  ],
+  "by_classification": {
+    "uncertain": {
+      "has_source_evidence": 103166,
+      "without_source_evidence": 27062
+    },
+    "collection": {
+      "has_source_evidence": 2484,
+      "without_source_evidence": 7
+    },
+    "movie": {
+      "has_source_evidence": 80353,
+      "without_source_evidence": 7221
+    },
+    "series": {
+      "has_source_evidence": 11991,
+      "without_source_evidence": 80
+    },
+    "non_movie": {
+      "has_source_evidence": 17510,
+      "without_source_evidence": 106
+    },
+    "concert_other": {
+      "has_source_evidence": 3071,
+      "without_source_evidence": 8
+    }
+  },
+  "scope": "Distinct ASINs with supplemental source records across the existing coverage audit tables."
+}

@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT))
 
 from dwlib.queries import QUERIES, normalise_params  # noqa: E402
 from dwlib.runtime import (create_spark, sqlite_connect, neo4j_driver, run_sqlite, run_spark, run_neo4j,  # noqa: E402
-                           canonical)
+                           canonical, PARQUET, REL_DB)
 
 BACKENDS = ['sqlite', 'spark', 'neo4j']
 
@@ -83,8 +83,9 @@ def main():
         print(f"{q['id']} consistent={entry['consistent']} sqlite={med['sqlite']}ms spark={med['spark']}ms neo4j={med['neo4j']}ms rows={entry['backends']['sqlite']['rows']}", flush=True)
 
     report = {'generated_at': time.strftime('%Y-%m-%dT%H:%M:%S'), 'repeats': args.repeats, 'warmups': args.warmups,
-              'environment': {'sqlite': 'SQLite (single process, star schema, 2.16 GB)', 'spark': 'Spark 3.5.5 local[4] on Parquet (606 MB)',
-                              'neo4j': 'Neo4j 4.4.40 Community, Bolt, heap 2G'}, 'results': results}
+              'environment': {'sqlite': f'SQLite (single process, {Path(REL_DB).stat().st_size:,} bytes)',
+                              'spark': f'Spark {spark.version} {spark.sparkContext.master} + Parquet ({Path(PARQUET).parent.name})',
+                              'neo4j': driver.get_server_info().agent}, 'results': results}
     (args.out / 'benchmark_results.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
     with (args.out / 'benchmark_results.csv').open('w', encoding='utf-8-sig', newline='') as f:
         w = csv.writer(f)

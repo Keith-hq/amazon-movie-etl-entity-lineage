@@ -1,0 +1,97 @@
+{
+  "sampling": "Sort each stratum by SHA-256(seed:ASIN), then take the first n",
+  "seed": "course-v3-pending-catalog-audit-v1",
+  "snapshot": "dw_relational.sqlite",
+  "catalog_scope": "catalog_decision.sources_json nonempty in the original decision snapshot",
+  "review_method": "AI 逐条证据复核，可供独立人工复核",
+  "groups": [
+    {
+      "stratum": "1A",
+      "review_band": "100+",
+      "catalog_record": true,
+      "population_asins": 11848,
+      "population_review_rows": 2683878,
+      "sample_n": 10,
+      "movies": 10,
+      "series": 0,
+      "other": 0,
+      "unresolved": 0,
+      "sample_review_rows": 2222
+    },
+    {
+      "stratum": "1B",
+      "review_band": "100+",
+      "catalog_record": false,
+      "population_asins": 4003,
+      "population_review_rows": 857219,
+      "sample_n": 10,
+      "movies": 10,
+      "series": 0,
+      "other": 0,
+      "unresolved": 0,
+      "sample_review_rows": 3082
+    },
+    {
+      "stratum": "2A",
+      "review_band": "10–99",
+      "catalog_record": true,
+      "population_asins": 49583,
+      "population_review_rows": 1582540,
+      "sample_n": 10,
+      "movies": 6,
+      "series": 0,
+      "other": 4,
+      "unresolved": 0,
+      "sample_review_rows": 309
+    },
+    {
+      "stratum": "2B",
+      "review_band": "10–99",
+      "catalog_record": false,
+      "population_asins": 13531,
+      "population_review_rows": 476683,
+      "sample_n": 10,
+      "movies": 6,
+      "series": 0,
+      "other": 4,
+      "unresolved": 0,
+      "sample_review_rows": 307
+    },
+    {
+      "stratum": "3A",
+      "review_band": "1–9",
+      "catalog_record": true,
+      "population_asins": 106237,
+      "population_review_rows": 320711,
+      "sample_n": 10,
+      "movies": 3,
+      "series": 4,
+      "other": 3,
+      "unresolved": 0,
+      "sample_review_rows": 33
+    },
+    {
+      "stratum": "3B",
+      "review_band": "1–9",
+      "catalog_record": false,
+      "population_asins": 20954,
+      "population_review_rows": 65185,
+      "sample_n": 10,
+      "movies": 3,
+      "series": 1,
+      "other": 3,
+      "unresolved": 3,
+      "sample_review_rows": 33
+    }
+  ],
+  "total": {
+    "population_asins": 206156,
+    "population_review_rows": 5986216,
+    "sample_n": 60,
+    "sample_review_rows": 5986,
+    "movies": 38,
+    "series": 5,
+    "other": 14,
+    "unresolved": 3
+  }
+}

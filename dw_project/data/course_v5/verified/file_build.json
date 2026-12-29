@@ -1,0 +1,40 @@
+{
+  "tables": {
+    "dim_movie": 32294,
+    "dim_person": 159094,
+    "dim_genre": 25,
+    "dim_product": 253059,
+    "dim_date": 6209,
+    "bridge_movie_genre": 72193,
+    "bridge_movie_person": 332639,
+    "bridge_product_movie": 87278,
+    "catalog_decision": 253059,
+    "catalog_review_coverage": 253059,
+    "audit_review_attribution": 463629,
+    "fact_review": 7911684,
+    "movie_release_evidence": 25677
+  },
+  "seconds": {
+    "dim_movie": 1.67,
+    "dim_person": 0.56,
+    "dim_genre": 0.02,
+    "dim_product": 0.72,
+    "dim_date": 0.06,
+    "bridge_movie_genre": 0.14,
+    "bridge_movie_person": 1.31,
+    "bridge_product_movie": 0.81,
+    "catalog_decision": 4.62,
+    "catalog_review_coverage": 1.25,
+    "audit_review_attribution": 3.22,
+    "fact_review": 143.61,
+    "movie_release_evidence": 0.13
+  },
+  "bytes": 710515533,
+  "files": 28,
+  "total_seconds": 158.2,
+  "reused_snapshot": "course-v4-audited",
+  "reexported_tables": [
+    "dim_movie",
+    "movie_release_evidence"
+  ]
+}

@@ -8,9 +8,12 @@ from __future__ import annotations
 
 import json
 import os
+import re
+import sqlite3
 import sys
 import threading
 import time
+from contextlib import closing
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,6 +23,7 @@ from flask import Flask, jsonify, render_template, request  # noqa: E402
 
 from dwlib.queries import QUERIES, BY_ID, normalise_params  # noqa: E402
 from dwlib.runtime import (sqlite_connect, create_spark, neo4j_driver, run_sqlite, run_spark, run_neo4j)  # noqa: E402
+from dwlib.runtime import BENCHMARKS, GOVERNANCE, GRAPH_REPORT, ODS_DB, PARQUET, REL_DB  # noqa: E402
 
 app = Flask(__name__, template_folder=str(ROOT / 'web' / 'templates'), static_folder=str(ROOT / 'web' / 'static'))
 app.json.ensure_ascii = False
@@ -75,14 +79,13 @@ def api_overview():
                'bridge_product_movie', 'fact_review']}
     counts['fact_review_with_movie'] = con.execute('SELECT COUNT(*) FROM fact_review WHERE movie_id IS NOT NULL').fetchone()[0]
     sizes = {}
-    for key, path in [('relational_sqlite', ROOT / 'data' / 'relational_v2' / 'dw_relational.sqlite'),
-                      ('file_parquet', ROOT / 'data' / 'file_dw_v2' / 'warehouse')]:
+    for key, path in [('relational_sqlite', Path(REL_DB)), ('file_parquet', Path(PARQUET))]:
         if path.is_dir():
             sizes[key] = sum(p.stat().st_size for p in path.rglob('*') if p.is_file())
         elif path.exists():
             sizes[key] = path.stat().st_size
     graph = {}
-    lp = ROOT / 'data' / 'graph_v2' / 'load_report.json'
+    lp = GRAPH_REPORT
     if lp.exists():
         g = json.loads(lp.read_text(encoding='utf-8'))
         graph = {'node_counts': g.get('node_counts'), 'rel_counts': g.get('rel_counts')}
@@ -139,7 +142,7 @@ def api_run():
 
 @app.get('/api/benchmark')
 def api_benchmark():
-    p = ROOT / 'data' / 'benchmarks' / 'benchmark_results.json'
+    p = BENCHMARKS / 'benchmark_results.json'
     if not p.exists():
         return jsonify({'results': []})
     return jsonify(json.loads(p.read_text(encoding='utf-8')))
@@ -147,12 +150,67 @@ def api_benchmark():
 
 @app.get('/api/governance')
 def api_governance():
-    g = ROOT / 'data' / 'governance'
+    g = GOVERNANCE
     out = {}
     for name in ['quality_report', 'metadata_catalog', 'lineage', 'provenance']:
         p = g / f'{name}.json'
         out[name] = json.loads(p.read_text(encoding='utf-8')) if p.exists() else None
     return jsonify(out)
+
+
+@app.get('/api/evidence/product/<asin>')
+def api_product_evidence(asin):
+    if not re.fullmatch(r'[a-zA-Z0-9]{10}', asin):
+        return jsonify({'error': 'ASIN 应为 10 位字母或数字。'}), 400
+    with closing(sqlite_connect()) as con:
+        con.row_factory = sqlite3.Row
+        asin = asin.upper()
+        row = con.execute("""
+            SELECT p.product_id,p.classification,p.crawl_status,b.movie_id,m.title
+            FROM dim_product p LEFT JOIN bridge_product_movie b USING(product_id)
+            LEFT JOIN dim_movie m ON m.movie_id=b.movie_id WHERE p.product_id=?
+        """, (asin,)).fetchall()
+        if not row:
+            return jsonify({'error': '该 ASIN 不在 SNAP 商品清单内。'}), 404
+        result = {'product': dict(row[0]), 'works': [dict(item) for item in row if item['movie_id']]}
+        if con.execute("SELECT 1 FROM sqlite_master WHERE name='catalog_decision'").fetchone():
+            decision = con.execute("""
+                SELECT d.old_classification,d.reason,d.sources_json,d.evidence_json,d.rule_version,
+                       r.reviews,r.film_reviews FROM catalog_decision d
+                JOIN catalog_review_coverage r USING(product_id) WHERE d.product_id=?
+            """, (asin,)).fetchone()
+            if decision:
+                result['decision'] = dict(decision)
+                for name in ['sources', 'evidence']:
+                    result['decision'][name] = json.loads(result['decision'].pop(name + '_json'))
+        result['sample_reviews'] = [item['review_id'] for item in con.execute(
+            'SELECT review_id FROM fact_review WHERE product_id=? ORDER BY review_id LIMIT 3', (asin,))]
+    return jsonify(result)
+
+
+@app.get('/api/evidence/review/<review_id>')
+def api_review_evidence(review_id):
+    if not re.fullmatch(r'[a-zA-Z0-9_:-]{1,128}', review_id):
+        return jsonify({'error': '评论 ID 格式无效。'}), 400
+    if not ODS_DB.is_file():
+        return jsonify({'error': '原始层数据库未挂载。'}), 503
+    with closing(sqlite_connect()) as con:
+        fact = con.execute('SELECT movie_id FROM fact_review WHERE review_id=?', (review_id,)).fetchone()
+    if fact is None:
+        return jsonify({'error': '仓库中没有该评论 ID。'}), 404
+    with closing(sqlite3.connect(ODS_DB.resolve().as_uri() + '?mode=ro', uri=True)) as con:
+        con.row_factory = sqlite3.Row
+        row = con.execute("""
+            SELECT r.source_review_id,r.product_id,r.reviewer_id,r.profile_name,r.helpfulness_raw,
+                   r.helpful_votes,r.total_votes,r.score,r.score_raw,r.review_time,r.review_time_utc,
+                   r.summary,r.review_text,r.record_number,r.raw_start_line,r.raw_end_line,
+                   r.raw_start_offset,r.raw_end_offset,s.url AS source_url,s.sha256 AS source_sha256,
+                   s.parser_version
+            FROM review r JOIN source_file s USING(file_id) WHERE r.source_review_id=?
+        """, (review_id,)).fetchone()
+    if row is None:
+        return jsonify({'error': '评论存在，但原始层缺少对应记录。'}), 404
+    return jsonify(dict(row) | {'movie_id': fact[0]})
 
 
 @app.get('/api/history')

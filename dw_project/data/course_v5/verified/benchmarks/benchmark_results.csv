@@ -1,0 +1,29 @@
+﻿id,title,category,sqlite_median_ms,spark_median_ms,neo4j_median_ms,rows,consistent,snapshot
+Q01,某年上映电影数量,时间,0.15,181.9,29.03,1,True,course-v4-audited
+Q02,按片名关键字查电影及版本数,名称,14.48,1401.98,35.04,8,True,course-v4-audited
+Q03,某导演执导电影数量,导演,0.21,808.8,94.23,1,True,course-v4-audited
+Q04,某演员参演电影数量,演员,0.15,892.92,84.79,1,True,course-v4-audited
+Q05,某类型电影数量,类型,0.36,159.35,8.9,1,True,course-v4-audited
+Q06,执导电影最多的导演 Top 10,导演,85.67,747.94,171.67,10,True,course-v4-audited
+Q07,参演电影最多的演员 Top 10,演员,646.48,1755.94,746.32,10,True,course-v4-audited
+Q08,经常合作的导演-演员组合 Top 10,合作关系,1313.48,2413.61,1407.99,10,True,course-v4-audited
+Q09,经常合作的演员组合 Top 10,合作关系,4077.71,5964.4,9249.44,10,True,course-v4-audited
+Q10,评分 3 分以上且评论数达标的电影 Top 10,用户评价,14798.56,1755.07,1347.24,10,True,course-v4-audited
+Q11,评论最多的电影 Top 10,用户评价,14079.66,779.52,2051.32,10,True,course-v4-audited
+Q12,各年份电影评论数,时间,67286.62,237.77,583.14,16,True,course-v4-audited
+Q13,某年各季度电影评论数,时间,10046.2,189.68,679.91,4,True,course-v4-audited
+Q14,某年某月电影评论数,时间,9549.96,124.98,525.22,1,True,course-v4-audited
+Q15,某星期几的电影评论数,时间,4866.81,231.37,382.71,1,True,course-v4-audited
+Q16,正面评价最多的电影 Top 10,用户评价,7903.95,873.72,2148.81,10,True,course-v4-audited
+Q17,类型 + 年份区间组合统计,组合查询,221.31,4071.12,387.79,1,True,course-v4-audited
+Q18,各类型电影数量排行,类型,3.95,430.49,49.94,25,True,course-v4-audited
+Q19,商品分类分布（非电影数据识别）,溯源,105.33,345.21,84.54,6,True,course-v4-audited
+Q20,哈利波特系列电影及版本数（溯源）,溯源,9.1,521.75,22.4,8,True,course-v4-audited
+Q21,电影评论评分分布,用户评价,7972.88,329.69,539.7,5,True,course-v4-audited
+Q22,各上映年份电影数量,时间,1.49,217.25,16.83,102,True,course-v4-audited
+Q23,某类型电影最受关注的两人演员组合,组合查询,472.37,1476.69,922.7,10,True,course-v4-audited
+Q24,某类型电影最受关注的三人演员组合,组合查询,1205.96,3156.65,4568.9,10,True,course-v4-audited
+Q25,某演员首位署名电影数量,演员,0.36,954.08,83.02,1,True,course-v4-audited
+Q26,某年某月上映的电影数,时间,2.65,307.88,30.36,1,True,course-v5-release-calendar
+Q27,某年某季度上映的电影数,时间,4.12,284.26,32.45,1,True,course-v5-release-calendar
+Q28,按星期几统计上映电影数,时间,19.6,291.95,93.56,1,True,course-v5-release-calendar

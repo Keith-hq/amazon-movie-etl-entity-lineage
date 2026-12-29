@@ -1,0 +1,48 @@
+{
+  "verified": true,
+  "products": {
+    "rows": 253059,
+    "sha256": "588ff79970a0fa6625d71e0e91b97299a04610d183d7a32a966db8dc2217e0b7"
+  },
+  "classification": {
+    "collection": {
+      "products": 2491,
+      "raw_reviews": 65426,
+      "feature_reviews": 0
+    },
+    "concert_other": {
+      "products": 3079,
+      "raw_reviews": 35833,
+      "feature_reviews": 0
+    },
+    "movie": {
+      "products": 87574,
+      "raw_reviews": 5657421,
+      "feature_reviews": 1978511
+    },
+    "non_movie": {
+      "products": 17616,
+      "raw_reviews": 334660,
+      "feature_reviews": 0
+    },
+    "series": {
+      "products": 12071,
+      "raw_reviews": 394687,
+      "feature_reviews": 0
+    },
+    "uncertain": {
+      "products": 130228,
+      "raw_reviews": 1423657,
+      "feature_reviews": 0
+    }
+  },
+  "raw_review_rows": 7911684,
+  "feature_review_rows": 1978511,
+  "added_attributed_rows": 463629,
+  "sampled_graph_reviews": 2,
+  "dimensions_and_bridges": {
+    "dim_movie": 32294,
+    "bridge_product_movie": 87278,
+    "bridge_movie_genre": 72193
+  }
+}

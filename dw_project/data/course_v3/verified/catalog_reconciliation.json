@@ -1,0 +1,75 @@
+{
+  "baseline_products": {
+    "collection": 992,
+    "concert_other": 67,
+    "movie": 18536,
+    "non_movie": 2035,
+    "series": 3145,
+    "uncertain": 228284
+  },
+  "baseline_movie_dimension_by_imdb_type": {
+    "movie": 14127,
+    "tvMiniSeries": 324,
+    "tvMovie": 1879,
+    "tvSeries": 449,
+    "video": 1840
+  },
+  "baseline_non_feature_review_assignments_by_imdb_type": {
+    "tvMiniSeries": 11100,
+    "tvMovie": 21679,
+    "tvSeries": 7946,
+    "video": 25812
+  },
+  "baseline_assigned_reviews": 456129,
+  "all_reviews": 7911684,
+  "feature_works": 14284,
+  "added_ods_works": 156,
+  "added_verified_film_reviews": 1125804,
+  "classification": {
+    "collection": {
+      "products": 2392,
+      "reviews": 57655,
+      "film_reviews": 0
+    },
+    "concert_other": {
+      "products": 1571,
+      "reviews": 9465,
+      "film_reviews": 0
+    },
+    "movie": {
+      "products": 29557,
+      "reviews": 1519413,
+      "film_reviews": 1514882
+    },
+    "non_movie": {
+      "products": 6263,
+      "reviews": 76418,
+      "film_reviews": 0
+    },
+    "series": {
+      "products": 7120,
+      "reviews": 262517,
+      "film_reviews": 0
+    },
+    "uncertain": {
+      "products": 206156,
+      "reviews": 5986216,
+      "film_reviews": 0
+    }
+  },
+  "pending_with_catalog_evidence": 167668,
+  "decisions": {
+    "ambiguous_video_or_unsupported_work_type": 1866,
+    "confirmed_feature_identity": 14631,
+    "confirmed_imdb_tv_type": 809,
+    "conflicting_product_type": 72,
+    "existing_movie_class_without_verified_work": 291,
+    "existing_non_feature_class": 5417,
+    "explicit_non_feature_catalog_evidence": 9202,
+    "film_identity_conflicts_with_product_type": 51,
+    "insufficient_verified_evidence": 204167,
+    "page_title_director_and_shared_reviews": 3,
+    "television_film_outside_feature_scope": 1918,
+    "verified_title_and_shared_reviews": 14632
+  }
+}

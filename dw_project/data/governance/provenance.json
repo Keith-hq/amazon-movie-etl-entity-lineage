@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:41:42",
+  "generated_at": "2026-12-27T16:12:48",
   "non_movie": {
     "explicit_non_movie_products": 6239,
     "explicit_non_movie_reviews": 149267,
@@ -71,21 +71,47 @@
     "page_snapshots_with_hp_title": [
       {
         "product_id": "0790767325",
-        "title": "Harry Potter and the Sorcerer's Stone Video: VHS format [VHS]"
+        "title": "Harry Potter and the Sorcerer's Stone Video: VHS format [VHS]",
+        "url": "https://www.amazon.co.uk/dp/0790767325"
       },
       {
         "product_id": "079076735X",
-        "title": "Harry Potter and the Sorcerer's Stone Video: DVD Widescreen Format (Special)"
+        "title": "Harry Potter and the Sorcerer's Stone Video: DVD Widescreen Format (Special)",
+        "url": "https://www.amazon.co.uk/dp/079076735X"
       },
       {
         "product_id": "5550130718",
-        "title": "Harry Potter and the Sorcerer's Stone [USA] [VHS]"
+        "title": "Harry Potter and the Sorcerer's Stone [USA] [VHS]",
+        "url": "https://www.amazon.es/dp/5550130718"
       },
       {
         "product_id": "B0009PRU6S",
-        "title": "Harry Potter and the Goblet of Fire"
+        "title": "Harry Potter and the Goblet of Fire",
+        "url": "https://www.amazon.com/dp/B0009PRU6S"
       }
     ],
+    "first_film_page_evidence": {
+      "imdb_id": "tt0241527",
+      "candidate_page_count": 3,
+      "confirmed_merged_page_count": 0,
+      "candidate_pages": [
+        {
+          "product_id": "0790767325",
+          "title": "Harry Potter and the Sorcerer's Stone Video: VHS format [VHS]",
+          "url": "https://www.amazon.co.uk/dp/0790767325"
+        },
+        {
+          "product_id": "079076735X",
+          "title": "Harry Potter and the Sorcerer's Stone Video: DVD Widescreen Format (Special)",
+          "url": "https://www.amazon.co.uk/dp/079076735X"
+        },
+        {
+          "product_id": "5550130718",
+          "title": "Harry Potter and the Sorcerer's Stone [USA] [VHS]",
+          "url": "https://www.amazon.es/dp/5550130718"
+        }
+      ]
+    },
     "note": "v2：电影实体来自同学 IMDb 锚定模型（title 来自 field_assertion），商品→作品映射来自 cm_product_movie（confirmed）。页面快照与 Reader 快照仍来自本项目采集。"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "candidate_asins_with_catalog_match": 23065,
+  "candidate_review_rows": 835599,
+  "additional_movie_asins": 3179,
+  "rules": {
+    "edition_title_and_two_direct_feature_reviews": 2758,
+    "edition_title_three_independent_shared_and_feature_text": 419,
+    "matching_historical_edition_and_catalog_credits_and_feature_review": 2
+  },
+  "remaining_product_pending": 142899
+}

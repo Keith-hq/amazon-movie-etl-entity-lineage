@@ -1,0 +1,42 @@
+{
+  "nodes": {
+    "Movie": 14284,
+    "Person": 103806,
+    "Genre": 25,
+    "Product": 253059,
+    "Review": 1514882
+  },
+  "relationships": {
+    "HAS_REVIEW": 1514882,
+    "DIRECTED": 15663,
+    "ACTED_IN": 128824,
+    "HAS_GENRE": 31572,
+    "EDITION_OF": 29266
+  },
+  "seconds": {
+    "Movie": 3.59,
+    "Person": 5.49,
+    "Genre": 0.06,
+    "Product": 7.52,
+    "Review+HAS_REVIEW": 110.23,
+    "DIRECTED": 1.19,
+    "ACTED_IN": 7.53,
+    "HAS_GENRE": 1.0,
+    "EDITION_OF": 1.38
+  },
+  "node_counts": {
+    "Movie": 14284,
+    "Person": 103806,
+    "Genre": 25,
+    "Product": 253059,
+    "Review": 1514882
+  },
+  "rel_counts": {
+    "HAS_GENRE": 31572,
+    "HAS_REVIEW": 1514882,
+    "ACTED_IN": 128824,
+    "DIRECTED": 15663,
+    "EDITION_OF": 29266
+  },
+  "total_seconds": 149.0
+}

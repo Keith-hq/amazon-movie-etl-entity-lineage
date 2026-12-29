@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-26T07:46:49.603965+00:00",
+  "updated_at": "2026-12-29T15:09:10.884697+00:00",
   "final": true,
-  "target": 49767,
-  "already_done": 3228,
-  "pending_at_start": 49415,
-  "processed": 740,
+  "target": 49171,
+  "already_done": 3898,
+  "pending_at_start": 48745,
+  "processed": 721,
   "counts": {
-    "success": 596,
-    "not_found": 74,
-    "parse_failed": 9,
-    "blocked": 61,
+    "success": 557,
+    "not_found": 63,
+    "parse_failed": 13,
+    "blocked": 88,
     "skipped": 0
   },
   "hosts": {
     "www.amazon.com": {
-      "requests": 572,
-      "success": 426,
-      "blocked": 2,
-      "not_found": 131,
-      "parse_failed": 12,
-      "error": 1,
-      "level": 2
+      "requests": 588,
+      "success": 432,
+      "blocked": 4,
+      "not_found": 136,
+      "parse_failed": 13,
+      "error": 3,
+      "level": 4
     },
     "www.amazon.co.jp": {
-      "requests": 206,
-      "success": 85,
-      "blocked": 6,
-      "not_found": 106,
-      "parse_failed": 2,
-      "error": 7,
-      "level": 6
+      "requests": 171,
+      "success": 72,
+      "blocked": 9,
+      "not_found": 86,
+      "parse_failed": 3,
+      "error": 1,
+      "level": 4
     },
     "www.amazon.com.au": {
-      "requests": 227,
-      "success": 85,
-      "blocked": 6,
-      "not_found": 135,
+      "requests": 184,
+      "success": 53,
+      "blocked": 10,
+      "not_found": 119,
       "parse_failed": 1,
-      "error": 0,
-      "level": 6
+      "error": 1,
+      "level": 4
     }
   },
-  "elapsed_seconds": 3279.6
+  "elapsed_seconds": 1826.6
 }

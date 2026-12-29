@@ -1,0 +1,55 @@
+{
+  "seed": "course-v3-pending-catalog-audit-v1",
+  "snapshot": "dw_relational.sqlite",
+  "sampling": "Sort each stratum by SHA-256(seed:ASIN), then take the first n",
+  "groups": [
+    {
+      "stratum": "1A",
+      "review_band": "100+",
+      "catalog_record": true,
+      "population_asins": 11848,
+      "population_review_rows": 2683878,
+      "sample_n": 10
+    },
+    {
+      "stratum": "1B",
+      "review_band": "100+",
+      "catalog_record": false,
+      "population_asins": 4003,
+      "population_review_rows": 857219,
+      "sample_n": 10
+    },
+    {
+      "stratum": "2A",
+      "review_band": "10–99",
+      "catalog_record": true,
+      "population_asins": 49583,
+      "population_review_rows": 1582540,
+      "sample_n": 10
+    },
+    {
+      "stratum": "2B",
+      "review_band": "10–99",
+      "catalog_record": false,
+      "population_asins": 13531,
+      "population_review_rows": 476683,
+      "sample_n": 10
+    },
+    {
+      "stratum": "3A",
+      "review_band": "1–9",
+      "catalog_record": true,
+      "population_asins": 106237,
+      "population_review_rows": 320711,
+      "sample_n": 10
+    },
+    {
+      "stratum": "3B",
+      "review_band": "1–9",
+      "catalog_record": false,
+      "population_asins": 20954,
+      "population_review_rows": 65185,
+      "sample_n": 10
+    }
+  ]
+}

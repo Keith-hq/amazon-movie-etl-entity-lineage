@@ -1,0 +1,454 @@
+{
+  "snapshot": "course-v5-release-calendar",
+  "date_scope": "TMDB 作品资料登记的上映日，地区和发行方式未细分",
+  "total_movies": 32294,
+  "dated_movies": 25677,
+  "year_only_movies": 6617,
+  "coverage_percent": 79.51,
+  "unresolved": {
+    "conflicting_usable_dates": 2588,
+    "possible_year_placeholder": 1502,
+    "year_disagrees": 1866,
+    "no_matching_date_record": 541,
+    "missing_day": 120
+  },
+  "by_year": {
+    "1911": {
+      "total_movies": 1,
+      "dated_movies": 0
+    },
+    "1912": {
+      "total_movies": 1,
+      "dated_movies": 1
+    },
+    "1913": {
+      "total_movies": 4,
+      "dated_movies": 4
+    },
+    "1914": {
+      "total_movies": 5,
+      "dated_movies": 4
+    },
+    "1915": {
+      "total_movies": 5,
+      "dated_movies": 5
+    },
+    "1916": {
+      "total_movies": 10,
+      "dated_movies": 10
+    },
+    "1917": {
+      "total_movies": 4,
+      "dated_movies": 4
+    },
+    "1918": {
+      "total_movies": 11,
+      "dated_movies": 11
+    },
+    "1919": {
+      "total_movies": 18,
+      "dated_movies": 17
+    },
+    "1920": {
+      "total_movies": 19,
+      "dated_movies": 17
+    },
+    "1921": {
+      "total_movies": 19,
+      "dated_movies": 18
+    },
+    "1922": {
+      "total_movies": 21,
+      "dated_movies": 17
+    },
+    "1923": {
+      "total_movies": 20,
+      "dated_movies": 17
+    },
+    "1924": {
+      "total_movies": 23,
+      "dated_movies": 20
+    },
+    "1925": {
+      "total_movies": 35,
+      "dated_movies": 26
+    },
+    "1926": {
+      "total_movies": 28,
+      "dated_movies": 26
+    },
+    "1927": {
+      "total_movies": 44,
+      "dated_movies": 37
+    },
+    "1928": {
+      "total_movies": 35,
+      "dated_movies": 31
+    },
+    "1929": {
+      "total_movies": 55,
+      "dated_movies": 49
+    },
+    "1930": {
+      "total_movies": 68,
+      "dated_movies": 53
+    },
+    "1931": {
+      "total_movies": 85,
+      "dated_movies": 70
+    },
+    "1932": {
+      "total_movies": 109,
+      "dated_movies": 85
+    },
+    "1933": {
+      "total_movies": 123,
+      "dated_movies": 111
+    },
+    "1934": {
+      "total_movies": 135,
+      "dated_movies": 117
+    },
+    "1935": {
+      "total_movies": 138,
+      "dated_movies": 116
+    },
+    "1936": {
+      "total_movies": 165,
+      "dated_movies": 146
+    },
+    "1937": {
+      "total_movies": 156,
+      "dated_movies": 138
+    },
+    "1938": {
+      "total_movies": 138,
+      "dated_movies": 121
+    },
+    "1939": {
+      "total_movies": 157,
+      "dated_movies": 133
+    },
+    "1940": {
+      "total_movies": 167,
+      "dated_movies": 144
+    },
+    "1941": {
+      "total_movies": 157,
+      "dated_movies": 138
+    },
+    "1942": {
+      "total_movies": 155,
+      "dated_movies": 130
+    },
+    "1943": {
+      "total_movies": 156,
+      "dated_movies": 131
+    },
+    "1944": {
+      "total_movies": 151,
+      "dated_movies": 129
+    },
+    "1945": {
+      "total_movies": 150,
+      "dated_movies": 116
+    },
+    "1946": {
+      "total_movies": 144,
+      "dated_movies": 121
+    },
+    "1947": {
+      "total_movies": 150,
+      "dated_movies": 123
+    },
+    "1948": {
+      "total_movies": 157,
+      "dated_movies": 130
+    },
+    "1949": {
+      "total_movies": 153,
+      "dated_movies": 121
+    },
+    "1950": {
+      "total_movies": 167,
+      "dated_movies": 144
+    },
+    "1951": {
+      "total_movies": 160,
+      "dated_movies": 128
+    },
+    "1952": {
+      "total_movies": 166,
+      "dated_movies": 138
+    },
+    "1953": {
+      "total_movies": 162,
+      "dated_movies": 139
+    },
+    "1954": {
+      "total_movies": 152,
+      "dated_movies": 129
+    },
+    "1955": {
+      "total_movies": 171,
+      "dated_movies": 140
+    },
+    "1956": {
+      "total_movies": 170,
+      "dated_movies": 145
+    },
+    "1957": {
+      "total_movies": 192,
+      "dated_movies": 159
+    },
+    "1958": {
+      "total_movies": 189,
+      "dated_movies": 146
+    },
+    "1959": {
+      "total_movies": 181,
+      "dated_movies": 145
+    },
+    "1960": {
+      "total_movies": 186,
+      "dated_movies": 145
+    },
+    "1961": {
+      "total_movies": 176,
+      "dated_movies": 145
+    },
+    "1962": {
+      "total_movies": 184,
+      "dated_movies": 146
+    },
+    "1963": {
+      "total_movies": 173,
+      "dated_movies": 134
+    },
+    "1964": {
+      "total_movies": 211,
+      "dated_movies": 174
+    },
+    "1965": {
+      "total_movies": 191,
+      "dated_movies": 157
+    },
+    "1966": {
+      "total_movies": 217,
+      "dated_movies": 176
+    },
+    "1967": {
+      "total_movies": 230,
+      "dated_movies": 186
+    },
+    "1968": {
+      "total_movies": 205,
+      "dated_movies": 173
+    },
+    "1969": {
+      "total_movies": 221,
+      "dated_movies": 186
+    },
+    "1970": {
+      "total_movies": 278,
+      "dated_movies": 239
+    },
+    "1971": {
+      "total_movies": 291,
+      "dated_movies": 219
+    },
+    "1972": {
+      "total_movies": 313,
+      "dated_movies": 258
+    },
+    "1973": {
+      "total_movies": 304,
+      "dated_movies": 247
+    },
+    "1974": {
+      "total_movies": 292,
+      "dated_movies": 246
+    },
+    "1975": {
+      "total_movies": 237,
+      "dated_movies": 193
+    },
+    "1976": {
+      "total_movies": 291,
+      "dated_movies": 239
+    },
+    "1977": {
+      "total_movies": 288,
+      "dated_movies": 246
+    },
+    "1978": {
+      "total_movies": 266,
+      "dated_movies": 219
+    },
+    "1979": {
+      "total_movies": 296,
+      "dated_movies": 230
+    },
+    "1980": {
+      "total_movies": 300,
+      "dated_movies": 257
+    },
+    "1981": {
+      "total_movies": 297,
+      "dated_movies": 238
+    },
+    "1982": {
+      "total_movies": 304,
+      "dated_movies": 255
+    },
+    "1983": {
+      "total_movies": 303,
+      "dated_movies": 235
+    },
+    "1984": {
+      "total_movies": 332,
+      "dated_movies": 268
+    },
+    "1985": {
+      "total_movies": 344,
+      "dated_movies": 277
+    },
+    "1986": {
+      "total_movies": 370,
+      "dated_movies": 304
+    },
+    "1987": {
+      "total_movies": 449,
+      "dated_movies": 357
+    },
+    "1988": {
+      "total_movies": 461,
+      "dated_movies": 380
+    },
+    "1989": {
+      "total_movies": 460,
+      "dated_movies": 372
+    },
+    "1990": {
+      "total_movies": 406,
+      "dated_movies": 323
+    },
+    "1991": {
+      "total_movies": 420,
+      "dated_movies": 322
+    },
+    "1992": {
+      "total_movies": 425,
+      "dated_movies": 339
+    },
+    "1993": {
+      "total_movies": 476,
+      "dated_movies": 389
+    },
+    "1994": {
+      "total_movies": 486,
+      "dated_movies": 383
+    },
+    "1995": {
+      "total_movies": 543,
+      "dated_movies": 430
+    },
+    "1996": {
+      "total_movies": 563,
+      "dated_movies": 458
+    },
+    "1997": {
+      "total_movies": 655,
+      "dated_movies": 489
+    },
+    "1998": {
+      "total_movies": 698,
+      "dated_movies": 543
+    },
+    "1999": {
+      "total_movies": 752,
+      "dated_movies": 551
+    },
+    "2000": {
+      "total_movies": 808,
+      "dated_movies": 640
+    },
+    "2001": {
+      "total_movies": 856,
+      "dated_movies": 672
+    },
+    "2002": {
+      "total_movies": 901,
+      "dated_movies": 737
+    },
+    "2003": {
+      "total_movies": 907,
+      "dated_movies": 713
+    },
+    "2004": {
+      "total_movies": 1031,
+      "dated_movies": 829
+    },
+    "2005": {
+      "total_movies": 1134,
+      "dated_movies": 890
+    },
+    "2006": {
+      "total_movies": 1304,
+      "dated_movies": 967
+    },
+    "2007": {
+      "total_movies": 1269,
+      "dated_movies": 967
+    },
+    "2008": {
+      "total_movies": 1344,
+      "dated_movies": 1008
+    },
+    "2009": {
+      "total_movies": 1356,
+      "dated_movies": 1014
+    },
+    "2010": {
+      "total_movies": 1196,
+      "dated_movies": 883
+    },
+    "2011": {
+      "total_movies": 1029,
+      "dated_movies": 812
+    },
+    "2012": {
+      "total_movies": 383,
+      "dated_movies": 317
+    }
+  },
+  "source_archives": [
+    {
+      "dataset": "The Movies Dataset, v7",
+      "url": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+      "archive": "tmdb_2017.zip",
+      "sha256": "4f6086e64fed4e9a465eb3926ef7a071a94e569c8af297f5d2854cc759baea8c",
+      "matched_works_with_candidate_date": 17701,
+      "input_counts": {
+        "target_imdb_rows": 19726,
+        "year_disagrees": 893,
+        "possible_year_placeholder": 1049,
+        "unreleased_in_source": 65,
+        "missing_day": 6
+      }
+    },
+    {
+      "dataset": "Full TMDB Movies Dataset",
+      "url": "https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies",
+      "archive": "tmdb_bulk.zip",
+      "sha256": "7640a88424f6b48fab9c0854155d93d90a6921f4ed13f7989afacd190c1fda3a",
+      "matched_works_with_candidate_date": 27967,
+      "input_counts": {
+        "target_imdb_rows": 31778,
+        "year_disagrees": 2148,
+        "possible_year_placeholder": 1519,
+        "missing_day": 132
+      }
+    }
+  ]
+}

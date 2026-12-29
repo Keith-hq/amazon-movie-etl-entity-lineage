@@ -1,0 +1,45 @@
+{
+  "version": "residual-evidence-v1.2.0",
+  "input": "D:\\数据存储与管理\\reports\\course_requirements_audit\\movie_catalog_final_sweep\\remaining_pending.csv",
+  "input_pending": 137905,
+  "classification": {
+    "uncertain": 130959,
+    "non_movie": 2485,
+    "concert_other": 1753,
+    "movie": 1096,
+    "series": 754,
+    "collection": 858
+  },
+  "rules": {
+    "insufficient_evidence": 130959,
+    "explicit_non_film_title": 1683,
+    "explicit_non_film_category": 802,
+    "explicit_concert_category": 102,
+    "imdb_exact_title_review_context_and_year": 546,
+    "tv_category_with_series_title": 174,
+    "explicit_series_title": 580,
+    "imdb_exact_title_credit_and_review_context": 282,
+    "explicit_concert_title": 1651,
+    "imdb_exact_title_and_parent_credits": 120,
+    "explicit_multi_work_title": 858,
+    "structured_parent_director_cast_and_title": 72,
+    "imdb_exact_title_with_year_and_review_context": 76
+  },
+  "conservation": {
+    "input": 137905,
+    "output": 137905,
+    "balanced": true
+  },
+  "source_release": "D:\\数据存储与管理\\dw_project\\data\\course_v3\\verified\\dw_relational.sqlite",
+  "classification_review_rows": {
+    "uncertain": 1460308,
+    "non_movie": 31288,
+    "concert_other": 28158,
+    "movie": 20335,
+    "series": 25455,
+    "collection": 20732
+  },
+  "distinct_movie_works": 884,
+  "distinct_movie_works_new_to_release": 701,
+  "distinct_movie_works_already_in_release": 183
+}
